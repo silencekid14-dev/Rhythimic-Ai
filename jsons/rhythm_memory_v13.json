@@ -1,0 +1,8239 @@
+{
+  "weights": {
+    "h": 8.342,
+    "k": 8.496,
+    "t": 8.221,
+    "y": 8.584,
+    "p": 8.642,
+    "b": 8.499,
+    "d": 8.466,
+    "g": 8.274,
+    "l": 8.468,
+    "m": 8.474,
+    "n": 8.354,
+    "s": 8.61,
+    "r": 8.518,
+    "v": 8.589,
+    "w": 8.602,
+    "z": 8.584,
+    "f": 8.501,
+    "c": 8.559,
+    "a": 8.302,
+    "e": 8.706,
+    "i": 8.285,
+    "o": 8.555,
+    "u": 8.625,
+    "j": 8.626,
+    "q": 8.518,
+    "x": 8.602,
+    " ": 0.0
+  },
+  "reply_bank": [
+    "im sorry to hear that hope you feel better soon",
+    "take it easy today and get plenty of rest",
+    "drink some warm water and try to rest up",
+    "step away from screens and rest your eyes for a bit",
+    "stay hydrated and take good care of yourself today",
+    "sounds like you need some solid rest tonight",
+    "you worked hard today go get some deep sleep",
+    "head to bed early and recharge your energy",
+    "im really sorry youre feeling down im here to talk",
+    "hang in there rough days do not last forever",
+    "take a deep breath and tackle one small thing at a time",
+    "pause for a few minutes and give yourself some breathing room",
+    "slow down and take a few steady breaths im right here",
+    "sorry today was rough tomorrow is a fresh start",
+    "go grab a warm meal so you keep your energy up",
+    "definitely time to take a break and eat something good",
+    "you are not alone im always here whenever you want to chat",
+    "step back for five minutes and clear your head first",
+    "take care of yourself first and let things heal slowly",
+    "give your muscles time to recover and drink extra water",
+    "take a short walk outside to reset your focus",
+    "dont beat yourself up just regroup and plan the next step",
+    "break it into tiny pieces and focus on just the first step",
+    "hey there how is it going",
+    "yo whats going on today",
+    "hey man good to hear from you",
+    "hi there hope your day is going well",
+    "not much just chilling how about you",
+    "just relaxing and working on some cool ideas",
+    "all good over here feeling energized today",
+    "doing really well thanks for asking",
+    "pretty great today just staying focused",
+    "glad to hear you are doing alright",
+    "awesome glad everything is going smoothly",
+    "love to hear that keep that positive energy rolling",
+    "enjoy your meal hope it tastes amazing",
+    "sleep well and catch you tomorrow morning",
+    "morning hope you slept well and feel ready",
+    "sleep tight get some great rest tonight",
+    "see you later take care of yourself",
+    "catch you soon have a great rest of your day",
+    "you are very welcome anytime at all",
+    "glad i could help out my friend",
+    "no worries at all everything is totally fine",
+    "im doing really good thanks for asking",
+    "pretty smooth so far just staying busy",
+    "not much just relaxing and listening to music",
+    "yeah im free whats on your mind",
+    "yeah im totally fine just a little tired",
+    "ive been great working on some new projects",
+    "just sitting at home drinking some coffee",
+    "yes it has been super productive so far",
+    "it started early but everything went well",
+    "i slept like a rock for eight hours",
+    "probably going to cook dinner and watch a movie",
+    "sounds great im down for tacos or pizza",
+    "lets meet at the coffee shop on main street",
+    "around six in the evening works perfectly",
+    "yes locked in and ready to go",
+    "just sent everything over to your phone",
+    "yes i saw it and just replied back",
+    "i got caught up reading an amazing book",
+    "it was about future technology and human creativity",
+    "definitely you would love the main story",
+    "i mostly listen to chill beats and hip hop",
+    "not yet im going to play it tonight",
+    "i really like artists with strong rhythm and flow",
+    "i play a little piano and make beats on my laptop",
+    "for about three years just for fun",
+    "its warm and sunny with a light breeze",
+    "maybe a light one because it cools down later",
+    "no clear skies all day long",
+    "its finally working after fixing a tricky bug",
+    "an artificial intelligence that learns from letter rhythm",
+    "each letter carries energy and math balances the wave",
+    "because wave math is fast lightweight and transparent",
+    "yes every sentence teaches it new word paths",
+    "it detects a rising wave and answers with a falling wave",
+    "by feeding it thousands of lines of real dialogue",
+    "something warm like noodles or grilled chicken",
+    "love it the spicier the better",
+    "im pretty good at pasta and stir fry",
+    "salted almonds or fresh fruit",
+    "surprisingly light made it back in fifteen minutes",
+    "yes parked right in front of the building",
+    "no taking the whole weekend off to recharge",
+    "thinking about visiting the coast next month",
+    "once a few years ago and the beaches were incredible",
+    "sci fi and mystery thrillers are my top picks",
+    "saw a great space adventure movie last night",
+    "yeah total plot twist i never saw coming",
+    "shows when i want a deep story movies for one night",
+    "any classic comedy with smart writing",
+    "breaking big goals into tiny daily wins",
+    "take a short walk outside to clear my head",
+    "i try to run or lift weights four times a week",
+    "evening workouts help me burn off stress",
+    "usually around two or three liters",
+    "definitely a night owl my best ideas come late",
+    "inventing new tools that help people create things",
+    "speaking five languages fluently",
+    "japanese or spanish first",
+    "yes exploring new cities and trying local food is the best",
+    "a quiet mountain town overlooking a huge lake",
+    "beaches during summer and mountains in winter",
+    "getting better by tracking every expense weekly",
+    "focus on progress every single day instead of perfection",
+    "both have strengths depending on the problem",
+    "prioritize the hardest task first and cut distractions",
+    "autumn because the air feels crisp and fresh",
+    "coffee in the morning and green tea in the afternoon",
+    "black with just a splash of cold milk",
+    "dogs all the way they always bring high energy",
+    "not right now maybe once i have a bigger yard",
+    "math and computer science were always fun",
+    "only when i got to pick my own topic",
+    "photography or learning how to sketch",
+    "occasionally mostly strategy and adventure games",
+    "pc because you can customize everything",
+    "putting on headphones and zoning out for thirty minutes",
+    "just a quick summary in the morning",
+    "unexpected jokes and clever wordplay",
+    "vault locked nobody ever hears a word",
+    "hearing a favorite song come on unexpectedly",
+    "luck matters but hard work puts you in position",
+    "pretty fast when im in the middle of coding",
+    "windows for daily use and linux for servers",
+    "new years because everyone feels fresh energy",
+    "i set quarterly goals instead so i stay focused",
+    "never giving up when a problem looks impossible",
+    "intense session legs are already feeling sore",
+    "give me five minutes and ill ring you",
+    "no problem at all take your time",
+    "anytime glad everything worked out smoothly",
+    "take care talk to you tomorrow morning",
+    "morning lets make it a great day",
+    "night catch you tomorrow"
+  ],
+  "real_words": [
+    "am",
+    "sick",
+    "im",
+    "sorry",
+    "to",
+    "hear",
+    "that",
+    "hope",
+    "you",
+    "feel",
+    "better",
+    "soon",
+    "i",
+    "take",
+    "it",
+    "easy",
+    "today",
+    "and",
+    "get",
+    "plenty",
+    "of",
+    "rest",
+    "not",
+    "feeling",
+    "well",
+    "drink",
+    "some",
+    "warm",
+    "water",
+    "try",
+    "up",
+    "have",
+    "a",
+    "headache",
+    "step",
+    "away",
+    "from",
+    "screens",
+    "your",
+    "eyes",
+    "for",
+    "bit",
+    "fever",
+    "stay",
+    "hydrated",
+    "good",
+    "care",
+    "yourself",
+    "tired",
+    "sounds",
+    "like",
+    "need",
+    "solid",
+    "tonight",
+    "exhausted",
+    "worked",
+    "hard",
+    "go",
+    "deep",
+    "sleep",
+    "sleepy",
+    "head",
+    "bed",
+    "early",
+    "recharge",
+    "energy",
+    "so",
+    "drained",
+    "break",
+    "let",
+    "mind",
+    "while",
+    "sad",
+    "really",
+    "youre",
+    "down",
+    "here",
+    "talk",
+    "hang",
+    "in",
+    "there",
+    "rough",
+    "days",
+    "do",
+    "last",
+    "forever",
+    "stressed",
+    "breath",
+    "tackle",
+    "one",
+    "small",
+    "thing",
+    "at",
+    "time",
+    "overwhelmed",
+    "pause",
+    "few",
+    "minutes",
+    "give",
+    "breathing",
+    "room",
+    "anxious",
+    "slow",
+    "steady",
+    "breaths",
+    "right",
+    "had",
+    "bad",
+    "day",
+    "was",
+    "tomorrow",
+    "is",
+    "fresh",
+    "start",
+    "bored",
+    "lets",
+    "find",
+    "something",
+    "fun",
+    "or",
+    "creative",
+    "dive",
+    "into",
+    "hungry",
+    "grab",
+    "meal",
+    "keep",
+    "starving",
+    "definitely",
+    "eat",
+    "lonely",
+    "are",
+    "alone",
+    "always",
+    "whenever",
+    "want",
+    "chat",
+    "frustrated",
+    "back",
+    "five",
+    "clear",
+    "first",
+    "hurt",
+    "things",
+    "heal",
+    "slowly",
+    "my",
+    "legs",
+    "sore",
+    "muscles",
+    "recover",
+    "extra",
+    "stuck",
+    "short",
+    "walk",
+    "outside",
+    "reset",
+    "focus",
+    "missed",
+    "deadline",
+    "dont",
+    "beat",
+    "just",
+    "regroup",
+    "plan",
+    "the",
+    "next",
+    "impossible",
+    "tiny",
+    "pieces",
+    "on",
+    "hi",
+    "hey",
+    "how",
+    "going",
+    "yo",
+    "whats",
+    "man",
+    "hello",
+    "sup",
+    "much",
+    "chilling",
+    "about",
+    "relaxing",
+    "working",
+    "cool",
+    "ideas",
+    "okay",
+    "yeah",
+    "doing",
+    "thanks",
+    "checking",
+    "all",
+    "over",
+    "energized",
+    "asking",
+    "pretty",
+    "great",
+    "staying",
+    "focused",
+    "glad",
+    "alright",
+    "fine",
+    "awesome",
+    "everything",
+    "smoothly",
+    "happy",
+    "love",
+    "positive",
+    "rolling",
+    "excited",
+    "thats",
+    "tell",
+    "me",
+    "what",
+    "looking",
+    "forward",
+    "eating",
+    "enjoy",
+    "tastes",
+    "amazing",
+    "catch",
+    "morning",
+    "slept",
+    "ready",
+    "night",
+    "tight",
+    "bye",
+    "see",
+    "later",
+    "very",
+    "welcome",
+    "anytime",
+    "thank",
+    "could",
+    "help",
+    "out",
+    "friend",
+    "no",
+    "worries",
+    "totally",
+    "smooth",
+    "far",
+    "busy",
+    "with",
+    "listening",
+    "music",
+    "free",
+    "little",
+    "been",
+    "lately",
+    "ive",
+    "new",
+    "projects",
+    "now",
+    "sitting",
+    "home",
+    "drinking",
+    "coffee",
+    "having",
+    "week",
+    "yes",
+    "has",
+    "super",
+    "productive",
+    "started",
+    "but",
+    "went",
+    "did",
+    "rock",
+    "eight",
+    "hours",
+    "plans",
+    "probably",
+    "cook",
+    "dinner",
+    "watch",
+    "movie",
+    "food",
+    "tacos",
+    "pizza",
+    "where",
+    "should",
+    "we",
+    "meet",
+    "shop",
+    "main",
+    "street",
+    "works",
+    "best",
+    "around",
+    "six",
+    "evening",
+    "perfectly",
+    "still",
+    "locked",
+    "can",
+    "send",
+    "details",
+    "sent",
+    "phone",
+    "message",
+    "earlier",
+    "saw",
+    "replied",
+    "why",
+    "late",
+    "got",
+    "caught",
+    "reading",
+    "an",
+    "book",
+    "future",
+    "technology",
+    "human",
+    "creativity",
+    "would",
+    "recommend",
+    "story",
+    "kind",
+    "listen",
+    "mostly",
+    "chill",
+    "beats",
+    "hip",
+    "hop",
+    "heard",
+    "album",
+    "yet",
+    "play",
+    "who",
+    "favorite",
+    "artist",
+    "artists",
+    "strong",
+    "rhythm",
+    "flow",
+    "any",
+    "instruments",
+    "piano",
+    "make",
+    "laptop",
+    "long",
+    "making",
+    "three",
+    "years",
+    "weather",
+    "its",
+    "sunny",
+    "light",
+    "breeze",
+    "bring",
+    "jacket",
+    "maybe",
+    "because",
+    "cools",
+    "rain",
+    "skies",
+    "project",
+    "coming",
+    "along",
+    "finally",
+    "after",
+    "fixing",
+    "tricky",
+    "bug",
+    "building",
+    "artificial",
+    "intelligence",
+    "learns",
+    "letter",
+    "does",
+    "training",
+    "actually",
+    "work",
+    "each",
+    "carries",
+    "math",
+    "balances",
+    "wave",
+    "use",
+    "instead",
+    "normal",
+    "neural",
+    "networks",
+    "fast",
+    "lightweight",
+    "transparent",
+    "learn",
+    "regular",
+    "conversations",
+    "every",
+    "sentence",
+    "teaches",
+    "word",
+    "paths",
+    "happens",
+    "when",
+    "someone",
+    "asks",
+    "question",
+    "detects",
+    "rising",
+    "answers",
+    "falling",
+    "clever",
+    "test",
+    "by",
+    "feeding",
+    "thousands",
+    "lines",
+    "real",
+    "dialogue",
+    "havent",
+    "eaten",
+    "lunch",
+    "noodles",
+    "grilled",
+    "chicken",
+    "spicy",
+    "spicier",
+    "pasta",
+    "stir",
+    "fry",
+    "snack",
+    "salted",
+    "almonds",
+    "fruit",
+    "traffic",
+    "way",
+    "surprisingly",
+    "made",
+    "fifteen",
+    "parking",
+    "easily",
+    "parked",
+    "front",
+    "this",
+    "weekend",
+    "taking",
+    "whole",
+    "off",
+    "trips",
+    "planned",
+    "thinking",
+    "visiting",
+    "coast",
+    "month",
+    "ever",
+    "before",
+    "once",
+    "ago",
+    "beaches",
+    "were",
+    "incredible",
+    "genre",
+    "sci",
+    "fi",
+    "mystery",
+    "thrillers",
+    "top",
+    "picks",
+    "watched",
+    "anything",
+    "space",
+    "adventure",
+    "ending",
+    "total",
+    "plot",
+    "twist",
+    "never",
+    "prefer",
+    "movies",
+    "tv",
+    "shows",
+    "show",
+    "rewatch",
+    "classic",
+    "comedy",
+    "smart",
+    "writing",
+    "motivated",
+    "breaking",
+    "big",
+    "goals",
+    "daily",
+    "wins",
+    "exercise",
+    "regularly",
+    "run",
+    "lift",
+    "weights",
+    "four",
+    "times",
+    "workouts",
+    "burn",
+    "stress",
+    "usually",
+    "two",
+    "liters",
+    "person",
+    "owl",
+    "come",
+    "dream",
+    "job",
+    "inventing",
+    "tools",
+    "people",
+    "create",
+    "if",
+    "skill",
+    "instantly",
+    "be",
+    "speaking",
+    "languages",
+    "fluently",
+    "language",
+    "japanese",
+    "spanish",
+    "traveling",
+    "exploring",
+    "cities",
+    "trying",
+    "local",
+    "coolest",
+    "place",
+    "visited",
+    "quiet",
+    "mountain",
+    "town",
+    "overlooking",
+    "huge",
+    "lake",
+    "mountains",
+    "during",
+    "summer",
+    "winter",
+    "saving",
+    "money",
+    "getting",
+    "tracking",
+    "expense",
+    "weekly",
+    "advice",
+    "gave",
+    "progress",
+    "single",
+    "perfection",
+    "team",
+    "both",
+    "strengths",
+    "depending",
+    "problem",
+    "handle",
+    "deadlines",
+    "prioritize",
+    "hardest",
+    "task",
+    "cut",
+    "distractions",
+    "year",
+    "autumn",
+    "air",
+    "feels",
+    "crisp",
+    "tea",
+    "green",
+    "afternoon",
+    "black",
+    "splash",
+    "cold",
+    "milk",
+    "cat",
+    "dog",
+    "dogs",
+    "they",
+    "high",
+    "pets",
+    "bigger",
+    "yard",
+    "subject",
+    "school",
+    "computer",
+    "science",
+    "essays",
+    "only",
+    "pick",
+    "own",
+    "topic",
+    "hobby",
+    "photography",
+    "learning",
+    "sketch",
+    "video",
+    "games",
+    "occasionally",
+    "strategy",
+    "pc",
+    "gaming",
+    "console",
+    "customize",
+    "relax",
+    "putting",
+    "headphones",
+    "zoning",
+    "thirty",
+    "read",
+    "news",
+    "quick",
+    "summary",
+    "makes",
+    "laugh",
+    "most",
+    "unexpected",
+    "jokes",
+    "wordplay",
+    "keeping",
+    "secrets",
+    "vault",
+    "nobody",
+    "hears",
+    "hearing",
+    "song",
+    "unexpectedly",
+    "believe",
+    "luck",
+    "plays",
+    "role",
+    "life",
+    "matters",
+    "puts",
+    "position",
+    "type",
+    "middle",
+    "coding",
+    "windows",
+    "mac",
+    "linux",
+    "servers",
+    "holiday",
+    "everyone",
+    "resolutions",
+    "set",
+    "quarterly",
+    "habit",
+    "proud",
+    "giving",
+    "looks",
+    "workout",
+    "intense",
+    "session",
+    "already",
+    "appreciate",
+    "call",
+    "ill",
+    "ring",
+    "reply",
+    "helping",
+    "nothing",
+    "ok",
+    "mean"
+  ],
+  "word_transitions": {
+    "am": {
+      "sick": 18,
+      "tired": 18,
+      "sleepy": 18,
+      "sad": 18,
+      "stressed": 18,
+      "anxious": 18,
+      "bored": 18,
+      "hungry": 18,
+      "lonely": 18,
+      "frustrated": 18,
+      "hurt": 18,
+      "okay": 18,
+      "fine": 18,
+      "happy": 18,
+      "excited": 18,
+      "eating": 18,
+      "going": 18,
+      "good": 1
+    },
+    "im": {
+      "sorry": 12,
+      "exhausted": 18,
+      "really": 12,
+      "here": 12,
+      "right": 12,
+      "starving": 18,
+      "always": 12,
+      "doing": 24,
+      "free": 12,
+      "totally": 12,
+      "down": 12,
+      "going": 12,
+      "pretty": 10,
+      "in": 10,
+      "all": 10
+    },
+    "im sorry": {
+      "to": 12
+    },
+    "sorry": {
+      "to": 12,
+      "youre": 12,
+      "today": 12,
+      "for": 15
+    },
+    "sorry to": {
+      "hear": 12
+    },
+    "to": {
+      "hear": 48,
+      "rest": 12,
+      "bed": 12,
+      "talk": 30,
+      "dive": 12,
+      "take": 12,
+      "chat": 12,
+      "recover": 12,
+      "reset": 12,
+      "music": 12,
+      "right": 18,
+      "cook": 12,
+      "grab": 18,
+      "go": 12,
+      "your": 12,
+      "chill": 12,
+      "play": 12,
+      "recharge": 10,
+      "clear": 10,
+      "run": 10,
+      "pick": 10,
+      "try": 15,
+      "sketch": 10,
+      "relax": 15,
+      "hop": 15,
+      "you": 10
+    },
+    "to hear": {
+      "that": 24,
+      "from": 12,
+      "you": 12
+    },
+    "hear": {
+      "that": 24,
+      "from": 12,
+      "you": 12
+    },
+    "hear that": {
+      "hope": 12,
+      "keep": 12
+    },
+    "that": {
+      "hope": 12,
+      "keep": 12,
+      "positive": 12,
+      "new": 18,
+      "learns": 10,
+      "sounds": 15,
+      "help": 10,
+      "makes": 15
+    },
+    "that hope": {
+      "you": 12
+    },
+    "hope": {
+      "you": 24,
+      "your": 12,
+      "it": 12
+    },
+    "hope you": {
+      "feel": 12,
+      "slept": 12
+    },
+    "you": {
+      "feel": 42,
+      "need": 12,
+      "worked": 12,
+      "keep": 12,
+      "are": 63,
+      "want": 45,
+      "okay": 36,
+      "good": 48,
+      "doing": 36,
+      "tomorrow": 32,
+      "slept": 12,
+      "later": 27,
+      "soon": 12,
+      "free": 18,
+      "been": 33,
+      "up": 18,
+      "having": 18,
+      "sleep": 18,
+      "send": 18,
+      "get": 18,
+      "stay": 33,
+      "recommend": 18,
+      "would": 12,
+      "listen": 18,
+      "heard": 18,
+      "play": 30,
+      "building": 15,
+      "test": 15,
+      "hungry": 15,
+      "like": 30,
+      "cook": 15,
+      "find": 15,
+      "working": 15,
+      "ever": 15,
+      "prefer": 30,
+      "could": 30,
+      "do": 15,
+      "exercise": 15,
+      "drink": 30,
+      "a": 30,
+      "start": 15,
+      "enjoy": 30,
+      "have": 30,
+      "handle": 15,
+      "take": 15,
+      "can": 10,
+      "read": 15,
+      "laugh": 15,
+      "happy": 15,
+      "believe": 15,
+      "in": 10,
+      "type": 15,
+      "make": 15,
+      "checking": 10,
+      "mean": 1
+    },
+    "you feel": {
+      "better": 12,
+      "like": 15,
+      "stuck": 15
+    },
+    "feel": {
+      "better": 12,
+      "sick": 18,
+      "stuck": 33,
+      "impossible": 18,
+      "ready": 12,
+      "like": 15
+    },
+    "feel better": {
+      "soon": 12
+    },
+    "better": {
+      "soon": 12,
+      "by": 10
+    },
+    "i": {
+      "feel": 36,
+      "have": 46,
+      "missed": 18,
+      "could": 12,
+      "slept": 12,
+      "saw": 12,
+      "got": 22,
+      "mostly": 12,
+      "really": 12,
+      "play": 10,
+      "bring": 15,
+      "havent": 10,
+      "never": 10,
+      "want": 10,
+      "try": 10,
+      "set": 10,
+      "stay": 10
+    },
+    "i feel": {
+      "sick": 18,
+      "stuck": 18
+    },
+    "take": {
+      "it": 12,
+      "good": 12,
+      "a": 70,
+      "care": 34,
+      "your": 25
+    },
+    "take it": {
+      "easy": 12
+    },
+    "it": {
+      "easy": 12,
+      "into": 12,
+      "going": 12,
+      "tastes": 12,
+      "has": 12,
+      "started": 12,
+      "and": 12,
+      "was": 12,
+      "tonight": 12,
+      "cools": 10,
+      "rain": 15,
+      "learn": 15,
+      "new": 10,
+      "detects": 10,
+      "thousands": 10,
+      "the": 10,
+      "back": 10,
+      "be": 15,
+      "a": 10
+    },
+    "it easy": {
+      "today": 12
+    },
+    "easy": {
+      "today": 12
+    },
+    "easy today": {
+      "and": 12
+    },
+    "today": {
+      "and": 12,
+      "go": 12,
+      "was": 12,
+      "just": 12
+    },
+    "today and": {
+      "get": 12
+    },
+    "and": {
+      "get": 12,
+      "try": 12,
+      "rest": 12,
+      "take": 24,
+      "recharge": 12,
+      "let": 24,
+      "tackle": 12,
+      "give": 12,
+      "eat": 12,
+      "clear": 12,
+      "drink": 12,
+      "plan": 12,
+      "focus": 12,
+      "working": 12,
+      "catch": 12,
+      "feel": 12,
+      "listening": 12,
+      "watch": 12,
+      "ready": 12,
+      "just": 12,
+      "human": 12,
+      "hip": 12,
+      "flow": 10,
+      "make": 10,
+      "sunny": 10,
+      "math": 10,
+      "transparent": 10,
+      "answers": 10,
+      "stir": 10,
+      "the": 10,
+      "mystery": 10,
+      "trying": 10,
+      "mountains": 10,
+      "cut": 10,
+      "fresh": 10,
+      "green": 10,
+      "computer": 10,
+      "adventure": 10,
+      "zoning": 10,
+      "clever": 10,
+      "linux": 10,
+      "ill": 10
+    },
+    "and get": {
+      "plenty": 12
+    },
+    "get": {
+      "plenty": 12,
+      "some": 24,
+      "my": 18
+    },
+    "get plenty": {
+      "of": 12
+    },
+    "plenty": {
+      "of": 12
+    },
+    "plenty of": {
+      "rest": 12
+    },
+    "of": {
+      "rest": 12,
+      "yourself": 36,
+      "your": 12,
+      "music": 18,
+      "project": 15,
+      "normal": 15,
+      "lines": 10,
+      "real": 10,
+      "the": 10,
+      "perfection": 10,
+      "year": 15,
+      "cold": 10,
+      "coding": 10
+    },
+    "not": {
+      "feeling": 18,
+      "last": 12,
+      "alone": 12,
+      "much": 24,
+      "yet": 12,
+      "right": 10
+    },
+    "not feeling": {
+      "well": 18
+    },
+    "feeling": {
+      "well": 18,
+      "down": 30,
+      "overwhelmed": 18,
+      "energized": 12,
+      "sore": 10
+    },
+    "drink": {
+      "some": 12,
+      "extra": 12,
+      "a": 15,
+      "coffee": 15
+    },
+    "drink some": {
+      "warm": 12
+    },
+    "some": {
+      "warm": 12,
+      "solid": 12,
+      "deep": 12,
+      "breathing": 12,
+      "cool": 12,
+      "great": 12,
+      "new": 12,
+      "coffee": 12,
+      "food": 18
+    },
+    "some warm": {
+      "water": 12
+    },
+    "warm": {
+      "water": 12,
+      "meal": 12,
+      "and": 10,
+      "like": 10
+    },
+    "warm water": {
+      "and": 12
+    },
+    "water": {
+      "and": 12,
+      "do": 15
+    },
+    "water and": {
+      "try": 12
+    },
+    "and try": {
+      "to": 12
+    },
+    "try": {
+      "to": 22
+    },
+    "try to": {
+      "rest": 12,
+      "run": 10
+    },
+    "to rest": {
+      "up": 12
+    },
+    "rest": {
+      "up": 12,
+      "your": 12,
+      "tonight": 24,
+      "for": 12,
+      "of": 12
+    },
+    "i have": {
+      "a": 46
+    },
+    "have": {
+      "a": 73,
+      "you": 66,
+      "visited": 15,
+      "strengths": 10,
+      "any": 15
+    },
+    "have a": {
+      "headache": 18,
+      "fever": 18,
+      "great": 27,
+      "bigger": 10
+    },
+    "a": {
+      "headache": 18,
+      "bit": 12,
+      "fever": 18,
+      "break": 24,
+      "while": 12,
+      "deep": 22,
+      "time": 12,
+      "few": 34,
+      "bad": 18,
+      "fresh": 12,
+      "warm": 12,
+      "short": 22,
+      "great": 47,
+      "little": 22,
+      "good": 18,
+      "rock": 12,
+      "movie": 12,
+      "light": 20,
+      "jacket": 15,
+      "tricky": 10,
+      "question": 15,
+      "rising": 10,
+      "falling": 10,
+      "show": 15,
+      "week": 10,
+      "day": 15,
+      "morning": 15,
+      "night": 10,
+      "quiet": 10,
+      "huge": 10,
+      "team": 15,
+      "splash": 10,
+      "cat": 15,
+      "bigger": 10,
+      "hobby": 15,
+      "quick": 25,
+      "word": 10,
+      "favorite": 10,
+      "big": 15,
+      "problem": 10
+    },
+    "step": {
+      "away": 12,
+      "back": 12
+    },
+    "step away": {
+      "from": 12
+    },
+    "away": {
+      "from": 12
+    },
+    "away from": {
+      "screens": 12
+    },
+    "from": {
+      "screens": 12,
+      "you": 12,
+      "letter": 10,
+      "regular": 15
+    },
+    "from screens": {
+      "and": 12
+    },
+    "screens": {
+      "and": 12
+    },
+    "screens and": {
+      "rest": 12
+    },
+    "and rest": {
+      "your": 12
+    },
+    "rest your": {
+      "eyes": 12
+    },
+    "your": {
+      "eyes": 12,
+      "energy": 24,
+      "mind": 24,
+      "head": 12,
+      "muscles": 12,
+      "focus": 12,
+      "day": 42,
+      "meal": 12,
+      "morning": 18,
+      "plans": 18,
+      "phone": 12,
+      "favorite": 92,
+      "project": 15,
+      "dream": 15,
+      "coffee": 15,
+      "workout": 15,
+      "time": 10
+    },
+    "your eyes": {
+      "for": 12
+    },
+    "eyes": {
+      "for": 12
+    },
+    "eyes for": {
+      "a": 12
+    },
+    "for": {
+      "a": 36,
+      "five": 12,
+      "checking": 12,
+      "asking": 24,
+      "eight": 12,
+      "tonight": 18,
+      "tacos": 12,
+      "you": 18,
+      "tomorrow": 18,
+      "about": 10,
+      "fun": 10,
+      "one": 10,
+      "thirty": 10,
+      "daily": 10,
+      "servers": 10,
+      "the": 15,
+      "helping": 15,
+      "today": 15
+    },
+    "for a": {
+      "bit": 12,
+      "while": 12,
+      "few": 12
+    },
+    "stay": {
+      "hydrated": 12,
+      "up": 18,
+      "motivated": 15,
+      "focused": 10
+    },
+    "stay hydrated": {
+      "and": 12
+    },
+    "hydrated": {
+      "and": 12
+    },
+    "hydrated and": {
+      "take": 12
+    },
+    "and take": {
+      "good": 12,
+      "a": 12
+    },
+    "take good": {
+      "care": 12
+    },
+    "good": {
+      "care": 12,
+      "to": 12,
+      "thanks": 24,
+      "over": 12,
+      "morning": 33,
+      "night": 33,
+      "week": 18,
+      "for": 18,
+      "at": 40,
+      "lately": 15,
+      "today": 1
+    },
+    "good care": {
+      "of": 12
+    },
+    "care": {
+      "of": 36,
+      "talk": 10
+    },
+    "care of": {
+      "yourself": 36
+    },
+    "of yourself": {
+      "today": 12,
+      "first": 12
+    },
+    "yourself": {
+      "today": 12,
+      "some": 12,
+      "first": 12,
+      "up": 12
+    },
+    "sounds": {
+      "like": 12,
+      "great": 12,
+      "really": 15
+    },
+    "sounds like": {
+      "you": 12
+    },
+    "like": {
+      "you": 12,
+      "a": 12,
+      "artists": 12,
+      "outside": 15,
+      "eating": 15,
+      "noodles": 10,
+      "spicy": 15,
+      "working": 15
+    },
+    "like you": {
+      "need": 12
+    },
+    "you need": {
+      "some": 12
+    },
+    "need": {
+      "some": 12,
+      "any": 15
+    },
+    "need some": {
+      "solid": 12
+    },
+    "some solid": {
+      "rest": 12
+    },
+    "solid": {
+      "rest": 12
+    },
+    "solid rest": {
+      "tonight": 12
+    },
+    "you worked": {
+      "hard": 12
+    },
+    "worked": {
+      "hard": 12,
+      "out": 10
+    },
+    "worked hard": {
+      "today": 12
+    },
+    "hard": {
+      "today": 12,
+      "work": 10
+    },
+    "hard today": {
+      "go": 12
+    },
+    "today go": {
+      "get": 12
+    },
+    "go": {
+      "get": 12,
+      "grab": 12
+    },
+    "go get": {
+      "some": 12
+    },
+    "get some": {
+      "deep": 12,
+      "great": 12
+    },
+    "some deep": {
+      "sleep": 12
+    },
+    "deep": {
+      "sleep": 12,
+      "breath": 12,
+      "story": 10
+    },
+    "head": {
+      "to": 12,
+      "first": 12
+    },
+    "head to": {
+      "bed": 12
+    },
+    "to bed": {
+      "early": 12
+    },
+    "bed": {
+      "early": 12
+    },
+    "bed early": {
+      "and": 12
+    },
+    "early": {
+      "and": 12,
+      "but": 12
+    },
+    "early and": {
+      "recharge": 12
+    },
+    "and recharge": {
+      "your": 12
+    },
+    "recharge": {
+      "your": 12
+    },
+    "recharge your": {
+      "energy": 12
+    },
+    "so": {
+      "drained": 18,
+      "you": 12,
+      "far": 24,
+      "late": 18,
+      "i": 10
+    },
+    "take a": {
+      "break": 24,
+      "deep": 12,
+      "few": 12,
+      "short": 22
+    },
+    "a break": {
+      "and": 24
+    },
+    "break": {
+      "and": 24,
+      "it": 12
+    },
+    "break and": {
+      "let": 12,
+      "eat": 12
+    },
+    "and let": {
+      "your": 12,
+      "things": 12
+    },
+    "let": {
+      "your": 12,
+      "things": 12
+    },
+    "let your": {
+      "mind": 12
+    },
+    "your mind": {
+      "rest": 12
+    },
+    "mind": {
+      "rest": 12
+    },
+    "mind rest": {
+      "for": 12
+    },
+    "rest for": {
+      "a": 12
+    },
+    "im really": {
+      "sorry": 12
+    },
+    "really": {
+      "sorry": 12,
+      "well": 12,
+      "good": 12,
+      "like": 12,
+      "clever": 15
+    },
+    "really sorry": {
+      "youre": 12
+    },
+    "sorry youre": {
+      "feeling": 12
+    },
+    "youre": {
+      "feeling": 12
+    },
+    "youre feeling": {
+      "down": 12
+    },
+    "feeling down": {
+      "im": 12
+    },
+    "down": {
+      "im": 12,
+      "and": 12,
+      "for": 12,
+      "later": 10
+    },
+    "down im": {
+      "here": 12
+    },
+    "im here": {
+      "to": 12
+    },
+    "here": {
+      "to": 12,
+      "whenever": 12,
+      "feeling": 12
+    },
+    "here to": {
+      "talk": 12
+    },
+    "hang": {
+      "in": 12
+    },
+    "hang in": {
+      "there": 12
+    },
+    "in": {
+      "there": 12,
+      "the": 52,
+      "and": 12,
+      "fifteen": 10,
+      "front": 10,
+      "winter": 10,
+      "a": 15,
+      "school": 15,
+      "life": 15,
+      "position": 10
+    },
+    "in there": {
+      "rough": 12
+    },
+    "there": {
+      "rough": 12,
+      "how": 30,
+      "hope": 12,
+      "today": 15,
+      "before": 15
+    },
+    "there rough": {
+      "days": 12
+    },
+    "rough": {
+      "days": 12,
+      "tomorrow": 12
+    },
+    "rough days": {
+      "do": 12
+    },
+    "days": {
+      "do": 12
+    },
+    "days do": {
+      "not": 12
+    },
+    "do": {
+      "not": 12,
+      "you": 337,
+      "when": 15
+    },
+    "do not": {
+      "last": 12
+    },
+    "not last": {
+      "forever": 12
+    },
+    "last": {
+      "forever": 12,
+      "night": 28
+    },
+    "a deep": {
+      "breath": 12,
+      "story": 10
+    },
+    "deep breath": {
+      "and": 12
+    },
+    "breath": {
+      "and": 12
+    },
+    "breath and": {
+      "tackle": 12
+    },
+    "and tackle": {
+      "one": 12
+    },
+    "tackle": {
+      "one": 12
+    },
+    "tackle one": {
+      "small": 12
+    },
+    "one": {
+      "small": 12,
+      "because": 10,
+      "night": 10,
+      "habit": 15
+    },
+    "one small": {
+      "thing": 12
+    },
+    "small": {
+      "thing": 12,
+      "that": 15
+    },
+    "small thing": {
+      "at": 12
+    },
+    "thing": {
+      "at": 12
+    },
+    "thing at": {
+      "a": 12
+    },
+    "at": {
+      "a": 12,
+      "all": 34,
+      "home": 12,
+      "the": 12,
+      "pasta": 10,
+      "saving": 15,
+      "keeping": 15
+    },
+    "at a": {
+      "time": 12
+    },
+    "pause": {
+      "for": 12
+    },
+    "pause for": {
+      "a": 12
+    },
+    "a few": {
+      "minutes": 12,
+      "steady": 12,
+      "years": 10
+    },
+    "few": {
+      "minutes": 12,
+      "steady": 12,
+      "years": 10
+    },
+    "few minutes": {
+      "and": 12
+    },
+    "minutes": {
+      "and": 34
+    },
+    "minutes and": {
+      "give": 12,
+      "clear": 12,
+      "ill": 10
+    },
+    "and give": {
+      "yourself": 12
+    },
+    "give": {
+      "yourself": 12,
+      "your": 12,
+      "me": 10
+    },
+    "give yourself": {
+      "some": 12
+    },
+    "yourself some": {
+      "breathing": 12
+    },
+    "some breathing": {
+      "room": 12
+    },
+    "breathing": {
+      "room": 12
+    },
+    "slow": {
+      "down": 12
+    },
+    "slow down": {
+      "and": 12
+    },
+    "down and": {
+      "take": 12
+    },
+    "few steady": {
+      "breaths": 12
+    },
+    "steady": {
+      "breaths": 12
+    },
+    "steady breaths": {
+      "im": 12
+    },
+    "breaths": {
+      "im": 12
+    },
+    "breaths im": {
+      "right": 12
+    },
+    "im right": {
+      "here": 12
+    },
+    "right": {
+      "here": 12,
+      "now": 60,
+      "in": 10
+    },
+    "had": {
+      "a": 18
+    },
+    "had a": {
+      "bad": 18
+    },
+    "a bad": {
+      "day": 18
+    },
+    "bad": {
+      "day": 18
+    },
+    "sorry today": {
+      "was": 12
+    },
+    "today was": {
+      "rough": 12
+    },
+    "was": {
+      "rough": 12,
+      "your": 48,
+      "the": 33,
+      "about": 12,
+      "traffic": 15
+    },
+    "was rough": {
+      "tomorrow": 12
+    },
+    "rough tomorrow": {
+      "is": 12
+    },
+    "tomorrow": {
+      "is": 12,
+      "morning": 22
+    },
+    "tomorrow is": {
+      "a": 12
+    },
+    "is": {
+      "a": 12,
+      "it": 12,
+      "going": 24,
+      "totally": 12,
+      "your": 80,
+      "fast": 10,
+      "the": 10
+    },
+    "is a": {
+      "fresh": 12
+    },
+    "a fresh": {
+      "start": 12
+    },
+    "fresh": {
+      "start": 12,
+      "fruit": 10,
+      "energy": 10
+    },
+    "lets": {
+      "find": 12,
+      "meet": 12,
+      "make": 10
+    },
+    "lets find": {
+      "something": 12
+    },
+    "find": {
+      "something": 12,
+      "parking": 15
+    },
+    "find something": {
+      "fun": 12
+    },
+    "something": {
+      "fun": 12,
+      "good": 12,
+      "warm": 10,
+      "small": 15
+    },
+    "something fun": {
+      "or": 12
+    },
+    "fun": {
+      "or": 12,
+      "trips": 15
+    },
+    "fun or": {
+      "creative": 12
+    },
+    "or": {
+      "creative": 12,
+      "pizza": 12,
+      "grilled": 10,
+      "fresh": 10,
+      "tv": 15,
+      "lift": 10,
+      "evening": 15,
+      "three": 10,
+      "night": 15,
+      "spanish": 10,
+      "beaches": 15,
+      "in": 15,
+      "tea": 15,
+      "dog": 15,
+      "learning": 10,
+      "console": 15,
+      "linux": 15
+    },
+    "or creative": {
+      "to": 12
+    },
+    "creative": {
+      "to": 12
+    },
+    "creative to": {
+      "dive": 12
+    },
+    "to dive": {
+      "into": 12
+    },
+    "dive": {
+      "into": 12
+    },
+    "go grab": {
+      "a": 12
+    },
+    "grab": {
+      "a": 12,
+      "some": 18
+    },
+    "grab a": {
+      "warm": 12
+    },
+    "a warm": {
+      "meal": 12
+    },
+    "warm meal": {
+      "so": 12
+    },
+    "meal": {
+      "so": 12,
+      "hope": 12
+    },
+    "meal so": {
+      "you": 12
+    },
+    "so you": {
+      "keep": 12
+    },
+    "you keep": {
+      "your": 12
+    },
+    "keep": {
+      "your": 12,
+      "that": 12
+    },
+    "keep your": {
+      "energy": 12
+    },
+    "your energy": {
+      "up": 12
+    },
+    "energy": {
+      "up": 12,
+      "rolling": 12,
+      "and": 10
+    },
+    "definitely": {
+      "time": 12,
+      "you": 12,
+      "a": 10
+    },
+    "definitely time": {
+      "to": 12
+    },
+    "time": {
+      "to": 24,
+      "works": 18,
+      "of": 15
+    },
+    "time to": {
+      "take": 12,
+      "recover": 12
+    },
+    "to take": {
+      "a": 12
+    },
+    "and eat": {
+      "something": 12
+    },
+    "eat": {
+      "something": 12
+    },
+    "eat something": {
+      "good": 12
+    },
+    "you are": {
+      "not": 12,
+      "doing": 12,
+      "looking": 12,
+      "very": 12,
+      "proud": 15
+    },
+    "are": {
+      "not": 12,
+      "sore": 18,
+      "you": 177,
+      "doing": 12,
+      "looking": 12,
+      "very": 12,
+      "your": 18,
+      "we": 18,
+      "my": 10,
+      "proud": 15,
+      "already": 10
+    },
+    "are not": {
+      "alone": 12
+    },
+    "not alone": {
+      "im": 12
+    },
+    "alone": {
+      "im": 12,
+      "or": 15
+    },
+    "alone im": {
+      "always": 12
+    },
+    "im always": {
+      "here": 12
+    },
+    "always": {
+      "here": 12,
+      "bring": 10,
+      "fun": 10
+    },
+    "always here": {
+      "whenever": 12
+    },
+    "here whenever": {
+      "you": 12
+    },
+    "whenever": {
+      "you": 12
+    },
+    "whenever you": {
+      "want": 12
+    },
+    "you want": {
+      "to": 45
+    },
+    "want": {
+      "to": 60,
+      "a": 10
+    },
+    "want to": {
+      "chat": 12,
+      "grab": 18,
+      "try": 15,
+      "hop": 15
+    },
+    "step back": {
+      "for": 12
+    },
+    "back": {
+      "for": 12,
+      "in": 10
+    },
+    "back for": {
+      "five": 12
+    },
+    "for five": {
+      "minutes": 12
+    },
+    "five": {
+      "minutes": 22,
+      "languages": 10
+    },
+    "five minutes": {
+      "and": 22
+    },
+    "and clear": {
+      "your": 12
+    },
+    "clear": {
+      "your": 12,
+      "skies": 10,
+      "my": 10
+    },
+    "clear your": {
+      "head": 12
+    },
+    "your head": {
+      "first": 12
+    },
+    "take care": {
+      "of": 24,
+      "talk": 10
+    },
+    "yourself first": {
+      "and": 12
+    },
+    "first": {
+      "and": 22,
+      "step": 12
+    },
+    "first and": {
+      "let": 12,
+      "cut": 10
+    },
+    "let things": {
+      "heal": 12
+    },
+    "things": {
+      "heal": 12,
+      "feel": 18
+    },
+    "things heal": {
+      "slowly": 12
+    },
+    "heal": {
+      "slowly": 12
+    },
+    "my": {
+      "legs": 18,
+      "deadline": 18,
+      "friend": 12,
+      "message": 18,
+      "laptop": 10,
+      "top": 10,
+      "head": 10,
+      "best": 10,
+      "own": 10
+    },
+    "my legs": {
+      "are": 18
+    },
+    "legs": {
+      "are": 28
+    },
+    "legs are": {
+      "sore": 18,
+      "already": 10
+    },
+    "give your": {
+      "muscles": 12
+    },
+    "your muscles": {
+      "time": 12
+    },
+    "muscles": {
+      "time": 12
+    },
+    "muscles time": {
+      "to": 12
+    },
+    "to recover": {
+      "and": 12
+    },
+    "recover": {
+      "and": 12
+    },
+    "recover and": {
+      "drink": 12
+    },
+    "and drink": {
+      "extra": 12
+    },
+    "drink extra": {
+      "water": 12
+    },
+    "extra": {
+      "water": 12
+    },
+    "a short": {
+      "walk": 22
+    },
+    "short": {
+      "walk": 22
+    },
+    "short walk": {
+      "outside": 22
+    },
+    "walk": {
+      "outside": 22
+    },
+    "walk outside": {
+      "to": 22
+    },
+    "outside": {
+      "to": 22
+    },
+    "outside to": {
+      "reset": 12,
+      "clear": 10
+    },
+    "to reset": {
+      "your": 12
+    },
+    "reset": {
+      "your": 12
+    },
+    "reset your": {
+      "focus": 12
+    },
+    "i missed": {
+      "my": 18
+    },
+    "missed": {
+      "my": 18
+    },
+    "missed my": {
+      "deadline": 18
+    },
+    "dont": {
+      "beat": 12
+    },
+    "dont beat": {
+      "yourself": 12
+    },
+    "beat": {
+      "yourself": 12
+    },
+    "beat yourself": {
+      "up": 12
+    },
+    "yourself up": {
+      "just": 12
+    },
+    "up": {
+      "just": 12,
+      "to": 18,
+      "so": 18,
+      "reading": 12,
+      "when": 10
+    },
+    "up just": {
+      "regroup": 12
+    },
+    "just": {
+      "regroup": 12,
+      "the": 12,
+      "chilling": 12,
+      "relaxing": 24,
+      "staying": 24,
+      "a": 32,
+      "sitting": 12,
+      "sent": 12,
+      "replied": 12,
+      "for": 10
+    },
+    "just regroup": {
+      "and": 12
+    },
+    "regroup": {
+      "and": 12
+    },
+    "regroup and": {
+      "plan": 12
+    },
+    "and plan": {
+      "the": 12
+    },
+    "plan": {
+      "the": 12
+    },
+    "plan the": {
+      "next": 12
+    },
+    "the": {
+      "next": 12,
+      "first": 12,
+      "coffee": 12,
+      "evening": 12,
+      "details": 18,
+      "book": 18,
+      "main": 12,
+      "weather": 15,
+      "wave": 10,
+      "spicier": 10,
+      "better": 10,
+      "way": 25,
+      "building": 10,
+      "whole": 10,
+      "coast": 10,
+      "beaches": 10,
+      "ending": 15,
+      "best": 40,
+      "coolest": 15,
+      "problem": 10,
+      "hardest": 10,
+      "air": 10,
+      "morning": 20,
+      "afternoon": 10,
+      "news": 15,
+      "most": 15,
+      "middle": 10,
+      "late": 15
+    },
+    "the next": {
+      "step": 12
+    },
+    "next": {
+      "step": 12,
+      "month": 10
+    },
+    "things feel": {
+      "impossible": 18
+    },
+    "break it": {
+      "into": 12
+    },
+    "it into": {
+      "tiny": 12
+    },
+    "into": {
+      "tiny": 22
+    },
+    "into tiny": {
+      "pieces": 12,
+      "daily": 10
+    },
+    "tiny": {
+      "pieces": 12,
+      "daily": 10
+    },
+    "tiny pieces": {
+      "and": 12
+    },
+    "pieces": {
+      "and": 12
+    },
+    "pieces and": {
+      "focus": 12
+    },
+    "and focus": {
+      "on": 12
+    },
+    "focus": {
+      "on": 22
+    },
+    "focus on": {
+      "just": 12,
+      "progress": 10
+    },
+    "on": {
+      "just": 12,
+      "today": 12,
+      "some": 24,
+      "with": 18,
+      "your": 12,
+      "main": 12,
+      "my": 10,
+      "the": 25,
+      "progress": 10,
+      "headphones": 10,
+      "unexpectedly": 10,
+      "a": 15
+    },
+    "on just": {
+      "the": 12
+    },
+    "just the": {
+      "first": 12
+    },
+    "the first": {
+      "step": 12
+    },
+    "hey": {
+      "there": 12,
+      "man": 12,
+      "how": 18,
+      "you": 18
+    },
+    "hey there": {
+      "how": 12
+    },
+    "there how": {
+      "is": 30
+    },
+    "how": {
+      "is": 45,
+      "about": 12,
+      "are": 36,
+      "you": 18,
+      "have": 18,
+      "was": 48,
+      "long": 15,
+      "does": 15,
+      "did": 15,
+      "do": 45,
+      "much": 15,
+      "to": 10,
+      "fast": 15
+    },
+    "how is": {
+      "it": 12,
+      "your": 33
+    },
+    "is it": {
+      "going": 12
+    },
+    "yo": {
+      "whats": 30
+    },
+    "yo whats": {
+      "going": 30
+    },
+    "whats": {
+      "going": 30,
+      "up": 18,
+      "on": 12,
+      "the": 60,
+      "your": 45,
+      "a": 30,
+      "something": 15,
+      "one": 15
+    },
+    "whats going": {
+      "on": 30
+    },
+    "going": {
+      "on": 30,
+      "well": 12,
+      "smoothly": 12,
+      "bed": 18,
+      "to": 24
+    },
+    "going on": {
+      "today": 12,
+      "with": 18
+    },
+    "hey man": {
+      "good": 12
+    },
+    "man": {
+      "good": 12,
+      "you": 18
+    },
+    "man good": {
+      "to": 12
+    },
+    "good to": {
+      "hear": 12
+    },
+    "hear from": {
+      "you": 12
+    },
+    "hi": {
+      "there": 30
+    },
+    "hi there": {
+      "hope": 12,
+      "how": 18
+    },
+    "there hope": {
+      "your": 12
+    },
+    "hope your": {
+      "day": 12
+    },
+    "your day": {
+      "is": 12,
+      "going": 18
+    },
+    "day": {
+      "is": 12,
+      "going": 18,
+      "long": 10,
+      "instead": 10
+    },
+    "day is": {
+      "going": 12
+    },
+    "is going": {
+      "well": 12,
+      "smoothly": 12
+    },
+    "not much": {
+      "just": 24
+    },
+    "much": {
+      "just": 24,
+      "water": 15
+    },
+    "much just": {
+      "chilling": 12,
+      "relaxing": 12
+    },
+    "just chilling": {
+      "how": 12
+    },
+    "chilling": {
+      "how": 12
+    },
+    "chilling how": {
+      "about": 12
+    },
+    "how about": {
+      "you": 12
+    },
+    "about": {
+      "you": 12,
+      "future": 12,
+      "three": 10,
+      "visiting": 10
+    },
+    "just relaxing": {
+      "and": 24
+    },
+    "relaxing": {
+      "and": 24
+    },
+    "relaxing and": {
+      "working": 12,
+      "listening": 12
+    },
+    "and working": {
+      "on": 12
+    },
+    "working": {
+      "on": 24,
+      "after": 10,
+      "this": 15,
+      "alone": 15
+    },
+    "working on": {
+      "some": 24
+    },
+    "on some": {
+      "cool": 12,
+      "new": 12
+    },
+    "some cool": {
+      "ideas": 12
+    },
+    "cool": {
+      "ideas": 12
+    },
+    "yeah": {
+      "im": 36,
+      "total": 10
+    },
+    "yeah im": {
+      "doing": 12,
+      "free": 12,
+      "totally": 12
+    },
+    "im doing": {
+      "good": 12,
+      "really": 12
+    },
+    "doing": {
+      "good": 12,
+      "really": 24,
+      "alright": 12,
+      "today": 18
+    },
+    "doing good": {
+      "thanks": 12
+    },
+    "good thanks": {
+      "for": 24
+    },
+    "thanks": {
+      "for": 51
+    },
+    "thanks for": {
+      "checking": 12,
+      "asking": 24,
+      "helping": 15
+    },
+    "for checking": {
+      "in": 12
+    },
+    "checking": {
+      "in": 22
+    },
+    "all": {
+      "good": 12,
+      "everything": 12,
+      "day": 10,
+      "the": 10,
+      "set": 10,
+      "take": 10
+    },
+    "all good": {
+      "over": 12
+    },
+    "good over": {
+      "here": 12
+    },
+    "over": {
+      "here": 12,
+      "to": 12,
+      "there": 15
+    },
+    "over here": {
+      "feeling": 12
+    },
+    "here feeling": {
+      "energized": 12
+    },
+    "feeling energized": {
+      "today": 12
+    },
+    "energized": {
+      "today": 12
+    },
+    "how are": {
+      "you": 36
+    },
+    "doing really": {
+      "well": 12,
+      "good": 12
+    },
+    "really well": {
+      "thanks": 12
+    },
+    "well": {
+      "thanks": 12,
+      "and": 24,
+      "last": 18
+    },
+    "well thanks": {
+      "for": 12
+    },
+    "how you": {
+      "doing": 18
+    },
+    "pretty": {
+      "great": 12,
+      "smooth": 12,
+      "good": 10,
+      "fast": 10
+    },
+    "pretty great": {
+      "today": 12
+    },
+    "great": {
+      "today": 12,
+      "rest": 24,
+      "working": 12,
+      "im": 12,
+      "space": 10,
+      "night": 15,
+      "day": 10
+    },
+    "great today": {
+      "just": 12
+    },
+    "today just": {
+      "staying": 12
+    },
+    "just staying": {
+      "focused": 12,
+      "busy": 12
+    },
+    "staying": {
+      "focused": 12,
+      "busy": 12
+    },
+    "glad": {
+      "to": 12,
+      "everything": 22,
+      "i": 12
+    },
+    "glad to": {
+      "hear": 12
+    },
+    "hear you": {
+      "are": 12
+    },
+    "are doing": {
+      "alright": 12
+    },
+    "awesome": {
+      "glad": 12,
+      "tell": 12
+    },
+    "awesome glad": {
+      "everything": 12
+    },
+    "glad everything": {
+      "is": 12,
+      "worked": 10
+    },
+    "everything": {
+      "is": 24,
+      "went": 12,
+      "over": 12,
+      "worked": 10
+    },
+    "everything is": {
+      "going": 12,
+      "totally": 12
+    },
+    "love": {
+      "to": 12,
+      "the": 12,
+      "it": 10
+    },
+    "love to": {
+      "hear": 12
+    },
+    "that keep": {
+      "that": 12
+    },
+    "keep that": {
+      "positive": 12
+    },
+    "that positive": {
+      "energy": 12
+    },
+    "positive": {
+      "energy": 12
+    },
+    "positive energy": {
+      "rolling": 12
+    },
+    "thats": {
+      "awesome": 12
+    },
+    "thats awesome": {
+      "tell": 12
+    },
+    "awesome tell": {
+      "me": 12
+    },
+    "tell": {
+      "me": 12
+    },
+    "tell me": {
+      "what": 12
+    },
+    "me": {
+      "what": 12,
+      "the": 18,
+      "burn": 10,
+      "five": 10,
+      "out": 15
+    },
+    "me what": {
+      "you": 12
+    },
+    "what": {
+      "you": 12,
+      "are": 36,
+      "time": 18,
+      "was": 33,
+      "kind": 33,
+      "happens": 15,
+      "do": 31,
+      "is": 30,
+      "would": 15,
+      "language": 15,
+      "makes": 15
+    },
+    "what you": {
+      "are": 12
+    },
+    "are looking": {
+      "forward": 12
+    },
+    "looking": {
+      "forward": 12,
+      "like": 15
+    },
+    "looking forward": {
+      "to": 12
+    },
+    "forward": {
+      "to": 12
+    },
+    "enjoy": {
+      "your": 12,
+      "traveling": 15,
+      "writing": 15
+    },
+    "enjoy your": {
+      "meal": 12
+    },
+    "your meal": {
+      "hope": 12
+    },
+    "meal hope": {
+      "it": 12
+    },
+    "hope it": {
+      "tastes": 12
+    },
+    "it tastes": {
+      "amazing": 12
+    },
+    "tastes": {
+      "amazing": 12
+    },
+    "am going": {
+      "bed": 18
+    },
+    "sleep": {
+      "well": 45,
+      "tight": 12
+    },
+    "sleep well": {
+      "and": 12,
+      "last": 18
+    },
+    "well and": {
+      "catch": 12,
+      "feel": 12
+    },
+    "and catch": {
+      "you": 12
+    },
+    "catch": {
+      "you": 34
+    },
+    "catch you": {
+      "tomorrow": 22,
+      "soon": 12
+    },
+    "you tomorrow": {
+      "morning": 22
+    },
+    "morning": {
+      "hope": 12,
+      "workouts": 15,
+      "person": 15,
+      "and": 10,
+      "ready": 15,
+      "lets": 10
+    },
+    "morning hope": {
+      "you": 12
+    },
+    "you slept": {
+      "well": 12
+    },
+    "slept": {
+      "well": 12,
+      "like": 12
+    },
+    "slept well": {
+      "and": 12
+    },
+    "and feel": {
+      "ready": 12
+    },
+    "sleep tight": {
+      "get": 12
+    },
+    "tight": {
+      "get": 12,
+      "deadlines": 15
+    },
+    "tight get": {
+      "some": 12
+    },
+    "some great": {
+      "rest": 12
+    },
+    "great rest": {
+      "tonight": 12,
+      "of": 12
+    },
+    "see": {
+      "you": 27
+    },
+    "see you": {
+      "later": 27
+    },
+    "you later": {
+      "take": 12,
+      "have": 15
+    },
+    "later": {
+      "take": 12,
+      "have": 15
+    },
+    "later take": {
+      "care": 12
+    },
+    "you soon": {
+      "have": 12
+    },
+    "soon": {
+      "have": 12
+    },
+    "soon have": {
+      "a": 12
+    },
+    "a great": {
+      "rest": 12,
+      "space": 10,
+      "night": 15,
+      "day": 10
+    },
+    "rest of": {
+      "your": 12
+    },
+    "of your": {
+      "day": 12
+    },
+    "are very": {
+      "welcome": 12
+    },
+    "very": {
+      "welcome": 12
+    },
+    "very welcome": {
+      "anytime": 12
+    },
+    "welcome": {
+      "anytime": 12
+    },
+    "welcome anytime": {
+      "at": 12
+    },
+    "anytime": {
+      "at": 12,
+      "glad": 10
+    },
+    "anytime at": {
+      "all": 12
+    },
+    "thank": {
+      "you": 18
+    },
+    "glad i": {
+      "could": 12
+    },
+    "i could": {
+      "help": 12
+    },
+    "could": {
+      "help": 12,
+      "rewatch": 15,
+      "learn": 15
+    },
+    "could help": {
+      "out": 12
+    },
+    "help": {
+      "out": 12,
+      "me": 10,
+      "people": 10,
+      "with": 15
+    },
+    "help out": {
+      "my": 12
+    },
+    "out": {
+      "my": 12,
+      "for": 10,
+      "earlier": 15,
+      "smoothly": 10
+    },
+    "out my": {
+      "friend": 12
+    },
+    "no": {
+      "worries": 12,
+      "clear": 10,
+      "taking": 10,
+      "problem": 10
+    },
+    "no worries": {
+      "at": 12
+    },
+    "worries": {
+      "at": 12
+    },
+    "worries at": {
+      "all": 12
+    },
+    "at all": {
+      "everything": 12,
+      "take": 10
+    },
+    "all everything": {
+      "is": 12
+    },
+    "is totally": {
+      "fine": 12
+    },
+    "totally": {
+      "fine": 24
+    },
+    "hey how": {
+      "are": 18
+    },
+    "are you": {
+      "doing": 18,
+      "up": 18,
+      "having": 18,
+      "building": 15,
+      "hungry": 15,
+      "working": 15,
+      "a": 30,
+      "good": 30
+    },
+    "you doing": {
+      "today": 18
+    },
+    "really good": {
+      "thanks": 12
+    },
+    "is your": {
+      "day": 18,
+      "favorite": 32,
+      "project": 15,
+      "dream": 15
+    },
+    "pretty smooth": {
+      "so": 12
+    },
+    "smooth": {
+      "so": 12
+    },
+    "smooth so": {
+      "far": 12
+    },
+    "so far": {
+      "just": 12
+    },
+    "far": {
+      "just": 12
+    },
+    "far just": {
+      "staying": 12
+    },
+    "on with": {
+      "you": 18
+    },
+    "with": {
+      "you": 18,
+      "strong": 10,
+      "a": 20,
+      "smart": 10,
+      "just": 10,
+      "anything": 15
+    },
+    "and listening": {
+      "to": 12
+    },
+    "listening": {
+      "to": 12
+    },
+    "listening to": {
+      "music": 12
+    },
+    "sup": {
+      "man": 18
+    },
+    "sup man": {
+      "you": 18
+    },
+    "man you": {
+      "free": 18
+    },
+    "you free": {
+      "to": 18
+    },
+    "free": {
+      "to": 18,
+      "whats": 12
+    },
+    "free to": {
+      "talk": 18
+    },
+    "im free": {
+      "whats": 12
+    },
+    "free whats": {
+      "on": 12
+    },
+    "whats on": {
+      "your": 12
+    },
+    "on your": {
+      "mind": 12
+    },
+    "hey you": {
+      "okay": 18
+    },
+    "im totally": {
+      "fine": 12
+    },
+    "totally fine": {
+      "just": 12
+    },
+    "fine": {
+      "just": 12
+    },
+    "fine just": {
+      "a": 12
+    },
+    "just a": {
+      "little": 12,
+      "splash": 10,
+      "quick": 10
+    },
+    "a little": {
+      "tired": 12,
+      "piano": 10
+    },
+    "little": {
+      "tired": 12,
+      "piano": 10
+    },
+    "how have": {
+      "you": 18
+    },
+    "have you": {
+      "been": 33,
+      "heard": 18,
+      "ever": 15
+    },
+    "you been": {
+      "lately": 18,
+      "making": 15
+    },
+    "been": {
+      "lately": 18,
+      "great": 12,
+      "super": 12,
+      "making": 15,
+      "there": 15
+    },
+    "ive": {
+      "been": 12
+    },
+    "ive been": {
+      "great": 12
+    },
+    "been great": {
+      "working": 12
+    },
+    "great working": {
+      "on": 12
+    },
+    "some new": {
+      "projects": 12
+    },
+    "new": {
+      "projects": 12,
+      "album": 18,
+      "word": 10,
+      "tools": 10,
+      "cities": 10,
+      "years": 25
+    },
+    "what are": {
+      "you": 18,
+      "your": 18
+    },
+    "you up": {
+      "to": 18
+    },
+    "up to": {
+      "right": 18
+    },
+    "to right": {
+      "now": 18
+    },
+    "just sitting": {
+      "at": 12
+    },
+    "sitting": {
+      "at": 12
+    },
+    "sitting at": {
+      "home": 12
+    },
+    "at home": {
+      "drinking": 12
+    },
+    "home": {
+      "drinking": 12
+    },
+    "home drinking": {
+      "some": 12
+    },
+    "drinking": {
+      "some": 12
+    },
+    "drinking some": {
+      "coffee": 12
+    },
+    "you having": {
+      "a": 18
+    },
+    "having": {
+      "a": 18
+    },
+    "having a": {
+      "good": 18
+    },
+    "a good": {
+      "week": 18
+    },
+    "yes": {
+      "it": 12,
+      "locked": 12,
+      "i": 12,
+      "every": 10,
+      "parked": 10,
+      "exploring": 10
+    },
+    "yes it": {
+      "has": 12
+    },
+    "it has": {
+      "been": 12
+    },
+    "has": {
+      "been": 12
+    },
+    "has been": {
+      "super": 12
+    },
+    "been super": {
+      "productive": 12
+    },
+    "super": {
+      "productive": 12
+    },
+    "super productive": {
+      "so": 12
+    },
+    "productive": {
+      "so": 12
+    },
+    "productive so": {
+      "far": 12
+    },
+    "how was": {
+      "your": 33,
+      "traffic": 15
+    },
+    "was your": {
+      "morning": 18,
+      "favorite": 15,
+      "workout": 15
+    },
+    "it started": {
+      "early": 12
+    },
+    "started": {
+      "early": 12
+    },
+    "started early": {
+      "but": 12
+    },
+    "early but": {
+      "everything": 12
+    },
+    "but": {
+      "everything": 12,
+      "hard": 10
+    },
+    "but everything": {
+      "went": 12
+    },
+    "everything went": {
+      "well": 12
+    },
+    "went": {
+      "well": 12
+    },
+    "did": {
+      "you": 99,
+      "it": 15
+    },
+    "did you": {
+      "sleep": 18,
+      "get": 18,
+      "stay": 18,
+      "test": 15,
+      "find": 15,
+      "enjoy": 15
+    },
+    "you sleep": {
+      "well": 18
+    },
+    "well last": {
+      "night": 18
+    },
+    "i slept": {
+      "like": 12
+    },
+    "slept like": {
+      "a": 12
+    },
+    "like a": {
+      "rock": 12
+    },
+    "a rock": {
+      "for": 12
+    },
+    "rock": {
+      "for": 12
+    },
+    "rock for": {
+      "eight": 12
+    },
+    "for eight": {
+      "hours": 12
+    },
+    "eight": {
+      "hours": 12
+    },
+    "are your": {
+      "plans": 18
+    },
+    "your plans": {
+      "for": 18
+    },
+    "plans": {
+      "for": 18
+    },
+    "plans for": {
+      "tonight": 18
+    },
+    "probably": {
+      "going": 12
+    },
+    "probably going": {
+      "to": 12
+    },
+    "going to": {
+      "cook": 12,
+      "play": 12
+    },
+    "to cook": {
+      "dinner": 12
+    },
+    "cook": {
+      "dinner": 12,
+      "well": 15
+    },
+    "cook dinner": {
+      "and": 12
+    },
+    "dinner": {
+      "and": 12
+    },
+    "dinner and": {
+      "watch": 12
+    },
+    "and watch": {
+      "a": 12
+    },
+    "watch": {
+      "a": 12
+    },
+    "watch a": {
+      "movie": 12
+    },
+    "do you": {
+      "want": 18,
+      "listen": 18,
+      "play": 30,
+      "feel": 15,
+      "like": 30,
+      "prefer": 30,
+      "stay": 15,
+      "do": 15,
+      "exercise": 15,
+      "drink": 30,
+      "enjoy": 15,
+      "handle": 15,
+      "take": 15,
+      "have": 15,
+      "read": 15,
+      "believe": 15,
+      "type": 15,
+      "make": 15,
+      "mean": 1
+    },
+    "to grab": {
+      "some": 18
+    },
+    "grab some": {
+      "food": 18
+    },
+    "some food": {
+      "later": 18
+    },
+    "food": {
+      "later": 18,
+      "is": 10
+    },
+    "sounds great": {
+      "im": 12
+    },
+    "great im": {
+      "down": 12
+    },
+    "im down": {
+      "for": 12
+    },
+    "down for": {
+      "tacos": 12
+    },
+    "for tacos": {
+      "or": 12
+    },
+    "tacos": {
+      "or": 12
+    },
+    "tacos or": {
+      "pizza": 12
+    },
+    "where": {
+      "should": 18
+    },
+    "where should": {
+      "we": 18
+    },
+    "should": {
+      "we": 18,
+      "i": 15
+    },
+    "should we": {
+      "meet": 18
+    },
+    "we": {
+      "meet": 18,
+      "still": 18
+    },
+    "we meet": {
+      "up": 18
+    },
+    "meet": {
+      "up": 18,
+      "at": 12
+    },
+    "lets meet": {
+      "at": 12
+    },
+    "meet at": {
+      "the": 12
+    },
+    "at the": {
+      "coffee": 12
+    },
+    "the coffee": {
+      "shop": 12
+    },
+    "coffee": {
+      "shop": 12,
+      "or": 15,
+      "in": 10
+    },
+    "coffee shop": {
+      "on": 12
+    },
+    "shop": {
+      "on": 12
+    },
+    "shop on": {
+      "main": 12
+    },
+    "on main": {
+      "street": 12
+    },
+    "main": {
+      "street": 12,
+      "story": 12
+    },
+    "what time": {
+      "works": 18
+    },
+    "time works": {
+      "best": 18
+    },
+    "works": {
+      "best": 18,
+      "perfectly": 12
+    },
+    "works best": {
+      "for": 18
+    },
+    "best": {
+      "for": 18,
+      "ideas": 10,
+      "advice": 15,
+      "way": 15
+    },
+    "best for": {
+      "you": 18
+    },
+    "around": {
+      "six": 12,
+      "two": 10
+    },
+    "around six": {
+      "in": 12
+    },
+    "six": {
+      "in": 12
+    },
+    "six in": {
+      "the": 12
+    },
+    "in the": {
+      "evening": 12,
+      "morning": 20,
+      "afternoon": 10,
+      "middle": 10
+    },
+    "the evening": {
+      "works": 12
+    },
+    "evening": {
+      "works": 12,
+      "workouts": 25
+    },
+    "evening works": {
+      "perfectly": 12
+    },
+    "are we": {
+      "still": 18
+    },
+    "we still": {
+      "good": 18
+    },
+    "still": {
+      "good": 18
+    },
+    "still good": {
+      "for": 18
+    },
+    "good for": {
+      "tomorrow": 18
+    },
+    "yes locked": {
+      "in": 12
+    },
+    "locked": {
+      "in": 12,
+      "nobody": 10
+    },
+    "locked in": {
+      "and": 12
+    },
+    "in and": {
+      "ready": 12
+    },
+    "and ready": {
+      "to": 12
+    },
+    "ready": {
+      "to": 12,
+      "for": 15
+    },
+    "ready to": {
+      "go": 12
+    },
+    "can": {
+      "you": 33,
+      "it": 15,
+      "customize": 10
+    },
+    "can you": {
+      "send": 18,
+      "cook": 15
+    },
+    "you send": {
+      "me": 18
+    },
+    "send": {
+      "me": 18
+    },
+    "send me": {
+      "the": 18
+    },
+    "me the": {
+      "details": 18
+    },
+    "just sent": {
+      "everything": 12
+    },
+    "sent": {
+      "everything": 12
+    },
+    "sent everything": {
+      "over": 12
+    },
+    "everything over": {
+      "to": 12
+    },
+    "over to": {
+      "your": 12
+    },
+    "to your": {
+      "phone": 12
+    },
+    "you get": {
+      "my": 18
+    },
+    "get my": {
+      "message": 18
+    },
+    "my message": {
+      "earlier": 18
+    },
+    "message": {
+      "earlier": 18
+    },
+    "yes i": {
+      "saw": 12
+    },
+    "i saw": {
+      "it": 12
+    },
+    "saw": {
+      "it": 12,
+      "a": 10,
+      "coming": 10
+    },
+    "saw it": {
+      "and": 12
+    },
+    "it and": {
+      "just": 12
+    },
+    "and just": {
+      "replied": 12
+    },
+    "just replied": {
+      "back": 12
+    },
+    "replied": {
+      "back": 12
+    },
+    "why": {
+      "did": 18,
+      "use": 15
+    },
+    "why did": {
+      "you": 18
+    },
+    "you stay": {
+      "up": 18,
+      "motivated": 15
+    },
+    "stay up": {
+      "so": 18
+    },
+    "up so": {
+      "late": 18
+    },
+    "i got": {
+      "caught": 12,
+      "to": 10
+    },
+    "got": {
+      "caught": 12,
+      "to": 10
+    },
+    "got caught": {
+      "up": 12
+    },
+    "caught": {
+      "up": 12
+    },
+    "caught up": {
+      "reading": 12
+    },
+    "up reading": {
+      "an": 12
+    },
+    "reading": {
+      "an": 12,
+      "it": 18
+    },
+    "reading an": {
+      "amazing": 12
+    },
+    "an": {
+      "amazing": 12,
+      "artificial": 10
+    },
+    "an amazing": {
+      "book": 12
+    },
+    "amazing": {
+      "book": 12
+    },
+    "what was": {
+      "the": 18,
+      "your": 15
+    },
+    "was the": {
+      "book": 18,
+      "ending": 15
+    },
+    "the book": {
+      "about": 18
+    },
+    "book": {
+      "about": 18
+    },
+    "it was": {
+      "about": 12
+    },
+    "was about": {
+      "future": 12
+    },
+    "about future": {
+      "technology": 12
+    },
+    "future": {
+      "technology": 12
+    },
+    "future technology": {
+      "and": 12
+    },
+    "technology": {
+      "and": 12
+    },
+    "technology and": {
+      "human": 12
+    },
+    "and human": {
+      "creativity": 12
+    },
+    "human": {
+      "creativity": 12
+    },
+    "would": {
+      "you": 33,
+      "love": 12,
+      "it": 15
+    },
+    "would you": {
+      "recommend": 18,
+      "start": 15
+    },
+    "you recommend": {
+      "reading": 18
+    },
+    "recommend": {
+      "reading": 18
+    },
+    "recommend reading": {
+      "it": 18
+    },
+    "definitely you": {
+      "would": 12
+    },
+    "you would": {
+      "love": 12
+    },
+    "would love": {
+      "the": 12
+    },
+    "love the": {
+      "main": 12
+    },
+    "the main": {
+      "story": 12
+    },
+    "what kind": {
+      "of": 33
+    },
+    "kind": {
+      "of": 33
+    },
+    "kind of": {
+      "music": 18,
+      "project": 15
+    },
+    "of music": {
+      "do": 18
+    },
+    "music": {
+      "do": 18
+    },
+    "music do": {
+      "you": 18
+    },
+    "you listen": {
+      "to": 18
+    },
+    "listen": {
+      "to": 30
+    },
+    "i mostly": {
+      "listen": 12
+    },
+    "mostly": {
+      "listen": 12,
+      "strategy": 10
+    },
+    "mostly listen": {
+      "to": 12
+    },
+    "listen to": {
+      "chill": 12
+    },
+    "to chill": {
+      "beats": 12
+    },
+    "chill": {
+      "beats": 12
+    },
+    "chill beats": {
+      "and": 12
+    },
+    "beats": {
+      "and": 12,
+      "on": 10
+    },
+    "beats and": {
+      "hip": 12
+    },
+    "and hip": {
+      "hop": 12
+    },
+    "hip": {
+      "hop": 12
+    },
+    "you heard": {
+      "that": 18
+    },
+    "heard": {
+      "that": 18
+    },
+    "heard that": {
+      "new": 18
+    },
+    "that new": {
+      "album": 18
+    },
+    "new album": {
+      "yet": 18
+    },
+    "album": {
+      "yet": 18
+    },
+    "not yet": {
+      "im": 12
+    },
+    "yet": {
+      "im": 12
+    },
+    "yet im": {
+      "going": 12
+    },
+    "im going": {
+      "to": 12
+    },
+    "to play": {
+      "it": 12
+    },
+    "play": {
+      "it": 12,
+      "any": 15,
+      "a": 10,
+      "video": 15
+    },
+    "play it": {
+      "tonight": 12
+    },
+    "who": {
+      "is": 17
+    },
+    "who is": {
+      "your": 17
+    },
+    "your favorite": {
+      "artist": 17,
+      "snack": 15,
+      "movie": 15,
+      "time": 15,
+      "subject": 15,
+      "holiday": 15
+    },
+    "favorite": {
+      "artist": 17,
+      "snack": 15,
+      "movie": 15,
+      "time": 15,
+      "subject": 15,
+      "song": 10,
+      "holiday": 15
+    },
+    "favorite artist": {
+      "right": 17
+    },
+    "artist": {
+      "right": 17
+    },
+    "artist right": {
+      "now": 17
+    },
+    "i really": {
+      "like": 12
+    },
+    "really like": {
+      "artists": 12
+    },
+    "like artists": {
+      "with": 12
+    },
+    "artists": {
+      "with": 12
+    },
+    "artists with": {
+      "strong": 10
+    },
+    "with strong": {
+      "rhythm": 10
+    },
+    "strong": {
+      "rhythm": 10
+    },
+    "strong rhythm": {
+      "and": 10
+    },
+    "rhythm": {
+      "and": 10,
+      "training": 15,
+      "instead": 15
+    },
+    "rhythm and": {
+      "flow": 10
+    },
+    "you play": {
+      "any": 15,
+      "video": 15
+    },
+    "play any": {
+      "instruments": 15
+    },
+    "any": {
+      "instruments": 15,
+      "fun": 15,
+      "classic": 10,
+      "skill": 15,
+      "pets": 15,
+      "help": 15
+    },
+    "i play": {
+      "a": 10
+    },
+    "play a": {
+      "little": 10
+    },
+    "little piano": {
+      "and": 10
+    },
+    "piano": {
+      "and": 10
+    },
+    "piano and": {
+      "make": 10
+    },
+    "and make": {
+      "beats": 10
+    },
+    "make": {
+      "beats": 10,
+      "new": 15,
+      "it": 10
+    },
+    "make beats": {
+      "on": 10
+    },
+    "beats on": {
+      "my": 10
+    },
+    "on my": {
+      "laptop": 10
+    },
+    "how long": {
+      "have": 15
+    },
+    "long": {
+      "have": 15
+    },
+    "long have": {
+      "you": 15
+    },
+    "been making": {
+      "music": 15
+    },
+    "making": {
+      "music": 15
+    },
+    "for about": {
+      "three": 10
+    },
+    "about three": {
+      "years": 10
+    },
+    "three": {
+      "years": 10,
+      "liters": 10
+    },
+    "three years": {
+      "just": 10
+    },
+    "years": {
+      "just": 10,
+      "ago": 10,
+      "because": 10,
+      "resolutions": 15
+    },
+    "years just": {
+      "for": 10
+    },
+    "just for": {
+      "fun": 10
+    },
+    "whats the": {
+      "weather": 15,
+      "coolest": 15,
+      "best": 30
+    },
+    "the weather": {
+      "looking": 15
+    },
+    "weather": {
+      "looking": 15
+    },
+    "weather looking": {
+      "like": 15
+    },
+    "looking like": {
+      "outside": 15
+    },
+    "its": {
+      "warm": 10,
+      "finally": 10
+    },
+    "its warm": {
+      "and": 10
+    },
+    "warm and": {
+      "sunny": 10
+    },
+    "and sunny": {
+      "with": 10
+    },
+    "sunny": {
+      "with": 10
+    },
+    "sunny with": {
+      "a": 10
+    },
+    "with a": {
+      "light": 10,
+      "falling": 10
+    },
+    "a light": {
+      "breeze": 10,
+      "one": 10
+    },
+    "light": {
+      "breeze": 10,
+      "one": 10,
+      "made": 10
+    },
+    "should i": {
+      "bring": 15
+    },
+    "i bring": {
+      "a": 15
+    },
+    "bring": {
+      "a": 15,
+      "high": 10
+    },
+    "bring a": {
+      "jacket": 15
+    },
+    "a jacket": {
+      "tonight": 15
+    },
+    "jacket": {
+      "tonight": 15
+    },
+    "maybe": {
+      "a": 10,
+      "once": 10
+    },
+    "maybe a": {
+      "light": 10
+    },
+    "light one": {
+      "because": 10
+    },
+    "one because": {
+      "it": 10
+    },
+    "because": {
+      "it": 10,
+      "wave": 10,
+      "the": 10,
+      "you": 10,
+      "everyone": 10
+    },
+    "because it": {
+      "cools": 10
+    },
+    "it cools": {
+      "down": 10
+    },
+    "cools": {
+      "down": 10
+    },
+    "cools down": {
+      "later": 10
+    },
+    "did it": {
+      "rain": 15
+    },
+    "it rain": {
+      "over": 15
+    },
+    "rain": {
+      "over": 15
+    },
+    "rain over": {
+      "there": 15
+    },
+    "over there": {
+      "today": 15
+    },
+    "no clear": {
+      "skies": 10
+    },
+    "clear skies": {
+      "all": 10
+    },
+    "skies": {
+      "all": 10
+    },
+    "skies all": {
+      "day": 10
+    },
+    "all day": {
+      "long": 10
+    },
+    "your project": {
+      "coming": 15
+    },
+    "project": {
+      "coming": 15,
+      "are": 15
+    },
+    "project coming": {
+      "along": 15
+    },
+    "coming": {
+      "along": 15
+    },
+    "its finally": {
+      "working": 10
+    },
+    "finally": {
+      "working": 10
+    },
+    "finally working": {
+      "after": 10
+    },
+    "working after": {
+      "fixing": 10
+    },
+    "after": {
+      "fixing": 10,
+      "work": 15
+    },
+    "after fixing": {
+      "a": 10
+    },
+    "fixing": {
+      "a": 10
+    },
+    "fixing a": {
+      "tricky": 10
+    },
+    "a tricky": {
+      "bug": 10
+    },
+    "tricky": {
+      "bug": 10
+    },
+    "of project": {
+      "are": 15
+    },
+    "project are": {
+      "you": 15
+    },
+    "an artificial": {
+      "intelligence": 10
+    },
+    "artificial": {
+      "intelligence": 10
+    },
+    "artificial intelligence": {
+      "that": 10
+    },
+    "intelligence": {
+      "that": 10
+    },
+    "intelligence that": {
+      "learns": 10
+    },
+    "that learns": {
+      "from": 10
+    },
+    "learns": {
+      "from": 10
+    },
+    "learns from": {
+      "letter": 10
+    },
+    "from letter": {
+      "rhythm": 10
+    },
+    "letter": {
+      "rhythm": 10,
+      "carries": 10
+    },
+    "how does": {
+      "rhythm": 15
+    },
+    "does": {
+      "rhythm": 15
+    },
+    "does rhythm": {
+      "training": 15
+    },
+    "rhythm training": {
+      "actually": 15
+    },
+    "training": {
+      "actually": 15
+    },
+    "training actually": {
+      "work": 15
+    },
+    "actually": {
+      "work": 15
+    },
+    "each": {
+      "letter": 10
+    },
+    "each letter": {
+      "carries": 10
+    },
+    "letter carries": {
+      "energy": 10
+    },
+    "carries": {
+      "energy": 10
+    },
+    "carries energy": {
+      "and": 10
+    },
+    "energy and": {
+      "math": 10
+    },
+    "and math": {
+      "balances": 10
+    },
+    "math": {
+      "balances": 10,
+      "is": 10,
+      "and": 10
+    },
+    "math balances": {
+      "the": 10
+    },
+    "balances": {
+      "the": 10
+    },
+    "balances the": {
+      "wave": 10
+    },
+    "why use": {
+      "rhythm": 15
+    },
+    "use": {
+      "rhythm": 15,
+      "and": 10
+    },
+    "use rhythm": {
+      "instead": 15
+    },
+    "rhythm instead": {
+      "of": 15
+    },
+    "instead": {
+      "of": 25,
+      "so": 10
+    },
+    "instead of": {
+      "normal": 15,
+      "perfection": 10
+    },
+    "of normal": {
+      "neural": 15
+    },
+    "normal": {
+      "neural": 15
+    },
+    "normal neural": {
+      "networks": 15
+    },
+    "neural": {
+      "networks": 15
+    },
+    "because wave": {
+      "math": 10
+    },
+    "wave": {
+      "math": 10,
+      "and": 10
+    },
+    "wave math": {
+      "is": 10
+    },
+    "math is": {
+      "fast": 10
+    },
+    "is fast": {
+      "lightweight": 10
+    },
+    "fast": {
+      "lightweight": 10,
+      "do": 15,
+      "when": 10
+    },
+    "fast lightweight": {
+      "and": 10
+    },
+    "lightweight": {
+      "and": 10
+    },
+    "lightweight and": {
+      "transparent": 10
+    },
+    "can it": {
+      "learn": 15
+    },
+    "it learn": {
+      "from": 15
+    },
+    "learn": {
+      "from": 15,
+      "any": 15
+    },
+    "learn from": {
+      "regular": 15
+    },
+    "from regular": {
+      "conversations": 15
+    },
+    "regular": {
+      "conversations": 15
+    },
+    "yes every": {
+      "sentence": 10
+    },
+    "every": {
+      "sentence": 10,
+      "expense": 10,
+      "single": 10,
+      "day": 15
+    },
+    "every sentence": {
+      "teaches": 10
+    },
+    "sentence": {
+      "teaches": 10
+    },
+    "sentence teaches": {
+      "it": 10
+    },
+    "teaches": {
+      "it": 10
+    },
+    "teaches it": {
+      "new": 10
+    },
+    "it new": {
+      "word": 10
+    },
+    "new word": {
+      "paths": 10
+    },
+    "word": {
+      "paths": 10
+    },
+    "what happens": {
+      "when": 15
+    },
+    "happens": {
+      "when": 15
+    },
+    "happens when": {
+      "someone": 15
+    },
+    "when": {
+      "someone": 15,
+      "i": 20,
+      "you": 15,
+      "im": 10,
+      "a": 10
+    },
+    "when someone": {
+      "asks": 15
+    },
+    "someone": {
+      "asks": 15,
+      "gave": 15
+    },
+    "someone asks": {
+      "a": 15
+    },
+    "asks": {
+      "a": 15
+    },
+    "asks a": {
+      "question": 15
+    },
+    "it detects": {
+      "a": 10
+    },
+    "detects": {
+      "a": 10
+    },
+    "detects a": {
+      "rising": 10
+    },
+    "a rising": {
+      "wave": 10
+    },
+    "rising": {
+      "wave": 10
+    },
+    "rising wave": {
+      "and": 10
+    },
+    "wave and": {
+      "answers": 10
+    },
+    "and answers": {
+      "with": 10
+    },
+    "answers": {
+      "with": 10
+    },
+    "answers with": {
+      "a": 10
+    },
+    "a falling": {
+      "wave": 10
+    },
+    "falling": {
+      "wave": 10
+    },
+    "that sounds": {
+      "really": 15
+    },
+    "sounds really": {
+      "clever": 15
+    },
+    "really clever": {
+      "how": 15
+    },
+    "clever": {
+      "how": 15,
+      "wordplay": 10
+    },
+    "clever how": {
+      "did": 15
+    },
+    "how did": {
+      "you": 15
+    },
+    "you test": {
+      "it": 15
+    },
+    "test": {
+      "it": 15
+    },
+    "by": {
+      "feeding": 10,
+      "tracking": 10
+    },
+    "by feeding": {
+      "it": 10
+    },
+    "feeding": {
+      "it": 10
+    },
+    "feeding it": {
+      "thousands": 10
+    },
+    "it thousands": {
+      "of": 10
+    },
+    "thousands": {
+      "of": 10
+    },
+    "thousands of": {
+      "lines": 10
+    },
+    "of lines": {
+      "of": 10
+    },
+    "lines": {
+      "of": 10
+    },
+    "lines of": {
+      "real": 10
+    },
+    "of real": {
+      "dialogue": 10
+    },
+    "real": {
+      "dialogue": 10
+    },
+    "you hungry": {
+      "right": 15
+    },
+    "hungry": {
+      "right": 15
+    },
+    "hungry right": {
+      "now": 15
+    },
+    "starving": {
+      "i": 10
+    },
+    "starving i": {
+      "havent": 10
+    },
+    "i havent": {
+      "eaten": 10
+    },
+    "havent": {
+      "eaten": 10
+    },
+    "havent eaten": {
+      "lunch": 10
+    },
+    "eaten": {
+      "lunch": 10
+    },
+    "eaten lunch": {
+      "yet": 10
+    },
+    "lunch": {
+      "yet": 10
+    },
+    "what do": {
+      "you": 31
+    },
+    "feel like": {
+      "eating": 15
+    },
+    "something warm": {
+      "like": 10
+    },
+    "warm like": {
+      "noodles": 10
+    },
+    "like noodles": {
+      "or": 10
+    },
+    "noodles": {
+      "or": 10
+    },
+    "noodles or": {
+      "grilled": 10
+    },
+    "or grilled": {
+      "chicken": 10
+    },
+    "grilled": {
+      "chicken": 10
+    },
+    "you like": {
+      "spicy": 15,
+      "working": 15
+    },
+    "like spicy": {
+      "food": 15
+    },
+    "spicy": {
+      "food": 15
+    },
+    "love it": {
+      "the": 10
+    },
+    "it the": {
+      "spicier": 10
+    },
+    "the spicier": {
+      "the": 10
+    },
+    "spicier": {
+      "the": 10
+    },
+    "spicier the": {
+      "better": 10
+    },
+    "you cook": {
+      "well": 15
+    },
+    "im pretty": {
+      "good": 10
+    },
+    "pretty good": {
+      "at": 10
+    },
+    "good at": {
+      "pasta": 10,
+      "saving": 15,
+      "keeping": 15
+    },
+    "at pasta": {
+      "and": 10
+    },
+    "pasta": {
+      "and": 10
+    },
+    "pasta and": {
+      "stir": 10
+    },
+    "and stir": {
+      "fry": 10
+    },
+    "stir": {
+      "fry": 10
+    },
+    "whats your": {
+      "favorite": 45
+    },
+    "salted": {
+      "almonds": 10
+    },
+    "salted almonds": {
+      "or": 10
+    },
+    "almonds": {
+      "or": 10
+    },
+    "almonds or": {
+      "fresh": 10
+    },
+    "or fresh": {
+      "fruit": 10
+    },
+    "was traffic": {
+      "on": 15
+    },
+    "traffic": {
+      "on": 15
+    },
+    "traffic on": {
+      "the": 15
+    },
+    "on the": {
+      "way": 15,
+      "problem": 10
+    },
+    "the way": {
+      "home": 15,
+      "they": 10
+    },
+    "way": {
+      "home": 15,
+      "they": 10,
+      "to": 15
+    },
+    "surprisingly": {
+      "light": 10
+    },
+    "surprisingly light": {
+      "made": 10
+    },
+    "light made": {
+      "it": 10
+    },
+    "made": {
+      "it": 10
+    },
+    "made it": {
+      "back": 10
+    },
+    "it back": {
+      "in": 10
+    },
+    "back in": {
+      "fifteen": 10
+    },
+    "in fifteen": {
+      "minutes": 10
+    },
+    "fifteen": {
+      "minutes": 10
+    },
+    "you find": {
+      "parking": 15
+    },
+    "find parking": {
+      "easily": 15
+    },
+    "parking": {
+      "easily": 15
+    },
+    "yes parked": {
+      "right": 10
+    },
+    "parked": {
+      "right": 10
+    },
+    "parked right": {
+      "in": 10
+    },
+    "right in": {
+      "front": 10
+    },
+    "in front": {
+      "of": 10
+    },
+    "front": {
+      "of": 10
+    },
+    "front of": {
+      "the": 10
+    },
+    "of the": {
+      "building": 10
+    },
+    "you working": {
+      "this": 15
+    },
+    "working this": {
+      "weekend": 15
+    },
+    "this": {
+      "weekend": 15
+    },
+    "no taking": {
+      "the": 10
+    },
+    "taking": {
+      "the": 10
+    },
+    "taking the": {
+      "whole": 10
+    },
+    "the whole": {
+      "weekend": 10
+    },
+    "whole": {
+      "weekend": 10
+    },
+    "whole weekend": {
+      "off": 10
+    },
+    "weekend": {
+      "off": 10
+    },
+    "weekend off": {
+      "to": 10
+    },
+    "off": {
+      "to": 10,
+      "stress": 10
+    },
+    "off to": {
+      "recharge": 10
+    },
+    "any fun": {
+      "trips": 15
+    },
+    "fun trips": {
+      "planned": 15
+    },
+    "trips": {
+      "planned": 15
+    },
+    "trips planned": {
+      "soon": 15
+    },
+    "planned": {
+      "soon": 15
+    },
+    "thinking": {
+      "about": 10
+    },
+    "thinking about": {
+      "visiting": 10
+    },
+    "about visiting": {
+      "the": 10
+    },
+    "visiting": {
+      "the": 10
+    },
+    "visiting the": {
+      "coast": 10
+    },
+    "the coast": {
+      "next": 10
+    },
+    "coast": {
+      "next": 10
+    },
+    "coast next": {
+      "month": 10
+    },
+    "you ever": {
+      "been": 15
+    },
+    "ever": {
+      "been": 15,
+      "hears": 10
+    },
+    "ever been": {
+      "there": 15
+    },
+    "been there": {
+      "before": 15
+    },
+    "once": {
+      "a": 10,
+      "i": 10
+    },
+    "once a": {
+      "few": 10
+    },
+    "few years": {
+      "ago": 10
+    },
+    "years ago": {
+      "and": 10
+    },
+    "ago": {
+      "and": 10
+    },
+    "ago and": {
+      "the": 10
+    },
+    "and the": {
+      "beaches": 10
+    },
+    "the beaches": {
+      "were": 10
+    },
+    "beaches": {
+      "were": 10,
+      "during": 10
+    },
+    "beaches were": {
+      "incredible": 10
+    },
+    "were": {
+      "incredible": 10,
+      "always": 10
+    },
+    "what is": {
+      "your": 30
+    },
+    "favorite movie": {
+      "genre": 15
+    },
+    "movie": {
+      "genre": 15,
+      "last": 10
+    },
+    "sci": {
+      "fi": 10
+    },
+    "sci fi": {
+      "and": 10
+    },
+    "fi": {
+      "and": 10
+    },
+    "fi and": {
+      "mystery": 10
+    },
+    "and mystery": {
+      "thrillers": 10
+    },
+    "mystery": {
+      "thrillers": 10
+    },
+    "mystery thrillers": {
+      "are": 10
+    },
+    "thrillers": {
+      "are": 10
+    },
+    "thrillers are": {
+      "my": 10
+    },
+    "are my": {
+      "top": 10
+    },
+    "my top": {
+      "picks": 10
+    },
+    "top": {
+      "picks": 10
+    },
+    "watched": {
+      "anything": 15
+    },
+    "watched anything": {
+      "good": 15
+    },
+    "anything": {
+      "good": 15,
+      "today": 15
+    },
+    "anything good": {
+      "lately": 15
+    },
+    "saw a": {
+      "great": 10
+    },
+    "great space": {
+      "adventure": 10
+    },
+    "space": {
+      "adventure": 10
+    },
+    "space adventure": {
+      "movie": 10
+    },
+    "adventure": {
+      "movie": 10,
+      "games": 10
+    },
+    "adventure movie": {
+      "last": 10
+    },
+    "movie last": {
+      "night": 10
+    },
+    "the ending": {
+      "good": 15
+    },
+    "ending": {
+      "good": 15
+    },
+    "yeah total": {
+      "plot": 10
+    },
+    "total": {
+      "plot": 10
+    },
+    "total plot": {
+      "twist": 10
+    },
+    "plot": {
+      "twist": 10
+    },
+    "plot twist": {
+      "i": 10
+    },
+    "twist": {
+      "i": 10
+    },
+    "twist i": {
+      "never": 10
+    },
+    "i never": {
+      "saw": 10
+    },
+    "never": {
+      "saw": 10,
+      "giving": 10
+    },
+    "never saw": {
+      "coming": 10
+    },
+    "you prefer": {
+      "movies": 15,
+      "mountains": 15
+    },
+    "prefer": {
+      "movies": 15,
+      "mountains": 15
+    },
+    "prefer movies": {
+      "or": 15
+    },
+    "movies": {
+      "or": 15,
+      "for": 10
+    },
+    "movies or": {
+      "tv": 15
+    },
+    "or tv": {
+      "shows": 15
+    },
+    "tv": {
+      "shows": 15
+    },
+    "shows": {
+      "when": 10
+    },
+    "shows when": {
+      "i": 10
+    },
+    "when i": {
+      "want": 10,
+      "got": 10
+    },
+    "i want": {
+      "a": 10
+    },
+    "want a": {
+      "deep": 10
+    },
+    "deep story": {
+      "movies": 10
+    },
+    "story": {
+      "movies": 10
+    },
+    "story movies": {
+      "for": 10
+    },
+    "movies for": {
+      "one": 10
+    },
+    "for one": {
+      "night": 10
+    },
+    "whats a": {
+      "show": 15,
+      "hobby": 15
+    },
+    "a show": {
+      "you": 15
+    },
+    "show": {
+      "you": 15
+    },
+    "show you": {
+      "could": 15
+    },
+    "you could": {
+      "rewatch": 15,
+      "learn": 15
+    },
+    "could rewatch": {
+      "anytime": 15
+    },
+    "rewatch": {
+      "anytime": 15
+    },
+    "any classic": {
+      "comedy": 10
+    },
+    "classic": {
+      "comedy": 10
+    },
+    "classic comedy": {
+      "with": 10
+    },
+    "comedy": {
+      "with": 10
+    },
+    "comedy with": {
+      "smart": 10
+    },
+    "with smart": {
+      "writing": 10
+    },
+    "smart": {
+      "writing": 10
+    },
+    "how do": {
+      "you": 45
+    },
+    "breaking": {
+      "big": 10
+    },
+    "breaking big": {
+      "goals": 10
+    },
+    "big": {
+      "goals": 10,
+      "role": 15
+    },
+    "big goals": {
+      "into": 10
+    },
+    "goals": {
+      "into": 10,
+      "instead": 10
+    },
+    "goals into": {
+      "tiny": 10
+    },
+    "tiny daily": {
+      "wins": 10
+    },
+    "daily": {
+      "wins": 10,
+      "use": 10
+    },
+    "you do": {
+      "when": 15
+    },
+    "do when": {
+      "you": 15
+    },
+    "when you": {
+      "feel": 15
+    },
+    "to clear": {
+      "my": 10
+    },
+    "clear my": {
+      "head": 10
+    },
+    "you exercise": {
+      "regularly": 15
+    },
+    "exercise": {
+      "regularly": 15
+    },
+    "i try": {
+      "to": 10
+    },
+    "to run": {
+      "or": 10
+    },
+    "run": {
+      "or": 10
+    },
+    "run or": {
+      "lift": 10
+    },
+    "or lift": {
+      "weights": 10
+    },
+    "lift": {
+      "weights": 10
+    },
+    "lift weights": {
+      "four": 10
+    },
+    "weights": {
+      "four": 10
+    },
+    "weights four": {
+      "times": 10
+    },
+    "four": {
+      "times": 10
+    },
+    "four times": {
+      "a": 10
+    },
+    "times": {
+      "a": 10
+    },
+    "times a": {
+      "week": 10
+    },
+    "morning workouts": {
+      "or": 15
+    },
+    "workouts": {
+      "or": 15,
+      "help": 10
+    },
+    "workouts or": {
+      "evening": 15
+    },
+    "or evening": {
+      "workouts": 15
+    },
+    "evening workouts": {
+      "help": 10
+    },
+    "workouts help": {
+      "me": 10
+    },
+    "help me": {
+      "burn": 10
+    },
+    "me burn": {
+      "off": 10
+    },
+    "burn": {
+      "off": 10
+    },
+    "burn off": {
+      "stress": 10
+    },
+    "how much": {
+      "water": 15
+    },
+    "much water": {
+      "do": 15
+    },
+    "water do": {
+      "you": 15
+    },
+    "you drink": {
+      "a": 15,
+      "coffee": 15
+    },
+    "drink a": {
+      "day": 15
+    },
+    "usually": {
+      "around": 10
+    },
+    "usually around": {
+      "two": 10
+    },
+    "around two": {
+      "or": 10
+    },
+    "two": {
+      "or": 10
+    },
+    "two or": {
+      "three": 10
+    },
+    "or three": {
+      "liters": 10
+    },
+    "you a": {
+      "morning": 15,
+      "cat": 15
+    },
+    "a morning": {
+      "person": 15
+    },
+    "morning person": {
+      "or": 15
+    },
+    "person": {
+      "or": 30
+    },
+    "person or": {
+      "night": 15,
+      "dog": 15
+    },
+    "or night": {
+      "owl": 15
+    },
+    "night": {
+      "owl": 25,
+      "sleep": 15,
+      "catch": 10
+    },
+    "definitely a": {
+      "night": 10
+    },
+    "a night": {
+      "owl": 10
+    },
+    "night owl": {
+      "my": 10
+    },
+    "owl": {
+      "my": 10
+    },
+    "owl my": {
+      "best": 10
+    },
+    "my best": {
+      "ideas": 10
+    },
+    "best ideas": {
+      "come": 10
+    },
+    "ideas": {
+      "come": 10
+    },
+    "ideas come": {
+      "late": 10
+    },
+    "come": {
+      "late": 10,
+      "on": 10
+    },
+    "your dream": {
+      "job": 15
+    },
+    "dream": {
+      "job": 15
+    },
+    "inventing": {
+      "new": 10
+    },
+    "inventing new": {
+      "tools": 10
+    },
+    "new tools": {
+      "that": 10
+    },
+    "tools": {
+      "that": 10
+    },
+    "tools that": {
+      "help": 10
+    },
+    "that help": {
+      "people": 10
+    },
+    "help people": {
+      "create": 10
+    },
+    "people": {
+      "create": 10
+    },
+    "people create": {
+      "things": 10
+    },
+    "create": {
+      "things": 10
+    },
+    "if": {
+      "you": 15
+    },
+    "if you": {
+      "could": 15
+    },
+    "could learn": {
+      "any": 15
+    },
+    "learn any": {
+      "skill": 15
+    },
+    "any skill": {
+      "instantly": 15
+    },
+    "skill": {
+      "instantly": 15
+    },
+    "skill instantly": {
+      "what": 15
+    },
+    "instantly": {
+      "what": 15
+    },
+    "instantly what": {
+      "would": 15
+    },
+    "what would": {
+      "it": 15
+    },
+    "would it": {
+      "be": 15
+    },
+    "speaking": {
+      "five": 10
+    },
+    "speaking five": {
+      "languages": 10
+    },
+    "five languages": {
+      "fluently": 10
+    },
+    "languages": {
+      "fluently": 10
+    },
+    "what language": {
+      "would": 15
+    },
+    "language": {
+      "would": 15
+    },
+    "language would": {
+      "you": 15
+    },
+    "you start": {
+      "with": 15
+    },
+    "start": {
+      "with": 15
+    },
+    "japanese": {
+      "or": 10
+    },
+    "japanese or": {
+      "spanish": 10
+    },
+    "or spanish": {
+      "first": 10
+    },
+    "spanish": {
+      "first": 10
+    },
+    "you enjoy": {
+      "traveling": 15,
+      "writing": 15
+    },
+    "yes exploring": {
+      "new": 10
+    },
+    "exploring": {
+      "new": 10
+    },
+    "exploring new": {
+      "cities": 10
+    },
+    "new cities": {
+      "and": 10
+    },
+    "cities": {
+      "and": 10
+    },
+    "cities and": {
+      "trying": 10
+    },
+    "and trying": {
+      "local": 10
+    },
+    "trying": {
+      "local": 10
+    },
+    "trying local": {
+      "food": 10
+    },
+    "local": {
+      "food": 10
+    },
+    "local food": {
+      "is": 10
+    },
+    "food is": {
+      "the": 10
+    },
+    "is the": {
+      "best": 10
+    },
+    "the coolest": {
+      "place": 15
+    },
+    "coolest": {
+      "place": 15
+    },
+    "coolest place": {
+      "you": 15
+    },
+    "place": {
+      "you": 15
+    },
+    "place you": {
+      "have": 15
+    },
+    "you have": {
+      "visited": 15,
+      "any": 15
+    },
+    "a quiet": {
+      "mountain": 10
+    },
+    "quiet": {
+      "mountain": 10
+    },
+    "quiet mountain": {
+      "town": 10
+    },
+    "mountain": {
+      "town": 10
+    },
+    "mountain town": {
+      "overlooking": 10
+    },
+    "town": {
+      "overlooking": 10
+    },
+    "town overlooking": {
+      "a": 10
+    },
+    "overlooking": {
+      "a": 10
+    },
+    "overlooking a": {
+      "huge": 10
+    },
+    "a huge": {
+      "lake": 10
+    },
+    "huge": {
+      "lake": 10
+    },
+    "prefer mountains": {
+      "or": 15
+    },
+    "mountains": {
+      "or": 15,
+      "in": 10
+    },
+    "mountains or": {
+      "beaches": 15
+    },
+    "beaches during": {
+      "summer": 10
+    },
+    "during": {
+      "summer": 10
+    },
+    "during summer": {
+      "and": 10
+    },
+    "summer": {
+      "and": 10
+    },
+    "summer and": {
+      "mountains": 10
+    },
+    "and mountains": {
+      "in": 10
+    },
+    "mountains in": {
+      "winter": 10
+    },
+    "you good": {
+      "at": 30
+    },
+    "at saving": {
+      "money": 15
+    },
+    "saving": {
+      "money": 15
+    },
+    "getting": {
+      "better": 10
+    },
+    "getting better": {
+      "by": 10
+    },
+    "better by": {
+      "tracking": 10
+    },
+    "by tracking": {
+      "every": 10
+    },
+    "tracking": {
+      "every": 10
+    },
+    "tracking every": {
+      "expense": 10
+    },
+    "every expense": {
+      "weekly": 10
+    },
+    "expense": {
+      "weekly": 10
+    },
+    "the best": {
+      "advice": 15,
+      "way": 15
+    },
+    "best advice": {
+      "someone": 15
+    },
+    "advice": {
+      "someone": 15
+    },
+    "advice someone": {
+      "gave": 15
+    },
+    "someone gave": {
+      "you": 15
+    },
+    "gave": {
+      "you": 15
+    },
+    "on progress": {
+      "every": 10
+    },
+    "progress": {
+      "every": 10
+    },
+    "progress every": {
+      "single": 10
+    },
+    "every single": {
+      "day": 10
+    },
+    "single": {
+      "day": 10
+    },
+    "single day": {
+      "instead": 10
+    },
+    "day instead": {
+      "of": 10
+    },
+    "like working": {
+      "alone": 15
+    },
+    "working alone": {
+      "or": 15
+    },
+    "alone or": {
+      "in": 15
+    },
+    "or in": {
+      "a": 15
+    },
+    "in a": {
+      "team": 15
+    },
+    "both": {
+      "have": 10
+    },
+    "both have": {
+      "strengths": 10
+    },
+    "have strengths": {
+      "depending": 10
+    },
+    "strengths": {
+      "depending": 10
+    },
+    "strengths depending": {
+      "on": 10
+    },
+    "depending": {
+      "on": 10
+    },
+    "depending on": {
+      "the": 10
+    },
+    "you handle": {
+      "tight": 15
+    },
+    "handle": {
+      "tight": 15
+    },
+    "handle tight": {
+      "deadlines": 15
+    },
+    "prioritize": {
+      "the": 10
+    },
+    "prioritize the": {
+      "hardest": 10
+    },
+    "the hardest": {
+      "task": 10
+    },
+    "hardest": {
+      "task": 10
+    },
+    "hardest task": {
+      "first": 10
+    },
+    "task": {
+      "first": 10
+    },
+    "task first": {
+      "and": 10
+    },
+    "and cut": {
+      "distractions": 10
+    },
+    "cut": {
+      "distractions": 10
+    },
+    "favorite time": {
+      "of": 15
+    },
+    "time of": {
+      "year": 15
+    },
+    "autumn": {
+      "because": 10
+    },
+    "autumn because": {
+      "the": 10
+    },
+    "because the": {
+      "air": 10
+    },
+    "the air": {
+      "feels": 10
+    },
+    "air": {
+      "feels": 10
+    },
+    "air feels": {
+      "crisp": 10
+    },
+    "feels": {
+      "crisp": 10,
+      "fresh": 10
+    },
+    "feels crisp": {
+      "and": 10
+    },
+    "crisp": {
+      "and": 10
+    },
+    "crisp and": {
+      "fresh": 10
+    },
+    "drink coffee": {
+      "or": 15
+    },
+    "coffee or": {
+      "tea": 15
+    },
+    "coffee in": {
+      "the": 10
+    },
+    "the morning": {
+      "and": 10
+    },
+    "morning and": {
+      "green": 10
+    },
+    "and green": {
+      "tea": 10
+    },
+    "green": {
+      "tea": 10
+    },
+    "green tea": {
+      "in": 10
+    },
+    "tea": {
+      "in": 10
+    },
+    "tea in": {
+      "the": 10
+    },
+    "you take": {
+      "your": 15
+    },
+    "take your": {
+      "coffee": 15,
+      "time": 10
+    },
+    "black": {
+      "with": 10
+    },
+    "black with": {
+      "just": 10
+    },
+    "with just": {
+      "a": 10
+    },
+    "a splash": {
+      "of": 10
+    },
+    "splash": {
+      "of": 10
+    },
+    "splash of": {
+      "cold": 10
+    },
+    "of cold": {
+      "milk": 10
+    },
+    "cold": {
+      "milk": 10
+    },
+    "a cat": {
+      "person": 15
+    },
+    "cat": {
+      "person": 15
+    },
+    "cat person": {
+      "or": 15
+    },
+    "or dog": {
+      "person": 15
+    },
+    "dog": {
+      "person": 15
+    },
+    "dogs": {
+      "all": 10
+    },
+    "dogs all": {
+      "the": 10
+    },
+    "all the": {
+      "way": 10
+    },
+    "way they": {
+      "always": 10
+    },
+    "they": {
+      "always": 10
+    },
+    "they always": {
+      "bring": 10
+    },
+    "always bring": {
+      "high": 10
+    },
+    "bring high": {
+      "energy": 10
+    },
+    "high": {
+      "energy": 10
+    },
+    "have any": {
+      "pets": 15
+    },
+    "not right": {
+      "now": 10
+    },
+    "right now": {
+      "maybe": 10,
+      "i": 2
+    },
+    "now": {
+      "maybe": 10,
+      "i": 2
+    },
+    "now maybe": {
+      "once": 10
+    },
+    "maybe once": {
+      "i": 10
+    },
+    "once i": {
+      "have": 10
+    },
+    "a bigger": {
+      "yard": 10
+    },
+    "bigger": {
+      "yard": 10
+    },
+    "favorite subject": {
+      "in": 15
+    },
+    "subject": {
+      "in": 15
+    },
+    "subject in": {
+      "school": 15
+    },
+    "math and": {
+      "computer": 10
+    },
+    "and computer": {
+      "science": 10
+    },
+    "computer": {
+      "science": 10
+    },
+    "computer science": {
+      "were": 10
+    },
+    "science": {
+      "were": 10
+    },
+    "science were": {
+      "always": 10
+    },
+    "were always": {
+      "fun": 10
+    },
+    "enjoy writing": {
+      "essays": 15
+    },
+    "writing": {
+      "essays": 15
+    },
+    "only": {
+      "when": 10
+    },
+    "only when": {
+      "i": 10
+    },
+    "got to": {
+      "pick": 10
+    },
+    "to pick": {
+      "my": 10
+    },
+    "pick": {
+      "my": 10
+    },
+    "pick my": {
+      "own": 10
+    },
+    "my own": {
+      "topic": 10
+    },
+    "own": {
+      "topic": 10
+    },
+    "a hobby": {
+      "you": 15
+    },
+    "hobby": {
+      "you": 15
+    },
+    "hobby you": {
+      "want": 15
+    },
+    "photography": {
+      "or": 10
+    },
+    "photography or": {
+      "learning": 10
+    },
+    "or learning": {
+      "how": 10
+    },
+    "learning": {
+      "how": 10
+    },
+    "learning how": {
+      "to": 10
+    },
+    "how to": {
+      "sketch": 10
+    },
+    "play video": {
+      "games": 15
+    },
+    "video": {
+      "games": 15
+    },
+    "occasionally": {
+      "mostly": 10
+    },
+    "occasionally mostly": {
+      "strategy": 10
+    },
+    "mostly strategy": {
+      "and": 10
+    },
+    "strategy": {
+      "and": 10
+    },
+    "strategy and": {
+      "adventure": 10
+    },
+    "and adventure": {
+      "games": 10
+    },
+    "pc": {
+      "gaming": 15,
+      "because": 10
+    },
+    "pc gaming": {
+      "or": 15
+    },
+    "gaming": {
+      "or": 15
+    },
+    "gaming or": {
+      "console": 15
+    },
+    "pc because": {
+      "you": 10
+    },
+    "because you": {
+      "can": 10
+    },
+    "you can": {
+      "customize": 10
+    },
+    "can customize": {
+      "everything": 10
+    },
+    "customize": {
+      "everything": 10
+    },
+    "best way": {
+      "to": 15
+    },
+    "way to": {
+      "relax": 15
+    },
+    "to relax": {
+      "after": 15
+    },
+    "relax": {
+      "after": 15
+    },
+    "relax after": {
+      "work": 15
+    },
+    "putting": {
+      "on": 10
+    },
+    "putting on": {
+      "headphones": 10
+    },
+    "on headphones": {
+      "and": 10
+    },
+    "headphones": {
+      "and": 10
+    },
+    "headphones and": {
+      "zoning": 10
+    },
+    "and zoning": {
+      "out": 10
+    },
+    "zoning": {
+      "out": 10
+    },
+    "zoning out": {
+      "for": 10
+    },
+    "out for": {
+      "thirty": 10
+    },
+    "for thirty": {
+      "minutes": 10
+    },
+    "thirty": {
+      "minutes": 10
+    },
+    "you read": {
+      "the": 15
+    },
+    "read": {
+      "the": 15
+    },
+    "read the": {
+      "news": 15
+    },
+    "the news": {
+      "every": 15
+    },
+    "news": {
+      "every": 15
+    },
+    "news every": {
+      "day": 15
+    },
+    "a quick": {
+      "summary": 10,
+      "call": 15
+    },
+    "quick": {
+      "summary": 10,
+      "call": 15
+    },
+    "quick summary": {
+      "in": 10
+    },
+    "summary": {
+      "in": 10
+    },
+    "summary in": {
+      "the": 10
+    },
+    "what makes": {
+      "you": 15
+    },
+    "makes": {
+      "you": 30
+    },
+    "makes you": {
+      "laugh": 15,
+      "happy": 15
+    },
+    "you laugh": {
+      "the": 15
+    },
+    "laugh": {
+      "the": 15
+    },
+    "laugh the": {
+      "most": 15
+    },
+    "unexpected": {
+      "jokes": 10
+    },
+    "unexpected jokes": {
+      "and": 10
+    },
+    "jokes": {
+      "and": 10
+    },
+    "jokes and": {
+      "clever": 10
+    },
+    "and clever": {
+      "wordplay": 10
+    },
+    "at keeping": {
+      "secrets": 15
+    },
+    "keeping": {
+      "secrets": 15
+    },
+    "vault": {
+      "locked": 10
+    },
+    "vault locked": {
+      "nobody": 10
+    },
+    "locked nobody": {
+      "ever": 10
+    },
+    "nobody": {
+      "ever": 10
+    },
+    "nobody ever": {
+      "hears": 10
+    },
+    "ever hears": {
+      "a": 10
+    },
+    "hears": {
+      "a": 10
+    },
+    "hears a": {
+      "word": 10
+    },
+    "whats something": {
+      "small": 15
+    },
+    "something small": {
+      "that": 15
+    },
+    "small that": {
+      "makes": 15
+    },
+    "that makes": {
+      "you": 15
+    },
+    "hearing": {
+      "a": 10
+    },
+    "hearing a": {
+      "favorite": 10
+    },
+    "a favorite": {
+      "song": 10
+    },
+    "favorite song": {
+      "come": 10
+    },
+    "song": {
+      "come": 10
+    },
+    "song come": {
+      "on": 10
+    },
+    "come on": {
+      "unexpectedly": 10
+    },
+    "you believe": {
+      "luck": 15
+    },
+    "believe": {
+      "luck": 15
+    },
+    "believe luck": {
+      "plays": 15
+    },
+    "luck": {
+      "plays": 15,
+      "matters": 10
+    },
+    "luck plays": {
+      "a": 15
+    },
+    "plays": {
+      "a": 15
+    },
+    "plays a": {
+      "big": 15
+    },
+    "a big": {
+      "role": 15
+    },
+    "big role": {
+      "in": 15
+    },
+    "role": {
+      "in": 15
+    },
+    "role in": {
+      "life": 15
+    },
+    "luck matters": {
+      "but": 10
+    },
+    "matters": {
+      "but": 10
+    },
+    "matters but": {
+      "hard": 10
+    },
+    "but hard": {
+      "work": 10
+    },
+    "hard work": {
+      "puts": 10
+    },
+    "work": {
+      "puts": 10
+    },
+    "work puts": {
+      "you": 10
+    },
+    "puts": {
+      "you": 10
+    },
+    "puts you": {
+      "in": 10
+    },
+    "you in": {
+      "position": 10
+    },
+    "how fast": {
+      "do": 15
+    },
+    "fast do": {
+      "you": 15
+    },
+    "pretty fast": {
+      "when": 10
+    },
+    "fast when": {
+      "im": 10
+    },
+    "when im": {
+      "in": 10
+    },
+    "im in": {
+      "the": 10
+    },
+    "the middle": {
+      "of": 10
+    },
+    "middle": {
+      "of": 10
+    },
+    "middle of": {
+      "coding": 10
+    },
+    "windows": {
+      "mac": 15,
+      "for": 10
+    },
+    "windows mac": {
+      "or": 15
+    },
+    "mac": {
+      "or": 15
+    },
+    "mac or": {
+      "linux": 15
+    },
+    "windows for": {
+      "daily": 10
+    },
+    "for daily": {
+      "use": 10
+    },
+    "daily use": {
+      "and": 10
+    },
+    "use and": {
+      "linux": 10
+    },
+    "and linux": {
+      "for": 10
+    },
+    "linux": {
+      "for": 10
+    },
+    "linux for": {
+      "servers": 10
+    },
+    "new years": {
+      "because": 10,
+      "resolutions": 15
+    },
+    "years because": {
+      "everyone": 10
+    },
+    "because everyone": {
+      "feels": 10
+    },
+    "everyone": {
+      "feels": 10
+    },
+    "everyone feels": {
+      "fresh": 10
+    },
+    "feels fresh": {
+      "energy": 10
+    },
+    "you make": {
+      "new": 15
+    },
+    "make new": {
+      "years": 15
+    },
+    "i set": {
+      "quarterly": 10
+    },
+    "set": {
+      "quarterly": 10,
+      "appreciate": 10
+    },
+    "set quarterly": {
+      "goals": 10
+    },
+    "quarterly": {
+      "goals": 10
+    },
+    "quarterly goals": {
+      "instead": 10
+    },
+    "goals instead": {
+      "so": 10
+    },
+    "instead so": {
+      "i": 10
+    },
+    "so i": {
+      "stay": 10
+    },
+    "i stay": {
+      "focused": 10
+    },
+    "whats one": {
+      "habit": 15
+    },
+    "one habit": {
+      "you": 15
+    },
+    "habit": {
+      "you": 15
+    },
+    "habit you": {
+      "are": 15
+    },
+    "are proud": {
+      "of": 15
+    },
+    "proud": {
+      "of": 15
+    },
+    "never giving": {
+      "up": 10
+    },
+    "giving": {
+      "up": 10
+    },
+    "giving up": {
+      "when": 10
+    },
+    "up when": {
+      "a": 10
+    },
+    "when a": {
+      "problem": 10
+    },
+    "a problem": {
+      "looks": 10
+    },
+    "problem": {
+      "looks": 10,
+      "at": 10
+    },
+    "problem looks": {
+      "impossible": 10
+    },
+    "looks": {
+      "impossible": 10
+    },
+    "your workout": {
+      "today": 15
+    },
+    "workout": {
+      "today": 15
+    },
+    "intense": {
+      "session": 10
+    },
+    "intense session": {
+      "legs": 10
+    },
+    "session": {
+      "legs": 10
+    },
+    "session legs": {
+      "are": 10
+    },
+    "are already": {
+      "feeling": 10
+    },
+    "already": {
+      "feeling": 10
+    },
+    "already feeling": {
+      "sore": 10
+    },
+    "need any": {
+      "help": 15
+    },
+    "any help": {
+      "with": 15
+    },
+    "help with": {
+      "anything": 15
+    },
+    "with anything": {
+      "today": 15
+    },
+    "im all": {
+      "set": 10
+    },
+    "all set": {
+      "appreciate": 10
+    },
+    "set appreciate": {
+      "you": 10
+    },
+    "appreciate": {
+      "you": 10
+    },
+    "appreciate you": {
+      "checking": 10
+    },
+    "you checking": {
+      "in": 10
+    },
+    "to hop": {
+      "on": 15
+    },
+    "hop": {
+      "on": 15
+    },
+    "hop on": {
+      "a": 15
+    },
+    "on a": {
+      "quick": 15
+    },
+    "give me": {
+      "five": 10
+    },
+    "me five": {
+      "minutes": 10
+    },
+    "and ill": {
+      "ring": 10
+    },
+    "ill": {
+      "ring": 10
+    },
+    "ill ring": {
+      "you": 10
+    },
+    "ring": {
+      "you": 10
+    },
+    "sorry for": {
+      "the": 15
+    },
+    "for the": {
+      "late": 15
+    },
+    "the late": {
+      "reply": 15
+    },
+    "late": {
+      "reply": 15
+    },
+    "no problem": {
+      "at": 10
+    },
+    "problem at": {
+      "all": 10
+    },
+    "all take": {
+      "your": 10
+    },
+    "for helping": {
+      "me": 15
+    },
+    "helping": {
+      "me": 15
+    },
+    "helping me": {
+      "out": 15
+    },
+    "me out": {
+      "earlier": 15
+    },
+    "anytime glad": {
+      "everything": 10
+    },
+    "everything worked": {
+      "out": 10
+    },
+    "worked out": {
+      "smoothly": 10
+    },
+    "later have": {
+      "a": 15
+    },
+    "care talk": {
+      "to": 10
+    },
+    "talk": {
+      "to": 10
+    },
+    "talk to": {
+      "you": 10
+    },
+    "to you": {
+      "tomorrow": 10
+    },
+    "good morning": {
+      "ready": 15
+    },
+    "morning ready": {
+      "for": 15
+    },
+    "ready for": {
+      "today": 15
+    },
+    "morning lets": {
+      "make": 10
+    },
+    "lets make": {
+      "it": 10
+    },
+    "make it": {
+      "a": 10
+    },
+    "it a": {
+      "great": 10
+    },
+    "good night": {
+      "sleep": 15
+    },
+    "night sleep": {
+      "well": 15
+    },
+    "night catch": {
+      "you": 10
+    },
+    "now i": {
+      "really": 2
+    },
+    "nothing": {
+      "much": 1
+    },
+    "am good": {
+      "today": 1
+    }
+  },
+  "word_starters": [
+    "am",
+    "take",
+    "not",
+    "drink",
+    "step",
+    "stay",
+    "sounds",
+    "you",
+    "head",
+    "feeling",
+    "hang",
+    "pause",
+    "slow",
+    "sorry",
+    "lets",
+    "go",
+    "definitely",
+    "give",
+    "dont",
+    "things",
+    "break",
+    "hi",
+    "hey",
+    "yo",
+    "hello",
+    "sup",
+    "whats",
+    "yeah",
+    "all",
+    "how",
+    "doing",
+    "glad",
+    "awesome",
+    "love",
+    "thats",
+    "enjoy",
+    "sleep",
+    "good",
+    "morning",
+    "bye",
+    "see",
+    "later",
+    "catch",
+    "thanks",
+    "thank",
+    "no",
+    "what",
+    "yes",
+    "probably",
+    "around",
+    "why",
+    "its",
+    "maybe",
+    "each",
+    "starving",
+    "something",
+    "salted",
+    "surprisingly",
+    "any",
+    "thinking",
+    "once",
+    "watched",
+    "saw",
+    "shows",
+    "breaking",
+    "evening",
+    "usually",
+    "inventing",
+    "speaking",
+    "japanese",
+    "beaches",
+    "getting",
+    "focus",
+    "both",
+    "prioritize",
+    "autumn",
+    "coffee",
+    "black",
+    "dogs",
+    "math",
+    "only",
+    "photography",
+    "occasionally",
+    "putting",
+    "unexpected",
+    "vault",
+    "hearing",
+    "luck",
+    "windows",
+    "new",
+    "never",
+    "intense",
+    "need",
+    "want",
+    "anytime",
+    "night",
+    "nothing"
+  ],
+  "word_enders": [
+    "sick",
+    "soon",
+    "rest",
+    "well",
+    "up",
+    "headache",
+    "bit",
+    "fever",
+    "today",
+    "tired",
+    "tonight",
+    "exhausted",
+    "sleep",
+    "sleepy",
+    "energy",
+    "drained",
+    "sad",
+    "talk",
+    "down",
+    "forever",
+    "stressed",
+    "time",
+    "overwhelmed",
+    "room",
+    "anxious",
+    "here",
+    "day",
+    "start",
+    "bored",
+    "hungry",
+    "starving",
+    "good",
+    "lonely",
+    "chat",
+    "frustrated",
+    "first",
+    "hurt",
+    "slowly",
+    "sore",
+    "water",
+    "stuck",
+    "focus",
+    "deadline",
+    "step",
+    "impossible",
+    "hi",
+    "going",
+    "hey",
+    "yo",
+    "you",
+    "hello",
+    "sup",
+    "ideas",
+    "okay",
+    "asking",
+    "doing",
+    "focused",
+    "alright",
+    "fine",
+    "smoothly",
+    "happy",
+    "rolling",
+    "excited",
+    "eating",
+    "amazing",
+    "bed",
+    "morning",
+    "ready",
+    "night",
+    "bye",
+    "yourself",
+    "later",
+    "thanks",
+    "all",
+    "friend",
+    "sorry",
+    "busy",
+    "music",
+    "mind",
+    "lately",
+    "projects",
+    "now",
+    "coffee",
+    "week",
+    "far",
+    "hours",
+    "movie",
+    "pizza",
+    "street",
+    "perfectly",
+    "tomorrow",
+    "go",
+    "details",
+    "phone",
+    "earlier",
+    "back",
+    "late",
+    "book",
+    "creativity",
+    "story",
+    "hop",
+    "flow",
+    "instruments",
+    "laptop",
+    "fun",
+    "outside",
+    "breeze",
+    "long",
+    "along",
+    "bug",
+    "building",
+    "rhythm",
+    "work",
+    "wave",
+    "networks",
+    "transparent",
+    "conversations",
+    "paths",
+    "question",
+    "dialogue",
+    "chicken",
+    "food",
+    "better",
+    "fry",
+    "snack",
+    "fruit",
+    "home",
+    "minutes",
+    "easily",
+    "weekend",
+    "recharge",
+    "month",
+    "before",
+    "incredible",
+    "genre",
+    "picks",
+    "coming",
+    "shows",
+    "anytime",
+    "writing",
+    "motivated",
+    "wins",
+    "head",
+    "regularly",
+    "workouts",
+    "stress",
+    "liters",
+    "owl",
+    "job",
+    "things",
+    "be",
+    "fluently",
+    "traveling",
+    "best",
+    "visited",
+    "lake",
+    "beaches",
+    "winter",
+    "money",
+    "weekly",
+    "perfection",
+    "team",
+    "problem",
+    "deadlines",
+    "distractions",
+    "year",
+    "fresh",
+    "tea",
+    "afternoon",
+    "milk",
+    "person",
+    "pets",
+    "yard",
+    "school",
+    "essays",
+    "topic",
+    "try",
+    "sketch",
+    "games",
+    "console",
+    "everything",
+    "most",
+    "wordplay",
+    "secrets",
+    "word",
+    "unexpectedly",
+    "life",
+    "position",
+    "type",
+    "coding",
+    "linux",
+    "servers",
+    "holiday",
+    "resolutions",
+    "call",
+    "reply",
+    "much",
+    "ok",
+    "listening",
+    "mean"
+  ],
+  "pair_links": {
+    "am sick": [
+      "im sorry to hear that hope you feel better soon"
+    ],
+    "i feel sick": [
+      "take it easy today and get plenty of rest"
+    ],
+    "not feeling well": [
+      "drink some warm water and try to rest up"
+    ],
+    "i have a headache": [
+      "step away from screens and rest your eyes for a bit"
+    ],
+    "i have a fever": [
+      "stay hydrated and take good care of yourself today"
+    ],
+    "am tired": [
+      "sounds like you need some solid rest tonight"
+    ],
+    "im exhausted": [
+      "you worked hard today go get some deep sleep"
+    ],
+    "am sleepy": [
+      "head to bed early and recharge your energy"
+    ],
+    "so drained": [
+      "take a break and let your mind rest for a while"
+    ],
+    "am sad": [
+      "im really sorry youre feeling down im here to talk"
+    ],
+    "feeling down": [
+      "hang in there rough days do not last forever"
+    ],
+    "am stressed": [
+      "take a deep breath and tackle one small thing at a time"
+    ],
+    "feeling overwhelmed": [
+      "pause for a few minutes and give yourself some breathing room"
+    ],
+    "am anxious": [
+      "slow down and take a few steady breaths im right here"
+    ],
+    "had a bad day": [
+      "sorry today was rough tomorrow is a fresh start"
+    ],
+    "am bored": [
+      "lets find something fun or creative to dive into"
+    ],
+    "am hungry": [
+      "go grab a warm meal so you keep your energy up"
+    ],
+    "im starving": [
+      "definitely time to take a break and eat something good"
+    ],
+    "am lonely": [
+      "you are not alone im always here whenever you want to chat"
+    ],
+    "am frustrated": [
+      "step back for five minutes and clear your head first"
+    ],
+    "am hurt": [
+      "take care of yourself first and let things heal slowly"
+    ],
+    "my legs are sore": [
+      "give your muscles time to recover and drink extra water"
+    ],
+    "i feel stuck": [
+      "take a short walk outside to reset your focus"
+    ],
+    "i missed my deadline": [
+      "dont beat yourself up just regroup and plan the next step"
+    ],
+    "things feel impossible": [
+      "break it into tiny pieces and focus on just the first step"
+    ],
+    "hi": [
+      "hey there how is it going"
+    ],
+    "hey": [
+      "yo whats going on today"
+    ],
+    "yo": [
+      "hey man good to hear from you"
+    ],
+    "hello": [
+      "hi there hope your day is going well"
+    ],
+    "sup": [
+      "not much just chilling how about you"
+    ],
+    "whats up": [
+      "just relaxing and working on some cool ideas"
+    ],
+    "you okay": [
+      "yeah im doing good thanks for checking in"
+    ],
+    "you good": [
+      "all good over here feeling energized today"
+    ],
+    "how are you": [
+      "doing really well thanks for asking"
+    ],
+    "how you doing": [
+      "pretty great today just staying focused"
+    ],
+    "am okay": [
+      "glad to hear you are doing alright"
+    ],
+    "am fine": [
+      "awesome glad everything is going smoothly"
+    ],
+    "am happy": [
+      "love to hear that keep that positive energy rolling"
+    ],
+    "am excited": [
+      "thats awesome tell me what you are looking forward to"
+    ],
+    "am eating": [
+      "enjoy your meal hope it tastes amazing"
+    ],
+    "am going bed": [
+      "sleep well and catch you tomorrow morning"
+    ],
+    "good morning": [
+      "morning hope you slept well and feel ready"
+    ],
+    "good night": [
+      "sleep tight get some great rest tonight"
+    ],
+    "bye": [
+      "see you later take care of yourself"
+    ],
+    "later": [
+      "catch you soon have a great rest of your day"
+    ],
+    "thanks": [
+      "you are very welcome anytime at all"
+    ],
+    "thank you": [
+      "glad i could help out my friend"
+    ],
+    "sorry": [
+      "no worries at all everything is totally fine"
+    ],
+    "hey how are you doing today": [
+      "im doing really good thanks for asking"
+    ],
+    "hi there how is your day going": [
+      "pretty smooth so far just staying busy"
+    ],
+    "yo whats going on with you": [
+      "not much just relaxing and listening to music"
+    ],
+    "sup man you free to talk": [
+      "yeah im free whats on your mind"
+    ],
+    "hey you okay": [
+      "yeah im totally fine just a little tired"
+    ],
+    "how have you been lately": [
+      "ive been great working on some new projects"
+    ],
+    "what are you up to right now": [
+      "just sitting at home drinking some coffee"
+    ],
+    "are you having a good week": [
+      "yes it has been super productive so far"
+    ],
+    "how was your morning": [
+      "it started early but everything went well"
+    ],
+    "did you sleep well last night": [
+      "i slept like a rock for eight hours"
+    ],
+    "what are your plans for tonight": [
+      "probably going to cook dinner and watch a movie"
+    ],
+    "do you want to grab some food later": [
+      "sounds great im down for tacos or pizza"
+    ],
+    "where should we meet up": [
+      "lets meet at the coffee shop on main street"
+    ],
+    "what time works best for you": [
+      "around six in the evening works perfectly"
+    ],
+    "are we still good for tomorrow": [
+      "yes locked in and ready to go"
+    ],
+    "can you send me the details": [
+      "just sent everything over to your phone"
+    ],
+    "did you get my message earlier": [
+      "yes i saw it and just replied back"
+    ],
+    "why did you stay up so late": [
+      "i got caught up reading an amazing book"
+    ],
+    "what was the book about": [
+      "it was about future technology and human creativity"
+    ],
+    "would you recommend reading it": [
+      "definitely you would love the main story"
+    ],
+    "what kind of music do you listen to": [
+      "i mostly listen to chill beats and hip hop"
+    ],
+    "have you heard that new album yet": [
+      "not yet im going to play it tonight"
+    ],
+    "who is your favorite artist right now": [
+      "i really like artists with strong rhythm and flow"
+    ],
+    "do you play any instruments": [
+      "i play a little piano and make beats on my laptop"
+    ],
+    "how long have you been making music": [
+      "for about three years just for fun"
+    ],
+    "whats the weather looking like outside": [
+      "its warm and sunny with a light breeze"
+    ],
+    "should i bring a jacket tonight": [
+      "maybe a light one because it cools down later"
+    ],
+    "did it rain over there today": [
+      "no clear skies all day long"
+    ],
+    "how is your project coming along": [
+      "its finally working after fixing a tricky bug"
+    ],
+    "what kind of project are you building": [
+      "an artificial intelligence that learns from letter rhythm"
+    ],
+    "how does rhythm training actually work": [
+      "each letter carries energy and math balances the wave"
+    ],
+    "why use rhythm instead of normal neural networks": [
+      "because wave math is fast lightweight and transparent"
+    ],
+    "can it learn from regular conversations": [
+      "yes every sentence teaches it new word paths"
+    ],
+    "what happens when someone asks a question": [
+      "it detects a rising wave and answers with a falling wave"
+    ],
+    "that sounds really clever how did you test it": [
+      "by feeding it thousands of lines of real dialogue"
+    ],
+    "are you hungry right now": [
+      "starving i havent eaten lunch yet"
+    ],
+    "what do you feel like eating": [
+      "something warm like noodles or grilled chicken"
+    ],
+    "do you like spicy food": [
+      "love it the spicier the better"
+    ],
+    "can you cook well": [
+      "im pretty good at pasta and stir fry"
+    ],
+    "whats your favorite snack": [
+      "salted almonds or fresh fruit"
+    ],
+    "how was traffic on the way home": [
+      "surprisingly light made it back in fifteen minutes"
+    ],
+    "did you find parking easily": [
+      "yes parked right in front of the building"
+    ],
+    "are you working this weekend": [
+      "no taking the whole weekend off to recharge"
+    ],
+    "any fun trips planned soon": [
+      "thinking about visiting the coast next month"
+    ],
+    "have you ever been there before": [
+      "once a few years ago and the beaches were incredible"
+    ],
+    "what is your favorite movie genre": [
+      "sci fi and mystery thrillers are my top picks"
+    ],
+    "watched anything good lately": [
+      "saw a great space adventure movie last night"
+    ],
+    "was the ending good": [
+      "yeah total plot twist i never saw coming"
+    ],
+    "do you prefer movies or tv shows": [
+      "shows when i want a deep story movies for one night"
+    ],
+    "whats a show you could rewatch anytime": [
+      "any classic comedy with smart writing"
+    ],
+    "how do you stay motivated": [
+      "breaking big goals into tiny daily wins"
+    ],
+    "what do you do when you feel stuck": [
+      "take a short walk outside to clear my head"
+    ],
+    "do you exercise regularly": [
+      "i try to run or lift weights four times a week"
+    ],
+    "morning workouts or evening workouts": [
+      "evening workouts help me burn off stress"
+    ],
+    "how much water do you drink a day": [
+      "usually around two or three liters"
+    ],
+    "are you a morning person or night owl": [
+      "definitely a night owl my best ideas come late"
+    ],
+    "what is your dream job": [
+      "inventing new tools that help people create things"
+    ],
+    "if you could learn any skill instantly what would it be": [
+      "speaking five languages fluently"
+    ],
+    "what language would you start with": [
+      "japanese or spanish first"
+    ],
+    "do you enjoy traveling": [
+      "yes exploring new cities and trying local food is the best"
+    ],
+    "whats the coolest place you have visited": [
+      "a quiet mountain town overlooking a huge lake"
+    ],
+    "do you prefer mountains or beaches": [
+      "beaches during summer and mountains in winter"
+    ],
+    "are you good at saving money": [
+      "getting better by tracking every expense weekly"
+    ],
+    "whats the best advice someone gave you": [
+      "focus on progress every single day instead of perfection"
+    ],
+    "do you like working alone or in a team": [
+      "both have strengths depending on the problem"
+    ],
+    "how do you handle tight deadlines": [
+      "prioritize the hardest task first and cut distractions"
+    ],
+    "whats your favorite time of year": [
+      "autumn because the air feels crisp and fresh"
+    ],
+    "do you drink coffee or tea": [
+      "coffee in the morning and green tea in the afternoon"
+    ],
+    "how do you take your coffee": [
+      "black with just a splash of cold milk"
+    ],
+    "are you a cat person or dog person": [
+      "dogs all the way they always bring high energy"
+    ],
+    "do you have any pets": [
+      "not right now maybe once i have a bigger yard"
+    ],
+    "what was your favorite subject in school": [
+      "math and computer science were always fun"
+    ],
+    "did you enjoy writing essays": [
+      "only when i got to pick my own topic"
+    ],
+    "whats a hobby you want to try": [
+      "photography or learning how to sketch"
+    ],
+    "do you play video games": [
+      "occasionally mostly strategy and adventure games"
+    ],
+    "pc gaming or console": [
+      "pc because you can customize everything"
+    ],
+    "whats the best way to relax after work": [
+      "putting on headphones and zoning out for thirty minutes"
+    ],
+    "do you read the news every day": [
+      "just a quick summary in the morning"
+    ],
+    "what makes you laugh the most": [
+      "unexpected jokes and clever wordplay"
+    ],
+    "are you good at keeping secrets": [
+      "vault locked nobody ever hears a word"
+    ],
+    "whats something small that makes you happy": [
+      "hearing a favorite song come on unexpectedly"
+    ],
+    "do you believe luck plays a big role in life": [
+      "luck matters but hard work puts you in position"
+    ],
+    "how fast do you type": [
+      "pretty fast when im in the middle of coding"
+    ],
+    "windows mac or linux": [
+      "windows for daily use and linux for servers"
+    ],
+    "whats your favorite holiday": [
+      "new years because everyone feels fresh energy"
+    ],
+    "do you make new years resolutions": [
+      "i set quarterly goals instead so i stay focused"
+    ],
+    "whats one habit you are proud of": [
+      "never giving up when a problem looks impossible"
+    ],
+    "how was your workout today": [
+      "intense session legs are already feeling sore"
+    ],
+    "need any help with anything today": [
+      "im all set appreciate you checking in"
+    ],
+    "want to hop on a quick call": [
+      "give me five minutes and ill ring you"
+    ],
+    "sorry for the late reply": [
+      "no problem at all take your time"
+    ],
+    "thanks for helping me out earlier": [
+      "anytime glad everything worked out smoothly"
+    ],
+    "see you later have a great night": [
+      "take care talk to you tomorrow morning"
+    ],
+    "good morning ready for today": [
+      "morning lets make it a great day"
+    ],
+    "good night sleep well": [
+      "night catch you tomorrow"
+    ]
+  },
+  "phrase_modes": {
+    "am sick": "FALLING",
+    "im sorry to hear that hope you feel better soon": "FALLING",
+    "i feel sick": "RISING",
+    "take it easy today and get plenty of rest": "FALLING",
+    "not feeling well": "FALLING",
+    "drink some warm water and try to rest up": "FALLING",
+    "i have a headache": "FALLING",
+    "step away from screens and rest your eyes for a bit": "FALLING",
+    "i have a fever": "FALLING",
+    "stay hydrated and take good care of yourself today": "FALLING",
+    "am tired": "FALLING",
+    "sounds like you need some solid rest tonight": "RISING",
+    "im exhausted": "FALLING",
+    "you worked hard today go get some deep sleep": "RISING",
+    "am sleepy": "RISING",
+    "head to bed early and recharge your energy": "FALLING",
+    "so drained": "FALLING",
+    "take a break and let your mind rest for a while": "FALLING",
+    "am sad": "FALLING",
+    "im really sorry youre feeling down im here to talk": "RISING",
+    "feeling down": "FALLING",
+    "hang in there rough days do not last forever": "FALLING",
+    "am stressed": "FALLING",
+    "take a deep breath and tackle one small thing at a time": "FALLING",
+    "feeling overwhelmed": "FALLING",
+    "pause for a few minutes and give yourself some breathing room": "FALLING",
+    "am anxious": "FALLING",
+    "slow down and take a few steady breaths im right here": "FALLING",
+    "had a bad day": "RISING",
+    "sorry today was rough tomorrow is a fresh start": "FALLING",
+    "am bored": "FALLING",
+    "lets find something fun or creative to dive into": "FALLING",
+    "am hungry": "FALLING",
+    "go grab a warm meal so you keep your energy up": "FALLING",
+    "im starving": "RISING",
+    "definitely time to take a break and eat something good": "FALLING",
+    "am lonely": "FALLING",
+    "you are not alone im always here whenever you want to chat": "FALLING",
+    "am frustrated": "FALLING",
+    "step back for five minutes and clear your head first": "FALLING",
+    "am hurt": "FALLING",
+    "take care of yourself first and let things heal slowly": "FALLING",
+    "my legs are sore": "FALLING",
+    "give your muscles time to recover and drink extra water": "FALLING",
+    "i feel stuck": "RISING",
+    "take a short walk outside to reset your focus": "FALLING",
+    "i missed my deadline": "FALLING",
+    "dont beat yourself up just regroup and plan the next step": "FALLING",
+    "things feel impossible": "FALLING",
+    "break it into tiny pieces and focus on just the first step": "FALLING",
+    "hi": "FALLING",
+    "hey there how is it going": "FALLING",
+    "hey": "FALLING",
+    "yo whats going on today": "FALLING",
+    "yo": "FALLING",
+    "hey man good to hear from you": "FALLING",
+    "hello": "FALLING",
+    "hi there hope your day is going well": "FALLING",
+    "sup": "FALLING",
+    "not much just chilling how about you": "FALLING",
+    "whats up": "RISING",
+    "just relaxing and working on some cool ideas": "FALLING",
+    "you okay": "RISING",
+    "yeah im doing good thanks for checking in": "FALLING",
+    "you good": "RISING",
+    "all good over here feeling energized today": "FALLING",
+    "how are you": "RISING",
+    "doing really well thanks for asking": "FALLING",
+    "how you doing": "RISING",
+    "pretty great today just staying focused": "FALLING",
+    "am okay": "FALLING",
+    "glad to hear you are doing alright": "FALLING",
+    "am fine": "FALLING",
+    "awesome glad everything is going smoothly": "FALLING",
+    "am happy": "RISING",
+    "love to hear that keep that positive energy rolling": "FALLING",
+    "am excited": "FALLING",
+    "thats awesome tell me what you are looking forward to": "FALLING",
+    "am eating": "FALLING",
+    "enjoy your meal hope it tastes amazing": "FALLING",
+    "am going bed": "FALLING",
+    "sleep well and catch you tomorrow morning": "FALLING",
+    "good morning": "FALLING",
+    "morning hope you slept well and feel ready": "RISING",
+    "good night": "FALLING",
+    "sleep tight get some great rest tonight": "RISING",
+    "bye": "FALLING",
+    "see you later take care of yourself": "FALLING",
+    "later": "FALLING",
+    "catch you soon have a great rest of your day": "FALLING",
+    "thanks": "FALLING",
+    "you are very welcome anytime at all": "FALLING",
+    "thank you": "FALLING",
+    "glad i could help out my friend": "FALLING",
+    "sorry": "FALLING",
+    "no worries at all everything is totally fine": "FALLING",
+    "hey how are you doing today": "RISING",
+    "im doing really good thanks for asking": "RISING",
+    "hi there how is your day going": "RISING",
+    "pretty smooth so far just staying busy": "FALLING",
+    "yo whats going on with you": "RISING",
+    "not much just relaxing and listening to music": "FALLING",
+    "sup man you free to talk": "RISING",
+    "yeah im free whats on your mind": "FALLING",
+    "hey you okay": "RISING",
+    "yeah im totally fine just a little tired": "FALLING",
+    "how have you been lately": "RISING",
+    "ive been great working on some new projects": "RISING",
+    "what are you up to right now": "RISING",
+    "just sitting at home drinking some coffee": "FALLING",
+    "are you having a good week": "RISING",
+    "yes it has been super productive so far": "FALLING",
+    "how was your morning": "RISING",
+    "it started early but everything went well": "FALLING",
+    "did you sleep well last night": "RISING",
+    "i slept like a rock for eight hours": "FALLING",
+    "what are your plans for tonight": "RISING",
+    "probably going to cook dinner and watch a movie": "FALLING",
+    "do you want to grab some food later": "RISING",
+    "sounds great im down for tacos or pizza": "FALLING",
+    "where should we meet up": "RISING",
+    "lets meet at the coffee shop on main street": "FALLING",
+    "what time works best for you": "RISING",
+    "around six in the evening works perfectly": "FALLING",
+    "are we still good for tomorrow": "RISING",
+    "yes locked in and ready to go": "FALLING",
+    "can you send me the details": "RISING",
+    "just sent everything over to your phone": "FALLING",
+    "did you get my message earlier": "RISING",
+    "yes i saw it and just replied back": "FALLING",
+    "why did you stay up so late": "RISING",
+    "i got caught up reading an amazing book": "FALLING",
+    "what was the book about": "RISING",
+    "it was about future technology and human creativity": "RISING",
+    "would you recommend reading it": "RISING",
+    "definitely you would love the main story": "FALLING",
+    "what kind of music do you listen to": "RISING",
+    "i mostly listen to chill beats and hip hop": "FALLING",
+    "have you heard that new album yet": "RISING",
+    "not yet im going to play it tonight": "RISING",
+    "who is your favorite artist right now": "RISING",
+    "i really like artists with strong rhythm and flow": "FALLING",
+    "do you play any instruments": "RISING",
+    "i play a little piano and make beats on my laptop": "FALLING",
+    "how long have you been making music": "RISING",
+    "for about three years just for fun": "FALLING",
+    "whats the weather looking like outside": "RISING",
+    "its warm and sunny with a light breeze": "FALLING",
+    "should i bring a jacket tonight": "RISING",
+    "maybe a light one because it cools down later": "FALLING",
+    "did it rain over there today": "RISING",
+    "no clear skies all day long": "FALLING",
+    "how is your project coming along": "RISING",
+    "its finally working after fixing a tricky bug": "FALLING",
+    "what kind of project are you building": "RISING",
+    "an artificial intelligence that learns from letter rhythm": "FALLING",
+    "how does rhythm training actually work": "RISING",
+    "each letter carries energy and math balances the wave": "FALLING",
+    "why use rhythm instead of normal neural networks": "RISING",
+    "because wave math is fast lightweight and transparent": "FALLING",
+    "can it learn from regular conversations": "RISING",
+    "yes every sentence teaches it new word paths": "FALLING",
+    "what happens when someone asks a question": "RISING",
+    "it detects a rising wave and answers with a falling wave": "FALLING",
+    "that sounds really clever how did you test it": "RISING",
+    "by feeding it thousands of lines of real dialogue": "FALLING",
+    "are you hungry right now": "RISING",
+    "starving i havent eaten lunch yet": "FALLING",
+    "what do you feel like eating": "RISING",
+    "something warm like noodles or grilled chicken": "FALLING",
+    "do you like spicy food": "RISING",
+    "love it the spicier the better": "FALLING",
+    "can you cook well": "RISING",
+    "im pretty good at pasta and stir fry": "RISING",
+    "whats your favorite snack": "RISING",
+    "salted almonds or fresh fruit": "FALLING",
+    "how was traffic on the way home": "RISING",
+    "surprisingly light made it back in fifteen minutes": "FALLING",
+    "did you find parking easily": "RISING",
+    "yes parked right in front of the building": "FALLING",
+    "are you working this weekend": "RISING",
+    "no taking the whole weekend off to recharge": "FALLING",
+    "any fun trips planned soon": "RISING",
+    "thinking about visiting the coast next month": "FALLING",
+    "have you ever been there before": "RISING",
+    "once a few years ago and the beaches were incredible": "FALLING",
+    "what is your favorite movie genre": "RISING",
+    "sci fi and mystery thrillers are my top picks": "FALLING",
+    "watched anything good lately": "RISING",
+    "saw a great space adventure movie last night": "RISING",
+    "was the ending good": "RISING",
+    "yeah total plot twist i never saw coming": "FALLING",
+    "do you prefer movies or tv shows": "RISING",
+    "shows when i want a deep story movies for one night": "FALLING",
+    "whats a show you could rewatch anytime": "RISING",
+    "any classic comedy with smart writing": "FALLING",
+    "how do you stay motivated": "RISING",
+    "breaking big goals into tiny daily wins": "FALLING",
+    "what do you do when you feel stuck": "RISING",
+    "take a short walk outside to clear my head": "FALLING",
+    "do you exercise regularly": "RISING",
+    "i try to run or lift weights four times a week": "FALLING",
+    "morning workouts or evening workouts": "RISING",
+    "evening workouts help me burn off stress": "FALLING",
+    "how much water do you drink a day": "RISING",
+    "usually around two or three liters": "FALLING",
+    "are you a morning person or night owl": "RISING",
+    "definitely a night owl my best ideas come late": "FALLING",
+    "what is your dream job": "RISING",
+    "inventing new tools that help people create things": "RISING",
+    "if you could learn any skill instantly what would it be": "RISING",
+    "speaking five languages fluently": "FALLING",
+    "what language would you start with": "RISING",
+    "japanese or spanish first": "FALLING",
+    "do you enjoy traveling": "RISING",
+    "yes exploring new cities and trying local food is the best": "FALLING",
+    "whats the coolest place you have visited": "RISING",
+    "a quiet mountain town overlooking a huge lake": "FALLING",
+    "do you prefer mountains or beaches": "RISING",
+    "beaches during summer and mountains in winter": "FALLING",
+    "are you good at saving money": "RISING",
+    "getting better by tracking every expense weekly": "FALLING",
+    "whats the best advice someone gave you": "RISING",
+    "focus on progress every single day instead of perfection": "FALLING",
+    "do you like working alone or in a team": "RISING",
+    "both have strengths depending on the problem": "FALLING",
+    "how do you handle tight deadlines": "RISING",
+    "prioritize the hardest task first and cut distractions": "FALLING",
+    "whats your favorite time of year": "RISING",
+    "autumn because the air feels crisp and fresh": "RISING",
+    "do you drink coffee or tea": "RISING",
+    "coffee in the morning and green tea in the afternoon": "FALLING",
+    "how do you take your coffee": "RISING",
+    "black with just a splash of cold milk": "FALLING",
+    "are you a cat person or dog person": "RISING",
+    "dogs all the way they always bring high energy": "FALLING",
+    "do you have any pets": "RISING",
+    "not right now maybe once i have a bigger yard": "FALLING",
+    "what was your favorite subject in school": "RISING",
+    "math and computer science were always fun": "FALLING",
+    "did you enjoy writing essays": "RISING",
+    "only when i got to pick my own topic": "FALLING",
+    "whats a hobby you want to try": "RISING",
+    "photography or learning how to sketch": "FALLING",
+    "do you play video games": "RISING",
+    "occasionally mostly strategy and adventure games": "FALLING",
+    "pc gaming or console": "RISING",
+    "pc because you can customize everything": "FALLING",
+    "whats the best way to relax after work": "RISING",
+    "putting on headphones and zoning out for thirty minutes": "FALLING",
+    "do you read the news every day": "RISING",
+    "just a quick summary in the morning": "FALLING",
+    "what makes you laugh the most": "RISING",
+    "unexpected jokes and clever wordplay": "FALLING",
+    "are you good at keeping secrets": "RISING",
+    "vault locked nobody ever hears a word": "FALLING",
+    "whats something small that makes you happy": "RISING",
+    "hearing a favorite song come on unexpectedly": "FALLING",
+    "do you believe luck plays a big role in life": "RISING",
+    "luck matters but hard work puts you in position": "FALLING",
+    "how fast do you type": "RISING",
+    "pretty fast when im in the middle of coding": "FALLING",
+    "windows mac or linux": "RISING",
+    "windows for daily use and linux for servers": "FALLING",
+    "whats your favorite holiday": "RISING",
+    "new years because everyone feels fresh energy": "RISING",
+    "do you make new years resolutions": "RISING",
+    "i set quarterly goals instead so i stay focused": "FALLING",
+    "whats one habit you are proud of": "RISING",
+    "never giving up when a problem looks impossible": "FALLING",
+    "how was your workout today": "RISING",
+    "intense session legs are already feeling sore": "FALLING",
+    "need any help with anything today": "RISING",
+    "im all set appreciate you checking in": "FALLING",
+    "want to hop on a quick call": "RISING",
+    "give me five minutes and ill ring you": "FALLING",
+    "sorry for the late reply": "RISING",
+    "no problem at all take your time": "FALLING",
+    "thanks for helping me out earlier": "RISING",
+    "anytime glad everything worked out smoothly": "FALLING",
+    "see you later have a great night": "RISING",
+    "take care talk to you tomorrow morning": "FALLING",
+    "good morning ready for today": "RISING",
+    "morning lets make it a great day": "FALLING",
+    "good night sleep well": "RISING",
+    "night catch you tomorrow": "FALLING",
+    "who is your favorite artist right now i really like artists with": "RISING",
+    "nothing much": "FALLING",
+    "ok": "FALLING",
+    "listening": "FALLING",
+    "what do you mean": "RISING",
+    "am good today": "FALLING"
+  },
+  "phrase_polarities": {
+    "am sick": -1.0,
+    "im sorry to hear that hope you feel better soon": -0.42,
+    "i feel sick": -1.0,
+    "take it easy today and get plenty of rest": -0.17,
+    "not feeling well": -0.15,
+    "drink some warm water and try to rest up": 0.07,
+    "i have a headache": -0.67,
+    "step away from screens and rest your eyes for a bit": -0.14,
+    "i have a fever": -0.67,
+    "stay hydrated and take good care of yourself today": -0.27,
+    "am tired": -1.0,
+    "sounds like you need some solid rest tonight": -0.19,
+    "im exhausted": -1.0,
+    "you worked hard today go get some deep sleep": -0.47,
+    "am sleepy": -1.0,
+    "head to bed early and recharge your energy": -0.19,
+    "so drained": -1.0,
+    "take a break and let your mind rest for a while": -0.14,
+    "am sad": -1.0,
+    "im really sorry youre feeling down im here to talk": -0.69,
+    "feeling down": -1.0,
+    "hang in there rough days do not last forever": -0.77,
+    "am stressed": -1.0,
+    "take a deep breath and tackle one small thing at a time": 0.0,
+    "feeling overwhelmed": -1.0,
+    "pause for a few minutes and give yourself some breathing room": 0.0,
+    "am anxious": -1.0,
+    "slow down and take a few steady breaths im right here": -0.38,
+    "had a bad day": -0.67,
+    "sorry today was rough tomorrow is a fresh start": -0.52,
+    "am bored": -1.0,
+    "lets find something fun or creative to dive into": 0.25,
+    "am hungry": -1.0,
+    "go grab a warm meal so you keep your energy up": 0.2,
+    "im starving": -1.0,
+    "definitely time to take a break and eat something good": -0.24,
+    "am lonely": -1.0,
+    "you are not alone im always here whenever you want to chat": -0.35,
+    "am frustrated": -1.0,
+    "step back for five minutes and clear your head first": -0.16,
+    "am hurt": -1.0,
+    "take care of yourself first and let things heal slowly": -0.16,
+    "my legs are sore": -0.67,
+    "give your muscles time to recover and drink extra water": -0.16,
+    "i feel stuck": -1.0,
+    "take a short walk outside to reset your focus": 0.0,
+    "i missed my deadline": -0.67,
+    "dont beat yourself up just regroup and plan the next step": -0.14,
+    "things feel impossible": -1.0,
+    "break it into tiny pieces and focus on just the first step": -0.13,
+    "hi": 0.0,
+    "hey there how is it going": 0.0,
+    "hey": 0.0,
+    "yo whats going on today": 0.0,
+    "yo": 0.0,
+    "hey man good to hear from you": -0.35,
+    "hello": 0.0,
+    "hi there hope your day is going well": -0.31,
+    "sup": 0.0,
+    "not much just chilling how about you": -0.38,
+    "whats up": 0.0,
+    "just relaxing and working on some cool ideas": 0.56,
+    "you okay": 1.0,
+    "yeah im doing good thanks for checking in": 0.83,
+    "you good": 1.0,
+    "all good over here feeling energized today": -0.35,
+    "how are you": 0.0,
+    "doing really well thanks for asking": 0.74,
+    "how you doing": 0.0,
+    "pretty great today just staying focused": 0.37,
+    "am okay": 1.0,
+    "glad to hear you are doing alright": 0.1,
+    "am fine": 1.0,
+    "awesome glad everything is going smoothly": 1.0,
+    "am happy": 1.0,
+    "love to hear that keep that positive energy rolling": 0.07,
+    "am excited": 1.0,
+    "thats awesome tell me what you are looking forward to": 0.22,
+    "am eating": 0.0,
+    "enjoy your meal hope it tastes amazing": 0.63,
+    "am going bed": 0.0,
+    "sleep well and catch you tomorrow morning": -0.35,
+    "good morning": 1.0,
+    "morning hope you slept well and feel ready": -0.03,
+    "good night": 1.0,
+    "sleep tight get some great rest tonight": 0.32,
+    "bye": 0.0,
+    "see you later take care of yourself": -0.22,
+    "later": 0.0,
+    "catch you soon have a great rest of your day": 0.22,
+    "thanks": 1.0,
+    "you are very welcome anytime at all": 0.32,
+    "thank you": 1.0,
+    "glad i could help out my friend": 0.32,
+    "sorry": -1.0,
+    "no worries at all everything is totally fine": -0.39,
+    "hey how are you doing today": 0.0,
+    "im doing really good thanks for asking": 0.63,
+    "hi there how is your day going": 0.0,
+    "pretty smooth so far just staying busy": 0.32,
+    "yo whats going on with you": 0.0,
+    "not much just relaxing and listening to music": -0.06,
+    "sup man you free to talk": -0.26,
+    "yeah im free whats on your mind": 0.1,
+    "hey you okay": 0.74,
+    "yeah im totally fine just a little tired": 0.22,
+    "how have you been lately": 0.0,
+    "ive been great working on some new projects": 0.28,
+    "what are you up to right now": 0.0,
+    "just sitting at home drinking some coffee": 0.0,
+    "are you having a good week": 0.37,
+    "yes it has been super productive so far": 0.83,
+    "how was your morning": 0.0,
+    "it started early but everything went well": 0.32,
+    "did you sleep well last night": -0.41,
+    "i slept like a rock for eight hours": 0.0,
+    "what are your plans for tonight": 0.0,
+    "probably going to cook dinner and watch a movie": 0.0,
+    "do you want to grab some food later": 0.0,
+    "sounds great im down for tacos or pizza": -0.06,
+    "where should we meet up": 0.0,
+    "lets meet at the coffee shop on main street": 0.0,
+    "what time works best for you": 0.37,
+    "around six in the evening works perfectly": 0.32,
+    "are we still good for tomorrow": 0.37,
+    "yes locked in and ready to go": 0.63,
+    "can you send me the details": 0.0,
+    "just sent everything over to your phone": 0.0,
+    "did you get my message earlier": 0.0,
+    "yes i saw it and just replied back": 0.28,
+    "why did you stay up so late": -0.38,
+    "i got caught up reading an amazing book": 0.28,
+    "what was the book about": 0.0,
+    "it was about future technology and human creativity": 0.0,
+    "would you recommend reading it": 0.0,
+    "definitely you would love the main story": 0.32,
+    "what kind of music do you listen to": 0.0,
+    "i mostly listen to chill beats and hip hop": 0.25,
+    "have you heard that new album yet": 0.0,
+    "not yet im going to play it tonight": -0.33,
+    "who is your favorite artist right now": 0.0,
+    "i really like artists with strong rhythm and flow": 0.0,
+    "do you play any instruments": 0.0,
+    "i play a little piano and make beats on my laptop": 0.0,
+    "how long have you been making music": 0.0,
+    "for about three years just for fun": 0.32,
+    "whats the weather looking like outside": 0.0,
+    "its warm and sunny with a light breeze": 0.56,
+    "should i bring a jacket tonight": 0.0,
+    "maybe a light one because it cools down later": -0.3,
+    "did it rain over there today": -0.44,
+    "no clear skies all day long": -0.44,
+    "how is your project coming along": 0.0,
+    "its finally working after fixing a tricky bug": -0.67,
+    "what kind of project are you building": 0.0,
+    "an artificial intelligence that learns from letter rhythm": 0.0,
+    "how does rhythm training actually work": 0.0,
+    "each letter carries energy and math balances the wave": 0.0,
+    "why use rhythm instead of normal neural networks": 0.0,
+    "because wave math is fast lightweight and transparent": 0.0,
+    "can it learn from regular conversations": 0.0,
+    "yes every sentence teaches it new word paths": 0.28,
+    "what happens when someone asks a question": 0.0,
+    "it detects a rising wave and answers with a falling wave": 0.0,
+    "that sounds really clever how did you test it": 0.0,
+    "by feeding it thousands of lines of real dialogue": 0.0,
+    "are you hungry right now": -0.53,
+    "starving i havent eaten lunch yet": -0.89,
+    "what do you feel like eating": -0.26,
+    "something warm like noodles or grilled chicken": 0.32,
+    "do you like spicy food": 0.0,
+    "love it the spicier the better": 0.11,
+    "can you cook well": 0.56,
+    "im pretty good at pasta and stir fry": 0.28,
+    "whats your favorite snack": 0.0,
+    "salted almonds or fresh fruit": 0.44,
+    "how was traffic on the way home": 0.0,
+    "surprisingly light made it back in fifteen minutes": 0.0,
+    "did you find parking easily": 0.0,
+    "yes parked right in front of the building": 0.28,
+    "are you working this weekend": 0.0,
+    "no taking the whole weekend off to recharge": -0.53,
+    "any fun trips planned soon": 0.44,
+    "thinking about visiting the coast next month": 0.0,
+    "have you ever been there before": 0.0,
+    "once a few years ago and the beaches were incredible": 0.22,
+    "what is your favorite movie genre": 0.0,
+    "sci fi and mystery thrillers are my top picks": 0.0,
+    "watched anything good lately": -0.61,
+    "saw a great space adventure movie last night": 0.28,
+    "was the ending good": 0.56,
+    "yeah total plot twist i never saw coming": -0.06,
+    "do you prefer movies or tv shows": 0.0,
+    "shows when i want a deep story movies for one night": 0.0,
+    "whats a show you could rewatch anytime": 0.0,
+    "any classic comedy with smart writing": 0.0,
+    "how do you stay motivated": 0.0,
+    "breaking big goals into tiny daily wins": 0.0,
+    "what do you do when you feel stuck": -0.53,
+    "take a short walk outside to clear my head": 0.0,
+    "do you exercise regularly": 0.0,
+    "i try to run or lift weights four times a week": 0.0,
+    "morning workouts or evening workouts": 0.0,
+    "evening workouts help me burn off stress": -0.38,
+    "how much water do you drink a day": -0.19,
+    "usually around two or three liters": 0.0,
+    "are you a morning person or night owl": 0.0,
+    "definitely a night owl my best ideas come late": -0.05,
+    "what is your dream job": 0.0,
+    "inventing new tools that help people create things": 0.0,
+    "if you could learn any skill instantly what would it be": 0.0,
+    "speaking five languages fluently": 0.0,
+    "what language would you start with": 0.0,
+    "japanese or spanish first": 0.0,
+    "do you enjoy traveling": 0.56,
+    "yes exploring new cities and trying local food is the best": 0.4,
+    "whats the coolest place you have visited": 0.0,
+    "a quiet mountain town overlooking a huge lake": 0.0,
+    "do you prefer mountains or beaches": 0.0,
+    "beaches during summer and mountains in winter": 0.0,
+    "are you good at saving money": 0.37,
+    "getting better by tracking every expense weekly": -0.22,
+    "whats the best advice someone gave you": 0.32,
+    "focus on progress every single day instead of perfection": 0.0,
+    "do you like working alone or in a team": 0.0,
+    "both have strengths depending on the problem": -0.38,
+    "how do you handle tight deadlines": 0.0,
+    "prioritize the hardest task first and cut distractions": -0.33,
+    "whats your favorite time of year": 0.0,
+    "autumn because the air feels crisp and fresh": 0.28,
+    "do you drink coffee or tea": -0.26,
+    "coffee in the morning and green tea in the afternoon": 0.0,
+    "how do you take your coffee": 0.0,
+    "black with just a splash of cold milk": -0.33,
+    "are you a cat person or dog person": 0.0,
+    "dogs all the way they always bring high energy": 0.0,
+    "do you have any pets": 0.0,
+    "not right now maybe once i have a bigger yard": -0.27,
+    "what was your favorite subject in school": 0.0,
+    "math and computer science were always fun": 0.32,
+    "did you enjoy writing essays": 0.44,
+    "only when i got to pick my own topic": 0.0,
+    "whats a hobby you want to try": 0.0,
+    "photography or learning how to sketch": 0.0,
+    "do you play video games": 0.0,
+    "occasionally mostly strategy and adventure games": 0.0,
+    "pc gaming or console": 0.0,
+    "pc because you can customize everything": 0.0,
+    "whats the best way to relax after work": 0.08,
+    "putting on headphones and zoning out for thirty minutes": 0.0,
+    "do you read the news every day": 0.0,
+    "just a quick summary in the morning": 0.0,
+    "what makes you laugh the most": 0.0,
+    "unexpected jokes and clever wordplay": 0.0,
+    "are you good at keeping secrets": 0.37,
+    "vault locked nobody ever hears a word": 0.0,
+    "whats something small that makes you happy": 0.32,
+    "hearing a favorite song come on unexpectedly": 0.0,
+    "do you believe luck plays a big role in life": 0.0,
+    "luck matters but hard work puts you in position": -0.3,
+    "how fast do you type": 0.0,
+    "pretty fast when im in the middle of coding": 0.0,
+    "windows mac or linux": 0.0,
+    "windows for daily use and linux for servers": 0.0,
+    "whats your favorite holiday": 0.0,
+    "new years because everyone feels fresh energy": 0.32,
+    "do you make new years resolutions": 0.0,
+    "i set quarterly goals instead so i stay focused": 0.0,
+    "whats one habit you are proud of": 0.32,
+    "never giving up when a problem looks impossible": -1.0,
+    "how was your workout today": 0.0,
+    "intense session legs are already feeling sore": -0.38,
+    "need any help with anything today": -0.26,
+    "im all set appreciate you checking in": 0.0,
+    "want to hop on a quick call": 0.0,
+    "give me five minutes and ill ring you": 0.0,
+    "sorry for the late reply": -1.0,
+    "no problem at all take your time": -0.76,
+    "thanks for helping me out earlier": 0.37,
+    "anytime glad everything worked out smoothly": 0.74,
+    "see you later have a great night": 0.32,
+    "take care talk to you tomorrow morning": -0.22,
+    "good morning ready for today": 0.89,
+    "morning lets make it a great day": 0.32,
+    "good night sleep well": -0.83,
+    "night catch you tomorrow": 0.0,
+    "who is your favorite artist right now i really like artists with": 0.0,
+    "nothing much": 0.0,
+    "ok": 0.0,
+    "listening": 0.0,
+    "what do you mean": 0.0,
+    "am good today": 0.74
+  },
+  "raw_sentences": [
+    "am sick",
+    "im sorry to hear that hope you feel better soon",
+    "i feel sick",
+    "take it easy today and get plenty of rest",
+    "not feeling well",
+    "drink some warm water and try to rest up",
+    "i have a headache",
+    "step away from screens and rest your eyes for a bit",
+    "i have a fever",
+    "stay hydrated and take good care of yourself today",
+    "am tired",
+    "sounds like you need some solid rest tonight",
+    "im exhausted",
+    "you worked hard today go get some deep sleep",
+    "am sleepy",
+    "head to bed early and recharge your energy",
+    "so drained",
+    "take a break and let your mind rest for a while",
+    "am sad",
+    "im really sorry youre feeling down im here to talk",
+    "feeling down",
+    "hang in there rough days do not last forever",
+    "am stressed",
+    "take a deep breath and tackle one small thing at a time",
+    "feeling overwhelmed",
+    "pause for a few minutes and give yourself some breathing room",
+    "am anxious",
+    "slow down and take a few steady breaths im right here",
+    "had a bad day",
+    "sorry today was rough tomorrow is a fresh start",
+    "am bored",
+    "lets find something fun or creative to dive into",
+    "am hungry",
+    "go grab a warm meal so you keep your energy up",
+    "im starving",
+    "definitely time to take a break and eat something good",
+    "am lonely",
+    "you are not alone im always here whenever you want to chat",
+    "am frustrated",
+    "step back for five minutes and clear your head first",
+    "am hurt",
+    "take care of yourself first and let things heal slowly",
+    "my legs are sore",
+    "give your muscles time to recover and drink extra water",
+    "i feel stuck",
+    "take a short walk outside to reset your focus",
+    "i missed my deadline",
+    "dont beat yourself up just regroup and plan the next step",
+    "things feel impossible",
+    "break it into tiny pieces and focus on just the first step",
+    "hi",
+    "hey there how is it going",
+    "hey",
+    "yo whats going on today",
+    "yo",
+    "hey man good to hear from you",
+    "hello",
+    "hi there hope your day is going well",
+    "sup",
+    "not much just chilling how about you",
+    "whats up",
+    "just relaxing and working on some cool ideas",
+    "you okay",
+    "yeah im doing good thanks for checking in",
+    "you good",
+    "all good over here feeling energized today",
+    "how are you",
+    "doing really well thanks for asking",
+    "how you doing",
+    "pretty great today just staying focused",
+    "am okay",
+    "glad to hear you are doing alright",
+    "am fine",
+    "awesome glad everything is going smoothly",
+    "am happy",
+    "love to hear that keep that positive energy rolling",
+    "am excited",
+    "thats awesome tell me what you are looking forward to",
+    "am eating",
+    "enjoy your meal hope it tastes amazing",
+    "am going bed",
+    "sleep well and catch you tomorrow morning",
+    "good morning",
+    "morning hope you slept well and feel ready",
+    "good night",
+    "sleep tight get some great rest tonight",
+    "bye",
+    "see you later take care of yourself",
+    "later",
+    "catch you soon have a great rest of your day",
+    "thanks",
+    "you are very welcome anytime at all",
+    "thank you",
+    "glad i could help out my friend",
+    "sorry",
+    "no worries at all everything is totally fine",
+    "hey how are you doing today",
+    "im doing really good thanks for asking",
+    "hi there how is your day going",
+    "pretty smooth so far just staying busy",
+    "yo whats going on with you",
+    "not much just relaxing and listening to music",
+    "sup man you free to talk",
+    "yeah im free whats on your mind",
+    "hey you okay",
+    "yeah im totally fine just a little tired",
+    "how have you been lately",
+    "ive been great working on some new projects",
+    "what are you up to right now",
+    "just sitting at home drinking some coffee",
+    "are you having a good week",
+    "yes it has been super productive so far",
+    "how was your morning",
+    "it started early but everything went well",
+    "did you sleep well last night",
+    "i slept like a rock for eight hours",
+    "what are your plans for tonight",
+    "probably going to cook dinner and watch a movie",
+    "do you want to grab some food later",
+    "sounds great im down for tacos or pizza",
+    "where should we meet up",
+    "lets meet at the coffee shop on main street",
+    "what time works best for you",
+    "around six in the evening works perfectly",
+    "are we still good for tomorrow",
+    "yes locked in and ready to go",
+    "can you send me the details",
+    "just sent everything over to your phone",
+    "did you get my message earlier",
+    "yes i saw it and just replied back",
+    "why did you stay up so late",
+    "i got caught up reading an amazing book",
+    "what was the book about",
+    "it was about future technology and human creativity",
+    "would you recommend reading it",
+    "definitely you would love the main story",
+    "what kind of music do you listen to",
+    "i mostly listen to chill beats and hip hop",
+    "have you heard that new album yet",
+    "not yet im going to play it tonight",
+    "who is your favorite artist right now",
+    "i really like artists with strong rhythm and flow",
+    "do you play any instruments",
+    "i play a little piano and make beats on my laptop",
+    "how long have you been making music",
+    "for about three years just for fun",
+    "whats the weather looking like outside",
+    "its warm and sunny with a light breeze",
+    "should i bring a jacket tonight",
+    "maybe a light one because it cools down later",
+    "did it rain over there today",
+    "no clear skies all day long",
+    "how is your project coming along",
+    "its finally working after fixing a tricky bug",
+    "what kind of project are you building",
+    "an artificial intelligence that learns from letter rhythm",
+    "how does rhythm training actually work",
+    "each letter carries energy and math balances the wave",
+    "why use rhythm instead of normal neural networks",
+    "because wave math is fast lightweight and transparent",
+    "can it learn from regular conversations",
+    "yes every sentence teaches it new word paths",
+    "what happens when someone asks a question",
+    "it detects a rising wave and answers with a falling wave",
+    "that sounds really clever how did you test it",
+    "by feeding it thousands of lines of real dialogue",
+    "are you hungry right now",
+    "starving i havent eaten lunch yet",
+    "what do you feel like eating",
+    "something warm like noodles or grilled chicken",
+    "do you like spicy food",
+    "love it the spicier the better",
+    "can you cook well",
+    "im pretty good at pasta and stir fry",
+    "whats your favorite snack",
+    "salted almonds or fresh fruit",
+    "how was traffic on the way home",
+    "surprisingly light made it back in fifteen minutes",
+    "did you find parking easily",
+    "yes parked right in front of the building",
+    "are you working this weekend",
+    "no taking the whole weekend off to recharge",
+    "any fun trips planned soon",
+    "thinking about visiting the coast next month",
+    "have you ever been there before",
+    "once a few years ago and the beaches were incredible",
+    "what is your favorite movie genre",
+    "sci fi and mystery thrillers are my top picks",
+    "watched anything good lately",
+    "saw a great space adventure movie last night",
+    "was the ending good",
+    "yeah total plot twist i never saw coming",
+    "do you prefer movies or tv shows",
+    "shows when i want a deep story movies for one night",
+    "whats a show you could rewatch anytime",
+    "any classic comedy with smart writing",
+    "how do you stay motivated",
+    "breaking big goals into tiny daily wins",
+    "what do you do when you feel stuck",
+    "take a short walk outside to clear my head",
+    "do you exercise regularly",
+    "i try to run or lift weights four times a week",
+    "morning workouts or evening workouts",
+    "evening workouts help me burn off stress",
+    "how much water do you drink a day",
+    "usually around two or three liters",
+    "are you a morning person or night owl",
+    "definitely a night owl my best ideas come late",
+    "what is your dream job",
+    "inventing new tools that help people create things",
+    "if you could learn any skill instantly what would it be",
+    "speaking five languages fluently",
+    "what language would you start with",
+    "japanese or spanish first",
+    "do you enjoy traveling",
+    "yes exploring new cities and trying local food is the best",
+    "whats the coolest place you have visited",
+    "a quiet mountain town overlooking a huge lake",
+    "do you prefer mountains or beaches",
+    "beaches during summer and mountains in winter",
+    "are you good at saving money",
+    "getting better by tracking every expense weekly",
+    "whats the best advice someone gave you",
+    "focus on progress every single day instead of perfection",
+    "do you like working alone or in a team",
+    "both have strengths depending on the problem",
+    "how do you handle tight deadlines",
+    "prioritize the hardest task first and cut distractions",
+    "whats your favorite time of year",
+    "autumn because the air feels crisp and fresh",
+    "do you drink coffee or tea",
+    "coffee in the morning and green tea in the afternoon",
+    "how do you take your coffee",
+    "black with just a splash of cold milk",
+    "are you a cat person or dog person",
+    "dogs all the way they always bring high energy",
+    "do you have any pets",
+    "not right now maybe once i have a bigger yard",
+    "what was your favorite subject in school",
+    "math and computer science were always fun",
+    "did you enjoy writing essays",
+    "only when i got to pick my own topic",
+    "whats a hobby you want to try",
+    "photography or learning how to sketch",
+    "do you play video games",
+    "occasionally mostly strategy and adventure games",
+    "pc gaming or console",
+    "pc because you can customize everything",
+    "whats the best way to relax after work",
+    "putting on headphones and zoning out for thirty minutes",
+    "do you read the news every day",
+    "just a quick summary in the morning",
+    "what makes you laugh the most",
+    "unexpected jokes and clever wordplay",
+    "are you good at keeping secrets",
+    "vault locked nobody ever hears a word",
+    "whats something small that makes you happy",
+    "hearing a favorite song come on unexpectedly",
+    "do you believe luck plays a big role in life",
+    "luck matters but hard work puts you in position",
+    "how fast do you type",
+    "pretty fast when im in the middle of coding",
+    "windows mac or linux",
+    "windows for daily use and linux for servers",
+    "whats your favorite holiday",
+    "new years because everyone feels fresh energy",
+    "do you make new years resolutions",
+    "i set quarterly goals instead so i stay focused",
+    "whats one habit you are proud of",
+    "never giving up when a problem looks impossible",
+    "how was your workout today",
+    "intense session legs are already feeling sore",
+    "need any help with anything today",
+    "im all set appreciate you checking in",
+    "want to hop on a quick call",
+    "give me five minutes and ill ring you",
+    "sorry for the late reply",
+    "no problem at all take your time",
+    "thanks for helping me out earlier",
+    "anytime glad everything worked out smoothly",
+    "see you later have a great night",
+    "take care talk to you tomorrow morning",
+    "good morning ready for today",
+    "morning lets make it a great day",
+    "good night sleep well",
+    "night catch you tomorrow",
+    "who is your favorite artist right now i really like artists with",
+    "nothing much",
+    "ok",
+    "listening",
+    "what do you mean",
+    "am good today"
+  ],
+  "self_play_cycles": 0,
+  "contrastive_steps": 9961
+}

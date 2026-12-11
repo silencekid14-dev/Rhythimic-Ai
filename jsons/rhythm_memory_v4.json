@@ -1,0 +1,1329 @@
+{
+  "weights": {
+    "h": 15.25,
+    "k": 15.59,
+    "t": 14.54,
+    "y": 15.49,
+    "p": 15.48,
+    "b": 15.42,
+    "d": 15.42,
+    "g": 15.29,
+    "l": 7.62,
+    "m": 7.5,
+    "n": 6.71,
+    "s": 7.17,
+    "r": 7.0,
+    "v": 7.85,
+    "w": 7.77,
+    "z": 8.09,
+    "f": 8.01,
+    "c": 8.05,
+    "a": 3.0,
+    "e": 2.72,
+    "i": 1.06,
+    "o": 5.29,
+    "u": 1.55,
+    " ": 0.0,
+    "j": 8.03,
+    "x": 7.99
+  },
+  "learned_phrases": [
+    "hey how are you doing today",
+    "hi there nice to meet you",
+    "yo whats going on with you",
+    "im doing good how about you",
+    "not much just chilling at home",
+    "pretty good thanks for asking",
+    "hey you free to talk right now",
+    "yeah sure whats on your mind",
+    "just wanted to check in on you",
+    "that is super nice of you",
+    "what are your plans for tonight",
+    "probably going to watch a movie",
+    "sounds like a really chill plan",
+    "do you want to grab some food",
+    "yeah im down for pizza or burgers",
+    "let me know when you are ready",
+    "im ready whenever you are",
+    "on my way right now",
+    "cool see you in ten minutes",
+    "drive safe and text me when here",
+    "just pulled up outside your place",
+    "coming out right now",
+    "hey did you finish that project",
+    "almost done just fixing a few bugs",
+    "you got this keep pushing forward",
+    "thanks i really needed that boost",
+    "anytime let me know if you need help",
+    "will do thanks a lot my friend",
+    "what kind of music do you like",
+    "i love chill beats and hip hop",
+    "same here rhythm makes everything better",
+    "have you heard that new song yet",
+    "not yet send me the link",
+    "just sent it check your messages",
+    "this beat goes so hard",
+    "told you it was fire",
+    "good morning hope you slept well",
+    "morning i slept like a rock",
+    "ready to take on the day",
+    "lets get it started with coffee",
+    "coffee sounds amazing right now",
+    "how was your weekend",
+    "it was great went to the beach",
+    "nice the weather was super sunny",
+    "yeah we stayed out until sunset",
+    "that sounds like the best vibe",
+    "what are you up to this afternoon",
+    "working on a cool new coding idea",
+    "oh really tell me all about it",
+    "building an ai that learns from rhythm",
+    "that sounds wild how does it work",
+    "every letter has an energy weight",
+    "then math balances the wave back",
+    "super smart and lightweight design",
+    "thanks still testing and tuning it",
+    "keep going you might invent something huge",
+    "good night talk to you tomorrow",
+    "sleep tight catch you later",
+    "hey sorry i missed your call earlier",
+    "no worries at all everything okay",
+    "yeah just got busy with work",
+    "totally understand take your time",
+    "are we still good for tomorrow",
+    "yes locked in for noon",
+    "awesome looking forward to it",
+    "me too its been way too long",
+    "happy birthday hope you have a blast",
+    "thank you so much for remembering",
+    "of course hope all your wishes come true",
+    "means a lot to me truly",
+    "what do you think about this idea",
+    "honestly i think it is brilliant",
+    "glad you agree lets make it happen",
+    "count me in whenever you start",
+    "do you need anything from the store",
+    "grab some water and snacks please",
+    "got it be back in twenty",
+    "you are a lifesaver thank you",
+    "happy to help anytime",
+    "whats the weather looking like today",
+    "warm and breezy with clear skies",
+    "perfect day to",
+    "hi",
+    "you okay",
+    "sup",
+    "am okay",
+    "how you doing",
+    "hey",
+    "you",
+    "okay",
+    "bye",
+    "am tired",
+    "you good"
+  ],
+  "real_words": [
+    "hey",
+    "how",
+    "are",
+    "you",
+    "doing",
+    "today",
+    "hi",
+    "there",
+    "nice",
+    "to",
+    "meet",
+    "yo",
+    "whats",
+    "going",
+    "on",
+    "with",
+    "im",
+    "good",
+    "about",
+    "not",
+    "much",
+    "just",
+    "chilling",
+    "at",
+    "home",
+    "pretty",
+    "thanks",
+    "for",
+    "asking",
+    "free",
+    "talk",
+    "right",
+    "now",
+    "yeah",
+    "sure",
+    "your",
+    "mind",
+    "wanted",
+    "check",
+    "in",
+    "that",
+    "is",
+    "super",
+    "of",
+    "what",
+    "plans",
+    "tonight",
+    "probably",
+    "watch",
+    "a",
+    "movie",
+    "sounds",
+    "like",
+    "really",
+    "chill",
+    "plan",
+    "do",
+    "want",
+    "grab",
+    "some",
+    "food",
+    "down",
+    "pizza",
+    "or",
+    "burgers",
+    "let",
+    "me",
+    "know",
+    "when",
+    "ready",
+    "whenever",
+    "my",
+    "way",
+    "cool",
+    "see",
+    "ten",
+    "minutes",
+    "drive",
+    "safe",
+    "and",
+    "text",
+    "here",
+    "pulled",
+    "up",
+    "outside",
+    "place",
+    "coming",
+    "out",
+    "did",
+    "finish",
+    "project",
+    "almost",
+    "done",
+    "fixing",
+    "few",
+    "bugs",
+    "got",
+    "this",
+    "keep",
+    "pushing",
+    "forward",
+    "i",
+    "needed",
+    "boost",
+    "anytime",
+    "if",
+    "need",
+    "help",
+    "will",
+    "lot",
+    "friend",
+    "kind",
+    "music",
+    "love",
+    "beats",
+    "hip",
+    "hop",
+    "same",
+    "rhythm",
+    "makes",
+    "everything",
+    "better",
+    "have",
+    "heard",
+    "new",
+    "song",
+    "yet",
+    "send",
+    "the",
+    "link",
+    "sent",
+    "it",
+    "messages",
+    "beat",
+    "goes",
+    "so",
+    "hard",
+    "told",
+    "was",
+    "fire",
+    "morning",
+    "hope",
+    "slept",
+    "well",
+    "rock",
+    "take",
+    "day",
+    "lets",
+    "get",
+    "started",
+    "coffee",
+    "amazing",
+    "weekend",
+    "great",
+    "went",
+    "beach",
+    "weather",
+    "sunny",
+    "we",
+    "stayed",
+    "until",
+    "sunset",
+    "best",
+    "vibe",
+    "afternoon",
+    "working",
+    "coding",
+    "idea",
+    "oh",
+    "tell",
+    "all",
+    "building",
+    "an",
+    "ai",
+    "learns",
+    "from",
+    "wild",
+    "does",
+    "work",
+    "every",
+    "letter",
+    "has",
+    "energy",
+    "weight",
+    "then",
+    "math",
+    "balances",
+    "wave",
+    "back",
+    "smart",
+    "lightweight",
+    "design",
+    "still",
+    "testing",
+    "tuning",
+    "might",
+    "invent",
+    "something",
+    "huge",
+    "night",
+    "tomorrow",
+    "sleep",
+    "tight",
+    "catch",
+    "later",
+    "sorry",
+    "missed",
+    "call",
+    "earlier",
+    "no",
+    "worries",
+    "okay",
+    "busy",
+    "totally",
+    "understand",
+    "time",
+    "yes",
+    "locked",
+    "noon",
+    "awesome",
+    "looking",
+    "too",
+    "its",
+    "been",
+    "long",
+    "happy",
+    "birthday",
+    "blast",
+    "thank",
+    "remembering",
+    "course",
+    "wishes",
+    "come",
+    "true",
+    "means",
+    "truly",
+    "think",
+    "honestly",
+    "brilliant",
+    "glad",
+    "agree",
+    "make",
+    "happen",
+    "count",
+    "start",
+    "anything",
+    "store",
+    "water",
+    "snacks",
+    "please",
+    "be",
+    "twenty",
+    "lifesaver",
+    "warm",
+    "breezy",
+    "clear",
+    "skies",
+    "perfect",
+    "sup",
+    "am",
+    "bye",
+    "tired"
+  ],
+  "word_transitions": {
+    "hey": {
+      "how": 2,
+      "you": 2,
+      "did": 2,
+      "sorry": 2
+    },
+    "how": {
+      "are": 2,
+      "about": 2,
+      "was": 2,
+      "does": 2,
+      "you": 1
+    },
+    "are": {
+      "you": 4,
+      "your": 2,
+      "ready": 2,
+      "we": 2,
+      "a": 2
+    },
+    "you": {
+      "doing": 3,
+      "free": 2,
+      "want": 2,
+      "are": 6,
+      "in": 2,
+      "finish": 2,
+      "got": 2,
+      "need": 4,
+      "like": 2,
+      "heard": 2,
+      "it": 2,
+      "slept": 2,
+      "up": 2,
+      "might": 2,
+      "tomorrow": 2,
+      "later": 2,
+      "have": 2,
+      "so": 2,
+      "think": 2,
+      "agree": 2,
+      "start": 2,
+      "okay": 2,
+      "good": 1
+    },
+    "doing": {
+      "today": 2,
+      "good": 2
+    },
+    "hi": {
+      "there": 2
+    },
+    "there": {
+      "nice": 2
+    },
+    "nice": {
+      "to": 2,
+      "of": 2,
+      "the": 2
+    },
+    "to": {
+      "meet": 2,
+      "talk": 2,
+      "check": 2,
+      "watch": 2,
+      "grab": 2,
+      "take": 2,
+      "the": 2,
+      "this": 2,
+      "you": 2,
+      "it": 2,
+      "me": 2,
+      "help": 2
+    },
+    "meet": {
+      "you": 2
+    },
+    "yo": {
+      "whats": 2
+    },
+    "whats": {
+      "going": 2,
+      "on": 2,
+      "the": 2
+    },
+    "going": {
+      "on": 2,
+      "to": 2,
+      "you": 2
+    },
+    "on": {
+      "with": 2,
+      "your": 2,
+      "you": 2,
+      "my": 2,
+      "the": 2,
+      "a": 2
+    },
+    "with": {
+      "you": 2,
+      "coffee": 2,
+      "work": 2,
+      "clear": 2
+    },
+    "im": {
+      "doing": 2,
+      "down": 2,
+      "ready": 2
+    },
+    "good": {
+      "how": 2,
+      "thanks": 2,
+      "morning": 2,
+      "night": 2,
+      "for": 2
+    },
+    "about": {
+      "you": 2,
+      "it": 2,
+      "this": 2
+    },
+    "not": {
+      "much": 2,
+      "yet": 2
+    },
+    "much": {
+      "just": 2,
+      "for": 2
+    },
+    "just": {
+      "chilling": 2,
+      "wanted": 2,
+      "pulled": 2,
+      "fixing": 2,
+      "sent": 2,
+      "got": 2
+    },
+    "chilling": {
+      "at": 2
+    },
+    "at": {
+      "home": 2,
+      "all": 2
+    },
+    "pretty": {
+      "good": 2
+    },
+    "thanks": {
+      "for": 2,
+      "i": 2,
+      "a": 2,
+      "still": 2
+    },
+    "for": {
+      "asking": 2,
+      "tonight": 2,
+      "pizza": 2,
+      "tomorrow": 2,
+      "noon": 2,
+      "remembering": 2
+    },
+    "free": {
+      "to": 2
+    },
+    "talk": {
+      "right": 2,
+      "to": 2
+    },
+    "right": {
+      "now": 8
+    },
+    "yeah": {
+      "sure": 2,
+      "im": 2,
+      "we": 2,
+      "just": 2
+    },
+    "sure": {
+      "whats": 2
+    },
+    "your": {
+      "mind": 2,
+      "plans": 2,
+      "place": 2,
+      "messages": 2,
+      "weekend": 2,
+      "call": 2,
+      "time": 2,
+      "wishes": 2
+    },
+    "wanted": {
+      "to": 2
+    },
+    "check": {
+      "in": 2,
+      "your": 2
+    },
+    "in": {
+      "on": 2,
+      "ten": 2,
+      "for": 2,
+      "whenever": 2,
+      "twenty": 2
+    },
+    "that": {
+      "is": 2,
+      "project": 2,
+      "boost": 2,
+      "new": 2,
+      "sounds": 4,
+      "learns": 2
+    },
+    "is": {
+      "super": 2,
+      "brilliant": 2
+    },
+    "super": {
+      "nice": 2,
+      "sunny": 2,
+      "smart": 2
+    },
+    "of": {
+      "you": 2,
+      "music": 2,
+      "course": 2
+    },
+    "what": {
+      "are": 4,
+      "kind": 2,
+      "do": 2
+    },
+    "plans": {
+      "for": 2
+    },
+    "probably": {
+      "going": 2
+    },
+    "watch": {
+      "a": 2
+    },
+    "a": {
+      "movie": 2,
+      "really": 2,
+      "few": 2,
+      "lot": 4,
+      "rock": 2,
+      "cool": 2,
+      "blast": 2,
+      "lifesaver": 2
+    },
+    "sounds": {
+      "like": 4,
+      "amazing": 2,
+      "wild": 2
+    },
+    "like": {
+      "a": 4,
+      "the": 2,
+      "today": 2
+    },
+    "really": {
+      "chill": 2,
+      "needed": 2,
+      "tell": 2
+    },
+    "chill": {
+      "plan": 2,
+      "beats": 2
+    },
+    "do": {
+      "you": 8,
+      "thanks": 2
+    },
+    "want": {
+      "to": 2
+    },
+    "grab": {
+      "some": 4
+    },
+    "some": {
+      "food": 2,
+      "water": 2
+    },
+    "down": {
+      "for": 2
+    },
+    "pizza": {
+      "or": 2
+    },
+    "or": {
+      "burgers": 2
+    },
+    "let": {
+      "me": 4
+    },
+    "me": {
+      "know": 4,
+      "when": 2,
+      "the": 2,
+      "all": 2,
+      "too": 2,
+      "truly": 2,
+      "in": 2
+    },
+    "know": {
+      "when": 2,
+      "if": 2
+    },
+    "when": {
+      "you": 2,
+      "here": 2
+    },
+    "ready": {
+      "whenever": 2,
+      "to": 2
+    },
+    "whenever": {
+      "you": 4
+    },
+    "my": {
+      "way": 2,
+      "friend": 2
+    },
+    "way": {
+      "right": 2,
+      "too": 2
+    },
+    "cool": {
+      "see": 2,
+      "new": 2
+    },
+    "see": {
+      "you": 2
+    },
+    "ten": {
+      "minutes": 2
+    },
+    "drive": {
+      "safe": 2
+    },
+    "safe": {
+      "and": 2
+    },
+    "and": {
+      "text": 2,
+      "hip": 2,
+      "lightweight": 2,
+      "tuning": 2,
+      "snacks": 2,
+      "breezy": 2
+    },
+    "text": {
+      "me": 2
+    },
+    "pulled": {
+      "up": 2
+    },
+    "up": {
+      "outside": 2,
+      "to": 2
+    },
+    "outside": {
+      "your": 2
+    },
+    "coming": {
+      "out": 2
+    },
+    "out": {
+      "right": 2,
+      "until": 2
+    },
+    "did": {
+      "you": 2
+    },
+    "finish": {
+      "that": 2
+    },
+    "almost": {
+      "done": 2
+    },
+    "done": {
+      "just": 2
+    },
+    "fixing": {
+      "a": 2
+    },
+    "few": {
+      "bugs": 2
+    },
+    "got": {
+      "this": 2,
+      "busy": 2,
+      "it": 2
+    },
+    "this": {
+      "keep": 2,
+      "beat": 2,
+      "afternoon": 2,
+      "idea": 2
+    },
+    "keep": {
+      "pushing": 2,
+      "going": 2
+    },
+    "pushing": {
+      "forward": 2
+    },
+    "i": {
+      "really": 2,
+      "love": 2,
+      "slept": 2,
+      "missed": 2,
+      "think": 2
+    },
+    "needed": {
+      "that": 2
+    },
+    "anytime": {
+      "let": 2
+    },
+    "if": {
+      "you": 2
+    },
+    "need": {
+      "help": 2,
+      "anything": 2
+    },
+    "will": {
+      "do": 2
+    },
+    "lot": {
+      "my": 2,
+      "to": 2
+    },
+    "kind": {
+      "of": 2
+    },
+    "music": {
+      "do": 2
+    },
+    "love": {
+      "chill": 2
+    },
+    "beats": {
+      "and": 2
+    },
+    "hip": {
+      "hop": 2
+    },
+    "same": {
+      "here": 2
+    },
+    "here": {
+      "rhythm": 2
+    },
+    "rhythm": {
+      "makes": 2
+    },
+    "makes": {
+      "everything": 2
+    },
+    "everything": {
+      "better": 2,
+      "okay": 2
+    },
+    "have": {
+      "you": 2,
+      "a": 2
+    },
+    "heard": {
+      "that": 2
+    },
+    "new": {
+      "song": 2,
+      "coding": 2
+    },
+    "song": {
+      "yet": 2
+    },
+    "yet": {
+      "send": 2
+    },
+    "send": {
+      "me": 2
+    },
+    "the": {
+      "link": 2,
+      "day": 2,
+      "beach": 2,
+      "weather": 4,
+      "best": 2,
+      "wave": 2,
+      "store": 2
+    },
+    "sent": {
+      "it": 2
+    },
+    "it": {
+      "check": 2,
+      "was": 4,
+      "started": 2,
+      "work": 2,
+      "is": 2,
+      "happen": 2,
+      "be": 2
+    },
+    "beat": {
+      "goes": 2
+    },
+    "goes": {
+      "so": 2
+    },
+    "so": {
+      "hard": 2,
+      "much": 2
+    },
+    "told": {
+      "you": 2
+    },
+    "was": {
+      "fire": 2,
+      "your": 2,
+      "great": 2,
+      "super": 2
+    },
+    "morning": {
+      "hope": 2,
+      "i": 2
+    },
+    "hope": {
+      "you": 4,
+      "all": 2
+    },
+    "slept": {
+      "well": 2,
+      "like": 2
+    },
+    "take": {
+      "on": 2,
+      "your": 2
+    },
+    "lets": {
+      "get": 2,
+      "make": 2
+    },
+    "get": {
+      "it": 2
+    },
+    "started": {
+      "with": 2
+    },
+    "coffee": {
+      "sounds": 2
+    },
+    "amazing": {
+      "right": 2
+    },
+    "great": {
+      "went": 2
+    },
+    "went": {
+      "to": 2
+    },
+    "weather": {
+      "was": 2,
+      "looking": 2
+    },
+    "we": {
+      "stayed": 2,
+      "still": 2
+    },
+    "stayed": {
+      "out": 2
+    },
+    "until": {
+      "sunset": 2
+    },
+    "best": {
+      "vibe": 2
+    },
+    "working": {
+      "on": 2
+    },
+    "coding": {
+      "idea": 2
+    },
+    "oh": {
+      "really": 2
+    },
+    "tell": {
+      "me": 2
+    },
+    "all": {
+      "about": 2,
+      "everything": 2,
+      "your": 2
+    },
+    "building": {
+      "an": 2
+    },
+    "an": {
+      "ai": 2,
+      "energy": 2
+    },
+    "ai": {
+      "that": 2
+    },
+    "learns": {
+      "from": 2
+    },
+    "from": {
+      "rhythm": 2,
+      "the": 2
+    },
+    "wild": {
+      "how": 2
+    },
+    "does": {
+      "it": 2
+    },
+    "every": {
+      "letter": 2
+    },
+    "letter": {
+      "has": 2
+    },
+    "has": {
+      "an": 2
+    },
+    "energy": {
+      "weight": 2
+    },
+    "then": {
+      "math": 2
+    },
+    "math": {
+      "balances": 2
+    },
+    "balances": {
+      "the": 2
+    },
+    "wave": {
+      "back": 2
+    },
+    "smart": {
+      "and": 2
+    },
+    "lightweight": {
+      "design": 2
+    },
+    "still": {
+      "testing": 2,
+      "good": 2
+    },
+    "testing": {
+      "and": 2
+    },
+    "tuning": {
+      "it": 2
+    },
+    "might": {
+      "invent": 2
+    },
+    "invent": {
+      "something": 2
+    },
+    "something": {
+      "huge": 2
+    },
+    "night": {
+      "talk": 2
+    },
+    "sleep": {
+      "tight": 2
+    },
+    "tight": {
+      "catch": 2
+    },
+    "catch": {
+      "you": 2
+    },
+    "sorry": {
+      "i": 2
+    },
+    "missed": {
+      "your": 2
+    },
+    "call": {
+      "earlier": 2
+    },
+    "no": {
+      "worries": 2
+    },
+    "worries": {
+      "at": 2
+    },
+    "busy": {
+      "with": 2
+    },
+    "totally": {
+      "understand": 2
+    },
+    "understand": {
+      "take": 2
+    },
+    "yes": {
+      "locked": 2
+    },
+    "locked": {
+      "in": 2
+    },
+    "awesome": {
+      "looking": 2
+    },
+    "looking": {
+      "forward": 2,
+      "like": 2
+    },
+    "forward": {
+      "to": 2
+    },
+    "too": {
+      "its": 2,
+      "long": 2
+    },
+    "its": {
+      "been": 2
+    },
+    "been": {
+      "way": 2
+    },
+    "happy": {
+      "birthday": 2,
+      "to": 2
+    },
+    "birthday": {
+      "hope": 2
+    },
+    "thank": {
+      "you": 4
+    },
+    "course": {
+      "hope": 2
+    },
+    "wishes": {
+      "come": 2
+    },
+    "come": {
+      "true": 2
+    },
+    "means": {
+      "a": 2
+    },
+    "think": {
+      "about": 2,
+      "it": 2
+    },
+    "honestly": {
+      "i": 2
+    },
+    "glad": {
+      "you": 2
+    },
+    "agree": {
+      "lets": 2
+    },
+    "make": {
+      "it": 2
+    },
+    "count": {
+      "me": 2
+    },
+    "anything": {
+      "from": 2
+    },
+    "water": {
+      "and": 2
+    },
+    "snacks": {
+      "please": 2
+    },
+    "be": {
+      "back": 2
+    },
+    "back": {
+      "in": 2
+    },
+    "lifesaver": {
+      "thank": 2
+    },
+    "help": {
+      "anytime": 2
+    },
+    "warm": {
+      "and": 2
+    },
+    "breezy": {
+      "with": 2
+    },
+    "clear": {
+      "skies": 2
+    },
+    "perfect": {
+      "day": 2
+    },
+    "day": {
+      "to": 2
+    },
+    "am": {
+      "okay": 1,
+      "tired": 1
+    }
+  },
+  "pair_links": {
+    "hey how are you doing today": [
+      "hi there nice to meet you"
+    ],
+    "yo whats going on with you": [
+      "im doing good how about you"
+    ],
+    "not much just chilling at home": [
+      "pretty good thanks for asking"
+    ],
+    "hey you free to talk right now": [
+      "yeah sure whats on your mind"
+    ],
+    "just wanted to check in on you": [
+      "that is super nice of you"
+    ],
+    "what are your plans for tonight": [
+      "probably going to watch a movie"
+    ],
+    "sounds like a really chill plan": [
+      "do you want to grab some food"
+    ],
+    "yeah im down for pizza or burgers": [
+      "let me know when you are ready"
+    ],
+    "im ready whenever you are": [
+      "on my way right now"
+    ],
+    "cool see you in ten minutes": [
+      "drive safe and text me when here"
+    ],
+    "just pulled up outside your place": [
+      "coming out right now"
+    ],
+    "hey did you finish that project": [
+      "almost done just fixing a few bugs"
+    ],
+    "you got this keep pushing forward": [
+      "thanks i really needed that boost"
+    ],
+    "anytime let me know if you need help": [
+      "will do thanks a lot my friend"
+    ],
+    "what kind of music do you like": [
+      "i love chill beats and hip hop"
+    ],
+    "same here rhythm makes everything better": [
+      "have you heard that new song yet"
+    ],
+    "not yet send me the link": [
+      "just sent it check your messages"
+    ],
+    "this beat goes so hard": [
+      "told you it was fire"
+    ],
+    "good morning hope you slept well": [
+      "morning i slept like a rock"
+    ],
+    "ready to take on the day": [
+      "lets get it started with coffee"
+    ],
+    "coffee sounds amazing right now": [
+      "how was your weekend"
+    ],
+    "it was great went to the beach": [
+      "nice the weather was super sunny"
+    ],
+    "yeah we stayed out until sunset": [
+      "that sounds like the best vibe"
+    ],
+    "what are you up to this afternoon": [
+      "working on a cool new coding idea"
+    ],
+    "oh really tell me all about it": [
+      "building an ai that learns from rhythm"
+    ],
+    "that sounds wild how does it work": [
+      "every letter has an energy weight"
+    ],
+    "then math balances the wave back": [
+      "super smart and lightweight design"
+    ],
+    "thanks still testing and tuning it": [
+      "keep going you might invent something huge"
+    ],
+    "good night talk to you tomorrow": [
+      "sleep tight catch you later"
+    ],
+    "hey sorry i missed your call earlier": [
+      "no worries at all everything okay"
+    ],
+    "yeah just got busy with work": [
+      "totally understand take your time"
+    ],
+    "are we still good for tomorrow": [
+      "yes locked in for noon"
+    ],
+    "awesome looking forward to it": [
+      "me too its been way too long"
+    ],
+    "happy birthday hope you have a blast": [
+      "thank you so much for remembering"
+    ],
+    "of course hope all your wishes come true": [
+      "means a lot to me truly"
+    ],
+    "what do you think about this idea": [
+      "honestly i think it is brilliant"
+    ],
+    "glad you agree lets make it happen": [
+      "count me in whenever you start"
+    ],
+    "do you need anything from the store": [
+      "grab some water and snacks please"
+    ],
+    "got it be back in twenty": [
+      "you are a lifesaver thank you"
+    ],
+    "happy to help anytime": [
+      "whats the weather looking like today"
+    ],
+    "warm and breezy with clear skies": [
+      "perfect day to"
+    ]
+  },
+  "self_play_cycles": 500
+}
